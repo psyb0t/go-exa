@@ -19,6 +19,21 @@ import (
 	openapi_types "github.com/oapi-codegen/runtime/types"
 )
 
+// Defines values for AgentApiKeyBudgetExceededResponseError.
+const (
+	AgentApiKeyBudgetExceededResponseErrorAPIKEYBUDGETEXCEEDED AgentApiKeyBudgetExceededResponseError = "API_KEY_BUDGET_EXCEEDED"
+)
+
+// Valid indicates whether the value is a known member of the AgentApiKeyBudgetExceededResponseError enum.
+func (e AgentApiKeyBudgetExceededResponseError) Valid() bool {
+	switch e {
+	case AgentApiKeyBudgetExceededResponseErrorAPIKEYBUDGETEXCEEDED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentEffort.
 const (
 	AgentEffortAuto    AgentEffort = "auto"
@@ -54,22 +69,25 @@ func (e AgentEffort) Valid() bool {
 
 // Defines values for AgentErrorCode.
 const (
-	AgentErrorCodeCONCURRENCYLIMITREACHED AgentErrorCode = "CONCURRENCY_LIMIT_REACHED"
-	AgentErrorCodeINVALIDDATASOURCE       AgentErrorCode = "INVALID_DATA_SOURCE"
-	AgentErrorCodeINVALIDOUTPUTSCHEMA     AgentErrorCode = "INVALID_OUTPUT_SCHEMA"
-	AgentErrorCodeINVALIDREQUEST          AgentErrorCode = "INVALID_REQUEST"
-	AgentErrorCodePREVIOUSRUNNOTCOMPLETED AgentErrorCode = "PREVIOUS_RUN_NOT_COMPLETED"
-	AgentErrorCodePREVIOUSRUNNOTFOUND     AgentErrorCode = "PREVIOUS_RUN_NOT_FOUND"
-	AgentErrorCodeRUNNOTFOUND             AgentErrorCode = "RUN_NOT_FOUND"
-	AgentErrorCodeSERVERERROR             AgentErrorCode = "SERVER_ERROR"
-	AgentErrorCodeTEAMNOTFOUND            AgentErrorCode = "TEAM_NOT_FOUND"
-	AgentErrorCodeTIMEOUT                 AgentErrorCode = "TIMEOUT"
+	AgentErrorCodeCONCURRENCYLIMITREACHED    AgentErrorCode = "CONCURRENCY_LIMIT_REACHED"
+	AgentErrorCodeFEATUREUNAVAILABLEINREGION AgentErrorCode = "FEATURE_UNAVAILABLE_IN_REGION"
+	AgentErrorCodeINVALIDDATASOURCE          AgentErrorCode = "INVALID_DATA_SOURCE"
+	AgentErrorCodeINVALIDOUTPUTSCHEMA        AgentErrorCode = "INVALID_OUTPUT_SCHEMA"
+	AgentErrorCodeINVALIDREQUEST             AgentErrorCode = "INVALID_REQUEST"
+	AgentErrorCodePREVIOUSRUNNOTCOMPLETED    AgentErrorCode = "PREVIOUS_RUN_NOT_COMPLETED"
+	AgentErrorCodePREVIOUSRUNNOTFOUND        AgentErrorCode = "PREVIOUS_RUN_NOT_FOUND"
+	AgentErrorCodeRUNNOTFOUND                AgentErrorCode = "RUN_NOT_FOUND"
+	AgentErrorCodeSERVERERROR                AgentErrorCode = "SERVER_ERROR"
+	AgentErrorCodeTEAMNOTFOUND               AgentErrorCode = "TEAM_NOT_FOUND"
+	AgentErrorCodeTIMEOUT                    AgentErrorCode = "TIMEOUT"
 )
 
 // Valid indicates whether the value is a known member of the AgentErrorCode enum.
 func (e AgentErrorCode) Valid() bool {
 	switch e {
 	case AgentErrorCodeCONCURRENCYLIMITREACHED:
+		return true
+	case AgentErrorCodeFEATUREUNAVAILABLEINREGION:
 		return true
 	case AgentErrorCodeINVALIDDATASOURCE:
 		return true
@@ -502,6 +520,51 @@ func (e BatchMonitorsRequestFilterStatus) Valid() bool {
 	}
 }
 
+// Defines values for BatchMonitorsRequestFilterType0.
+const (
+	BatchMonitorsRequestFilterType0Search BatchMonitorsRequestFilterType0 = "search"
+)
+
+// Valid indicates whether the value is a known member of the BatchMonitorsRequestFilterType0 enum.
+func (e BatchMonitorsRequestFilterType0) Valid() bool {
+	switch e {
+	case BatchMonitorsRequestFilterType0Search:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for BatchMonitorsRequestFilterType1.
+const (
+	BatchMonitorsRequestFilterType1Url BatchMonitorsRequestFilterType1 = "url"
+)
+
+// Valid indicates whether the value is a known member of the BatchMonitorsRequestFilterType1 enum.
+func (e BatchMonitorsRequestFilterType1) Valid() bool {
+	switch e {
+	case BatchMonitorsRequestFilterType1Url:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for BatchMonitorsRequestFilterType2.
+const (
+	BatchMonitorsRequestFilterType2All BatchMonitorsRequestFilterType2 = "all"
+)
+
+// Valid indicates whether the value is a known member of the BatchMonitorsRequestFilterType2 enum.
+func (e BatchMonitorsRequestFilterType2) Valid() bool {
+	switch e {
+	case BatchMonitorsRequestFilterType2All:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for BatchMonitorsResponseAction.
 const (
 	BatchMonitorsResponseActionDelete  BatchMonitorsResponseAction = "delete"
@@ -709,6 +772,36 @@ func (e ContentsOptionsText1IncludeSections) Valid() bool {
 	}
 }
 
+// Defines values for ContentsOptionsText1LinkStyle0.
+const (
+	ContentsOptionsText1LinkStyle0Full ContentsOptionsText1LinkStyle0 = "full"
+)
+
+// Valid indicates whether the value is a known member of the ContentsOptionsText1LinkStyle0 enum.
+func (e ContentsOptionsText1LinkStyle0) Valid() bool {
+	switch e {
+	case ContentsOptionsText1LinkStyle0Full:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ContentsOptionsText1LinkStyle1.
+const (
+	ContentsOptionsText1LinkStyle1Citation ContentsOptionsText1LinkStyle1 = "citation"
+)
+
+// Valid indicates whether the value is a known member of the ContentsOptionsText1LinkStyle1 enum.
+func (e ContentsOptionsText1LinkStyle1) Valid() bool {
+	switch e {
+	case ContentsOptionsText1LinkStyle1Citation:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ContentsOptionsText1Verbosity.
 const (
 	ContentsOptionsText1VerbosityCompact  ContentsOptionsText1Verbosity = "compact"
@@ -850,6 +943,36 @@ func (e ContentsRequestText1IncludeSections) Valid() bool {
 	case ContentsRequestText1IncludeSectionsNavigation:
 		return true
 	case ContentsRequestText1IncludeSectionsSidebar:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ContentsRequestText1LinkStyle0.
+const (
+	ContentsRequestText1LinkStyle0Full ContentsRequestText1LinkStyle0 = "full"
+)
+
+// Valid indicates whether the value is a known member of the ContentsRequestText1LinkStyle0 enum.
+func (e ContentsRequestText1LinkStyle0) Valid() bool {
+	switch e {
+	case ContentsRequestText1LinkStyle0Full:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ContentsRequestText1LinkStyle1.
+const (
+	ContentsRequestText1LinkStyle1Citation ContentsRequestText1LinkStyle1 = "citation"
+)
+
+// Valid indicates whether the value is a known member of the ContentsRequestText1LinkStyle1 enum.
+func (e ContentsRequestText1LinkStyle1) Valid() bool {
+	switch e {
+	case ContentsRequestText1LinkStyle1Citation:
 		return true
 	default:
 		return false
@@ -1009,6 +1132,21 @@ func (e CreateImportResponseStatus) Valid() bool {
 	}
 }
 
+// Defines values for CreateSearchMonitorParametersType.
+const (
+	CreateSearchMonitorParametersTypeSearch CreateSearchMonitorParametersType = "search"
+)
+
+// Valid indicates whether the value is a known member of the CreateSearchMonitorParametersType enum.
+func (e CreateSearchMonitorParametersType) Valid() bool {
+	switch e {
+	case CreateSearchMonitorParametersTypeSearch:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CreateSearchMonitorResponseStatus.
 const (
 	CreateSearchMonitorResponseStatusActive   CreateSearchMonitorResponseStatus = "active"
@@ -1024,6 +1162,174 @@ func (e CreateSearchMonitorResponseStatus) Valid() bool {
 	case CreateSearchMonitorResponseStatusDisabled:
 		return true
 	case CreateSearchMonitorResponseStatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateSearchMonitorResponseType.
+const (
+	CreateSearchMonitorResponseTypeSearch CreateSearchMonitorResponseType = "search"
+)
+
+// Valid indicates whether the value is a known member of the CreateSearchMonitorResponseType enum.
+func (e CreateSearchMonitorResponseType) Valid() bool {
+	switch e {
+	case CreateSearchMonitorResponseTypeSearch:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorParametersType.
+const (
+	CreateUrlMonitorParametersTypeUrl CreateUrlMonitorParametersType = "url"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorParametersType enum.
+func (e CreateUrlMonitorParametersType) Valid() bool {
+	switch e {
+	case CreateUrlMonitorParametersTypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorParameters0Type.
+const (
+	CreateUrlMonitorParameters0TypeUrl CreateUrlMonitorParameters0Type = "url"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorParameters0Type enum.
+func (e CreateUrlMonitorParameters0Type) Valid() bool {
+	switch e {
+	case CreateUrlMonitorParameters0TypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorParameters1Type.
+const (
+	CreateUrlMonitorParameters1TypeUrl CreateUrlMonitorParameters1Type = "url"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorParameters1Type enum.
+func (e CreateUrlMonitorParameters1Type) Valid() bool {
+	switch e {
+	case CreateUrlMonitorParameters1TypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorResponseStatus.
+const (
+	CreateUrlMonitorResponseStatusActive   CreateUrlMonitorResponseStatus = "active"
+	CreateUrlMonitorResponseStatusDisabled CreateUrlMonitorResponseStatus = "disabled"
+	CreateUrlMonitorResponseStatusPaused   CreateUrlMonitorResponseStatus = "paused"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorResponseStatus enum.
+func (e CreateUrlMonitorResponseStatus) Valid() bool {
+	switch e {
+	case CreateUrlMonitorResponseStatusActive:
+		return true
+	case CreateUrlMonitorResponseStatusDisabled:
+		return true
+	case CreateUrlMonitorResponseStatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorResponseType.
+const (
+	CreateUrlMonitorResponseTypeUrl CreateUrlMonitorResponseType = "url"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorResponseType enum.
+func (e CreateUrlMonitorResponseType) Valid() bool {
+	switch e {
+	case CreateUrlMonitorResponseTypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorResponse0Status.
+const (
+	CreateUrlMonitorResponse0StatusActive   CreateUrlMonitorResponse0Status = "active"
+	CreateUrlMonitorResponse0StatusDisabled CreateUrlMonitorResponse0Status = "disabled"
+	CreateUrlMonitorResponse0StatusPaused   CreateUrlMonitorResponse0Status = "paused"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorResponse0Status enum.
+func (e CreateUrlMonitorResponse0Status) Valid() bool {
+	switch e {
+	case CreateUrlMonitorResponse0StatusActive:
+		return true
+	case CreateUrlMonitorResponse0StatusDisabled:
+		return true
+	case CreateUrlMonitorResponse0StatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorResponse0Type.
+const (
+	CreateUrlMonitorResponse0TypeUrl CreateUrlMonitorResponse0Type = "url"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorResponse0Type enum.
+func (e CreateUrlMonitorResponse0Type) Valid() bool {
+	switch e {
+	case CreateUrlMonitorResponse0TypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorResponse1Status.
+const (
+	CreateUrlMonitorResponse1StatusActive   CreateUrlMonitorResponse1Status = "active"
+	CreateUrlMonitorResponse1StatusDisabled CreateUrlMonitorResponse1Status = "disabled"
+	CreateUrlMonitorResponse1StatusPaused   CreateUrlMonitorResponse1Status = "paused"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorResponse1Status enum.
+func (e CreateUrlMonitorResponse1Status) Valid() bool {
+	switch e {
+	case CreateUrlMonitorResponse1StatusActive:
+		return true
+	case CreateUrlMonitorResponse1StatusDisabled:
+		return true
+	case CreateUrlMonitorResponse1StatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateUrlMonitorResponse1Type.
+const (
+	CreateUrlMonitorResponse1TypeUrl CreateUrlMonitorResponse1Type = "url"
+)
+
+// Valid indicates whether the value is a known member of the CreateUrlMonitorResponse1Type enum.
+func (e CreateUrlMonitorResponse1Type) Valid() bool {
+	switch e {
+	case CreateUrlMonitorResponse1TypeUrl:
 		return true
 	default:
 		return false
@@ -1147,6 +1453,111 @@ const (
 func (e CustomEntityType) Valid() bool {
 	switch e {
 	case CustomEntityTypeCustom:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DecisionChoiceAnswerOutputType.
+const (
+	DecisionChoiceAnswerOutputTypeChoice DecisionChoiceAnswerOutputType = "choice"
+)
+
+// Valid indicates whether the value is a known member of the DecisionChoiceAnswerOutputType enum.
+func (e DecisionChoiceAnswerOutputType) Valid() bool {
+	switch e {
+	case DecisionChoiceAnswerOutputTypeChoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DecisionChoiceQuestionType.
+const (
+	DecisionChoiceQuestionTypeChoice DecisionChoiceQuestionType = "choice"
+)
+
+// Valid indicates whether the value is a known member of the DecisionChoiceQuestionType enum.
+func (e DecisionChoiceQuestionType) Valid() bool {
+	switch e {
+	case DecisionChoiceQuestionTypeChoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DecisionNoulAnswerOutputType.
+const (
+	DecisionNoulAnswerOutputTypeNoul DecisionNoulAnswerOutputType = "noul"
+)
+
+// Valid indicates whether the value is a known member of the DecisionNoulAnswerOutputType enum.
+func (e DecisionNoulAnswerOutputType) Valid() bool {
+	switch e {
+	case DecisionNoulAnswerOutputTypeNoul:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DecisionNoulQuestionType.
+const (
+	DecisionNoulQuestionTypeNoul DecisionNoulQuestionType = "noul"
+)
+
+// Valid indicates whether the value is a known member of the DecisionNoulQuestionType enum.
+func (e DecisionNoulQuestionType) Valid() bool {
+	switch e {
+	case DecisionNoulQuestionTypeNoul:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DecisionRefusalOutputType.
+const (
+	DecisionRefusalOutputTypeRefusal DecisionRefusalOutputType = "refusal"
+)
+
+// Valid indicates whether the value is a known member of the DecisionRefusalOutputType enum.
+func (e DecisionRefusalOutputType) Valid() bool {
+	switch e {
+	case DecisionRefusalOutputTypeRefusal:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DecisionScoreAnswerOutputType.
+const (
+	DecisionScoreAnswerOutputTypeScore DecisionScoreAnswerOutputType = "score"
+)
+
+// Valid indicates whether the value is a known member of the DecisionScoreAnswerOutputType enum.
+func (e DecisionScoreAnswerOutputType) Valid() bool {
+	switch e {
+	case DecisionScoreAnswerOutputTypeScore:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DecisionScoreQuestionType.
+const (
+	DecisionScoreQuestionTypeScore DecisionScoreQuestionType = "score"
+)
+
+// Valid indicates whether the value is a known member of the DecisionScoreQuestionType enum.
+func (e DecisionScoreQuestionType) Valid() bool {
+	switch e {
+	case DecisionScoreQuestionTypeScore:
 		return true
 	default:
 		return false
@@ -2104,6 +2515,156 @@ func (e MonitorRunType) Valid() bool {
 	}
 }
 
+// Defines values for MonitorWebhookEvent0Object.
+const (
+	MonitorWebhookEvent0ObjectEvent MonitorWebhookEvent0Object = "event"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent0Object enum.
+func (e MonitorWebhookEvent0Object) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent0ObjectEvent:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent0Type.
+const (
+	MonitorWebhookEvent0TypeMonitorCreated MonitorWebhookEvent0Type = "monitor.created"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent0Type enum.
+func (e MonitorWebhookEvent0Type) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent0TypeMonitorCreated:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent1Object.
+const (
+	MonitorWebhookEvent1ObjectEvent MonitorWebhookEvent1Object = "event"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent1Object enum.
+func (e MonitorWebhookEvent1Object) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent1ObjectEvent:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent1Type.
+const (
+	MonitorWebhookEvent1TypeMonitorUpdated MonitorWebhookEvent1Type = "monitor.updated"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent1Type enum.
+func (e MonitorWebhookEvent1Type) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent1TypeMonitorUpdated:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent2Object.
+const (
+	MonitorWebhookEvent2ObjectEvent MonitorWebhookEvent2Object = "event"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent2Object enum.
+func (e MonitorWebhookEvent2Object) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent2ObjectEvent:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent2Type.
+const (
+	MonitorWebhookEvent2TypeMonitorDeleted MonitorWebhookEvent2Type = "monitor.deleted"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent2Type enum.
+func (e MonitorWebhookEvent2Type) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent2TypeMonitorDeleted:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent3Object.
+const (
+	MonitorWebhookEvent3ObjectEvent MonitorWebhookEvent3Object = "event"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent3Object enum.
+func (e MonitorWebhookEvent3Object) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent3ObjectEvent:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent3Type.
+const (
+	MonitorWebhookEvent3TypeMonitorRunCreated MonitorWebhookEvent3Type = "monitor.run.created"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent3Type enum.
+func (e MonitorWebhookEvent3Type) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent3TypeMonitorRunCreated:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent4Object.
+const (
+	MonitorWebhookEvent4ObjectEvent MonitorWebhookEvent4Object = "event"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent4Object enum.
+func (e MonitorWebhookEvent4Object) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent4ObjectEvent:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorWebhookEvent4Type.
+const (
+	MonitorWebhookEvent4TypeMonitorRunCompleted MonitorWebhookEvent4Type = "monitor.run.completed"
+)
+
+// Valid indicates whether the value is a known member of the MonitorWebhookEvent4Type enum.
+func (e MonitorWebhookEvent4Type) Valid() bool {
+	switch e {
+	case MonitorWebhookEvent4TypeMonitorRunCompleted:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for OutputSchemaObjectType.
 const (
 	OutputSchemaObjectTypeObject OutputSchemaObjectType = "object"
@@ -2278,6 +2839,21 @@ func (e SearchMonitorStatus) Valid() bool {
 	case SearchMonitorStatusDisabled:
 		return true
 	case SearchMonitorStatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SearchMonitorType.
+const (
+	SearchMonitorTypeSearch SearchMonitorType = "search"
+)
+
+// Valid indicates whether the value is a known member of the SearchMonitorType enum.
+func (e SearchMonitorType) Valid() bool {
+	switch e {
+	case SearchMonitorTypeSearch:
 		return true
 	default:
 		return false
@@ -2638,6 +3214,102 @@ func (e SearchMonitorRunStatus) Valid() bool {
 	case SearchMonitorRunStatusPending:
 		return true
 	case SearchMonitorRunStatusRunning:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SearchMonitorRunType.
+const (
+	SearchMonitorRunTypeSearch SearchMonitorRunType = "search"
+)
+
+// Valid indicates whether the value is a known member of the SearchMonitorRunType enum.
+func (e SearchMonitorRunType) Valid() bool {
+	switch e {
+	case SearchMonitorRunTypeSearch:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SearchMonitorRunEventDataFailReason.
+const (
+	SearchMonitorRunEventDataFailReasonApiKeyInvalid       SearchMonitorRunEventDataFailReason = "api_key_invalid"
+	SearchMonitorRunEventDataFailReasonForbidden           SearchMonitorRunEventDataFailReason = "forbidden"
+	SearchMonitorRunEventDataFailReasonInsufficientCredits SearchMonitorRunEventDataFailReason = "insufficient_credits"
+	SearchMonitorRunEventDataFailReasonInternalError       SearchMonitorRunEventDataFailReason = "internal_error"
+	SearchMonitorRunEventDataFailReasonInvalidParams       SearchMonitorRunEventDataFailReason = "invalid_params"
+	SearchMonitorRunEventDataFailReasonRateLimited         SearchMonitorRunEventDataFailReason = "rate_limited"
+	SearchMonitorRunEventDataFailReasonSearchFailed        SearchMonitorRunEventDataFailReason = "search_failed"
+	SearchMonitorRunEventDataFailReasonSearchUnavailable   SearchMonitorRunEventDataFailReason = "search_unavailable"
+	SearchMonitorRunEventDataFailReasonSourceNotAvailable  SearchMonitorRunEventDataFailReason = "source_not_available"
+)
+
+// Valid indicates whether the value is a known member of the SearchMonitorRunEventDataFailReason enum.
+func (e SearchMonitorRunEventDataFailReason) Valid() bool {
+	switch e {
+	case SearchMonitorRunEventDataFailReasonApiKeyInvalid:
+		return true
+	case SearchMonitorRunEventDataFailReasonForbidden:
+		return true
+	case SearchMonitorRunEventDataFailReasonInsufficientCredits:
+		return true
+	case SearchMonitorRunEventDataFailReasonInternalError:
+		return true
+	case SearchMonitorRunEventDataFailReasonInvalidParams:
+		return true
+	case SearchMonitorRunEventDataFailReasonRateLimited:
+		return true
+	case SearchMonitorRunEventDataFailReasonSearchFailed:
+		return true
+	case SearchMonitorRunEventDataFailReasonSearchUnavailable:
+		return true
+	case SearchMonitorRunEventDataFailReasonSourceNotAvailable:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SearchMonitorRunEventDataStatus.
+const (
+	SearchMonitorRunEventDataStatusCancelled SearchMonitorRunEventDataStatus = "cancelled"
+	SearchMonitorRunEventDataStatusCompleted SearchMonitorRunEventDataStatus = "completed"
+	SearchMonitorRunEventDataStatusFailed    SearchMonitorRunEventDataStatus = "failed"
+	SearchMonitorRunEventDataStatusPending   SearchMonitorRunEventDataStatus = "pending"
+	SearchMonitorRunEventDataStatusRunning   SearchMonitorRunEventDataStatus = "running"
+)
+
+// Valid indicates whether the value is a known member of the SearchMonitorRunEventDataStatus enum.
+func (e SearchMonitorRunEventDataStatus) Valid() bool {
+	switch e {
+	case SearchMonitorRunEventDataStatusCancelled:
+		return true
+	case SearchMonitorRunEventDataStatusCompleted:
+		return true
+	case SearchMonitorRunEventDataStatusFailed:
+		return true
+	case SearchMonitorRunEventDataStatusPending:
+		return true
+	case SearchMonitorRunEventDataStatusRunning:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SearchMonitorRunEventDataType.
+const (
+	SearchMonitorRunEventDataTypeSearch SearchMonitorRunEventDataType = "search"
+)
+
+// Valid indicates whether the value is a known member of the SearchMonitorRunEventDataType enum.
+func (e SearchMonitorRunEventDataType) Valid() bool {
+	switch e {
+	case SearchMonitorRunEventDataTypeSearch:
 		return true
 	default:
 		return false
@@ -3316,6 +3988,441 @@ func (e UpdateSearchMonitorParametersWebhookEvents) Valid() bool {
 	}
 }
 
+// Defines values for UpdateUrlMonitorInstructionsParametersStatus.
+const (
+	UpdateUrlMonitorInstructionsParametersStatusActive UpdateUrlMonitorInstructionsParametersStatus = "active"
+	UpdateUrlMonitorInstructionsParametersStatusPaused UpdateUrlMonitorInstructionsParametersStatus = "paused"
+)
+
+// Valid indicates whether the value is a known member of the UpdateUrlMonitorInstructionsParametersStatus enum.
+func (e UpdateUrlMonitorInstructionsParametersStatus) Valid() bool {
+	switch e {
+	case UpdateUrlMonitorInstructionsParametersStatusActive:
+		return true
+	case UpdateUrlMonitorInstructionsParametersStatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateUrlMonitorInstructionsParametersWebhookEvents.
+const (
+	UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorCreated      UpdateUrlMonitorInstructionsParametersWebhookEvents = "monitor.created"
+	UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorDeleted      UpdateUrlMonitorInstructionsParametersWebhookEvents = "monitor.deleted"
+	UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorRunCompleted UpdateUrlMonitorInstructionsParametersWebhookEvents = "monitor.run.completed"
+	UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorRunCreated   UpdateUrlMonitorInstructionsParametersWebhookEvents = "monitor.run.created"
+	UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorUpdated      UpdateUrlMonitorInstructionsParametersWebhookEvents = "monitor.updated"
+)
+
+// Valid indicates whether the value is a known member of the UpdateUrlMonitorInstructionsParametersWebhookEvents enum.
+func (e UpdateUrlMonitorInstructionsParametersWebhookEvents) Valid() bool {
+	switch e {
+	case UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorCreated:
+		return true
+	case UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorDeleted:
+		return true
+	case UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorRunCompleted:
+		return true
+	case UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorRunCreated:
+		return true
+	case UpdateUrlMonitorInstructionsParametersWebhookEventsMonitorUpdated:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateUrlMonitorParametersStatus.
+const (
+	UpdateUrlMonitorParametersStatusActive UpdateUrlMonitorParametersStatus = "active"
+	UpdateUrlMonitorParametersStatusPaused UpdateUrlMonitorParametersStatus = "paused"
+)
+
+// Valid indicates whether the value is a known member of the UpdateUrlMonitorParametersStatus enum.
+func (e UpdateUrlMonitorParametersStatus) Valid() bool {
+	switch e {
+	case UpdateUrlMonitorParametersStatusActive:
+		return true
+	case UpdateUrlMonitorParametersStatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateUrlMonitorParametersWebhookEvents.
+const (
+	UpdateUrlMonitorParametersWebhookEventsMonitorCreated      UpdateUrlMonitorParametersWebhookEvents = "monitor.created"
+	UpdateUrlMonitorParametersWebhookEventsMonitorDeleted      UpdateUrlMonitorParametersWebhookEvents = "monitor.deleted"
+	UpdateUrlMonitorParametersWebhookEventsMonitorRunCompleted UpdateUrlMonitorParametersWebhookEvents = "monitor.run.completed"
+	UpdateUrlMonitorParametersWebhookEventsMonitorRunCreated   UpdateUrlMonitorParametersWebhookEvents = "monitor.run.created"
+	UpdateUrlMonitorParametersWebhookEventsMonitorUpdated      UpdateUrlMonitorParametersWebhookEvents = "monitor.updated"
+)
+
+// Valid indicates whether the value is a known member of the UpdateUrlMonitorParametersWebhookEvents enum.
+func (e UpdateUrlMonitorParametersWebhookEvents) Valid() bool {
+	switch e {
+	case UpdateUrlMonitorParametersWebhookEventsMonitorCreated:
+		return true
+	case UpdateUrlMonitorParametersWebhookEventsMonitorDeleted:
+		return true
+	case UpdateUrlMonitorParametersWebhookEventsMonitorRunCompleted:
+		return true
+	case UpdateUrlMonitorParametersWebhookEventsMonitorRunCreated:
+		return true
+	case UpdateUrlMonitorParametersWebhookEventsMonitorUpdated:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateUrlMonitorTargetsParametersStatus.
+const (
+	UpdateUrlMonitorTargetsParametersStatusActive UpdateUrlMonitorTargetsParametersStatus = "active"
+	UpdateUrlMonitorTargetsParametersStatusPaused UpdateUrlMonitorTargetsParametersStatus = "paused"
+)
+
+// Valid indicates whether the value is a known member of the UpdateUrlMonitorTargetsParametersStatus enum.
+func (e UpdateUrlMonitorTargetsParametersStatus) Valid() bool {
+	switch e {
+	case UpdateUrlMonitorTargetsParametersStatusActive:
+		return true
+	case UpdateUrlMonitorTargetsParametersStatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateUrlMonitorTargetsParametersWebhookEvents.
+const (
+	UpdateUrlMonitorTargetsParametersWebhookEventsMonitorCreated      UpdateUrlMonitorTargetsParametersWebhookEvents = "monitor.created"
+	UpdateUrlMonitorTargetsParametersWebhookEventsMonitorDeleted      UpdateUrlMonitorTargetsParametersWebhookEvents = "monitor.deleted"
+	UpdateUrlMonitorTargetsParametersWebhookEventsMonitorRunCompleted UpdateUrlMonitorTargetsParametersWebhookEvents = "monitor.run.completed"
+	UpdateUrlMonitorTargetsParametersWebhookEventsMonitorRunCreated   UpdateUrlMonitorTargetsParametersWebhookEvents = "monitor.run.created"
+	UpdateUrlMonitorTargetsParametersWebhookEventsMonitorUpdated      UpdateUrlMonitorTargetsParametersWebhookEvents = "monitor.updated"
+)
+
+// Valid indicates whether the value is a known member of the UpdateUrlMonitorTargetsParametersWebhookEvents enum.
+func (e UpdateUrlMonitorTargetsParametersWebhookEvents) Valid() bool {
+	switch e {
+	case UpdateUrlMonitorTargetsParametersWebhookEventsMonitorCreated:
+		return true
+	case UpdateUrlMonitorTargetsParametersWebhookEventsMonitorDeleted:
+		return true
+	case UpdateUrlMonitorTargetsParametersWebhookEventsMonitorRunCompleted:
+		return true
+	case UpdateUrlMonitorTargetsParametersWebhookEventsMonitorRunCreated:
+		return true
+	case UpdateUrlMonitorTargetsParametersWebhookEventsMonitorUpdated:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlChangeOutputResults0HasChange.
+const (
+	UrlChangeOutputResults0HasChangeFalse UrlChangeOutputResults0HasChange = false
+)
+
+// Valid indicates whether the value is a known member of the UrlChangeOutputResults0HasChange enum.
+func (e UrlChangeOutputResults0HasChange) Valid() bool {
+	switch e {
+	case UrlChangeOutputResults0HasChangeFalse:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlChangeOutputResults1HasChange.
+const (
+	UrlChangeOutputResults1HasChangeTrue UrlChangeOutputResults1HasChange = true
+)
+
+// Valid indicates whether the value is a known member of the UrlChangeOutputResults1HasChange enum.
+func (e UrlChangeOutputResults1HasChange) Valid() bool {
+	switch e {
+	case UrlChangeOutputResults1HasChangeTrue:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitorStatus.
+const (
+	UrlMonitorStatusActive   UrlMonitorStatus = "active"
+	UrlMonitorStatusDisabled UrlMonitorStatus = "disabled"
+	UrlMonitorStatusPaused   UrlMonitorStatus = "paused"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitorStatus enum.
+func (e UrlMonitorStatus) Valid() bool {
+	switch e {
+	case UrlMonitorStatusActive:
+		return true
+	case UrlMonitorStatusDisabled:
+		return true
+	case UrlMonitorStatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitorType.
+const (
+	UrlMonitorTypeUrl UrlMonitorType = "url"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitorType enum.
+func (e UrlMonitorType) Valid() bool {
+	switch e {
+	case UrlMonitorTypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitor0Status.
+const (
+	UrlMonitor0StatusActive   UrlMonitor0Status = "active"
+	UrlMonitor0StatusDisabled UrlMonitor0Status = "disabled"
+	UrlMonitor0StatusPaused   UrlMonitor0Status = "paused"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitor0Status enum.
+func (e UrlMonitor0Status) Valid() bool {
+	switch e {
+	case UrlMonitor0StatusActive:
+		return true
+	case UrlMonitor0StatusDisabled:
+		return true
+	case UrlMonitor0StatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitor0Type.
+const (
+	UrlMonitor0TypeUrl UrlMonitor0Type = "url"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitor0Type enum.
+func (e UrlMonitor0Type) Valid() bool {
+	switch e {
+	case UrlMonitor0TypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitor1Status.
+const (
+	UrlMonitor1StatusActive   UrlMonitor1Status = "active"
+	UrlMonitor1StatusDisabled UrlMonitor1Status = "disabled"
+	UrlMonitor1StatusPaused   UrlMonitor1Status = "paused"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitor1Status enum.
+func (e UrlMonitor1Status) Valid() bool {
+	switch e {
+	case UrlMonitor1StatusActive:
+		return true
+	case UrlMonitor1StatusDisabled:
+		return true
+	case UrlMonitor1StatusPaused:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitor1Type.
+const (
+	UrlMonitor1TypeUrl UrlMonitor1Type = "url"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitor1Type enum.
+func (e UrlMonitor1Type) Valid() bool {
+	switch e {
+	case UrlMonitor1TypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitorRunFailReason.
+const (
+	UrlMonitorRunFailReasonApiKeyInvalid       UrlMonitorRunFailReason = "api_key_invalid"
+	UrlMonitorRunFailReasonForbidden           UrlMonitorRunFailReason = "forbidden"
+	UrlMonitorRunFailReasonInsufficientCredits UrlMonitorRunFailReason = "insufficient_credits"
+	UrlMonitorRunFailReasonInternalError       UrlMonitorRunFailReason = "internal_error"
+	UrlMonitorRunFailReasonInvalidParams       UrlMonitorRunFailReason = "invalid_params"
+	UrlMonitorRunFailReasonRateLimited         UrlMonitorRunFailReason = "rate_limited"
+	UrlMonitorRunFailReasonSearchFailed        UrlMonitorRunFailReason = "search_failed"
+	UrlMonitorRunFailReasonSearchUnavailable   UrlMonitorRunFailReason = "search_unavailable"
+	UrlMonitorRunFailReasonSourceNotAvailable  UrlMonitorRunFailReason = "source_not_available"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitorRunFailReason enum.
+func (e UrlMonitorRunFailReason) Valid() bool {
+	switch e {
+	case UrlMonitorRunFailReasonApiKeyInvalid:
+		return true
+	case UrlMonitorRunFailReasonForbidden:
+		return true
+	case UrlMonitorRunFailReasonInsufficientCredits:
+		return true
+	case UrlMonitorRunFailReasonInternalError:
+		return true
+	case UrlMonitorRunFailReasonInvalidParams:
+		return true
+	case UrlMonitorRunFailReasonRateLimited:
+		return true
+	case UrlMonitorRunFailReasonSearchFailed:
+		return true
+	case UrlMonitorRunFailReasonSearchUnavailable:
+		return true
+	case UrlMonitorRunFailReasonSourceNotAvailable:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitorRunStatus.
+const (
+	UrlMonitorRunStatusCancelled UrlMonitorRunStatus = "cancelled"
+	UrlMonitorRunStatusCompleted UrlMonitorRunStatus = "completed"
+	UrlMonitorRunStatusFailed    UrlMonitorRunStatus = "failed"
+	UrlMonitorRunStatusPending   UrlMonitorRunStatus = "pending"
+	UrlMonitorRunStatusRunning   UrlMonitorRunStatus = "running"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitorRunStatus enum.
+func (e UrlMonitorRunStatus) Valid() bool {
+	switch e {
+	case UrlMonitorRunStatusCancelled:
+		return true
+	case UrlMonitorRunStatusCompleted:
+		return true
+	case UrlMonitorRunStatusFailed:
+		return true
+	case UrlMonitorRunStatusPending:
+		return true
+	case UrlMonitorRunStatusRunning:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitorRunType.
+const (
+	UrlMonitorRunTypeUrl UrlMonitorRunType = "url"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitorRunType enum.
+func (e UrlMonitorRunType) Valid() bool {
+	switch e {
+	case UrlMonitorRunTypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitorRunEventDataFailReason.
+const (
+	UrlMonitorRunEventDataFailReasonApiKeyInvalid       UrlMonitorRunEventDataFailReason = "api_key_invalid"
+	UrlMonitorRunEventDataFailReasonForbidden           UrlMonitorRunEventDataFailReason = "forbidden"
+	UrlMonitorRunEventDataFailReasonInsufficientCredits UrlMonitorRunEventDataFailReason = "insufficient_credits"
+	UrlMonitorRunEventDataFailReasonInternalError       UrlMonitorRunEventDataFailReason = "internal_error"
+	UrlMonitorRunEventDataFailReasonInvalidParams       UrlMonitorRunEventDataFailReason = "invalid_params"
+	UrlMonitorRunEventDataFailReasonRateLimited         UrlMonitorRunEventDataFailReason = "rate_limited"
+	UrlMonitorRunEventDataFailReasonSearchFailed        UrlMonitorRunEventDataFailReason = "search_failed"
+	UrlMonitorRunEventDataFailReasonSearchUnavailable   UrlMonitorRunEventDataFailReason = "search_unavailable"
+	UrlMonitorRunEventDataFailReasonSourceNotAvailable  UrlMonitorRunEventDataFailReason = "source_not_available"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitorRunEventDataFailReason enum.
+func (e UrlMonitorRunEventDataFailReason) Valid() bool {
+	switch e {
+	case UrlMonitorRunEventDataFailReasonApiKeyInvalid:
+		return true
+	case UrlMonitorRunEventDataFailReasonForbidden:
+		return true
+	case UrlMonitorRunEventDataFailReasonInsufficientCredits:
+		return true
+	case UrlMonitorRunEventDataFailReasonInternalError:
+		return true
+	case UrlMonitorRunEventDataFailReasonInvalidParams:
+		return true
+	case UrlMonitorRunEventDataFailReasonRateLimited:
+		return true
+	case UrlMonitorRunEventDataFailReasonSearchFailed:
+		return true
+	case UrlMonitorRunEventDataFailReasonSearchUnavailable:
+		return true
+	case UrlMonitorRunEventDataFailReasonSourceNotAvailable:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitorRunEventDataStatus.
+const (
+	UrlMonitorRunEventDataStatusCancelled UrlMonitorRunEventDataStatus = "cancelled"
+	UrlMonitorRunEventDataStatusCompleted UrlMonitorRunEventDataStatus = "completed"
+	UrlMonitorRunEventDataStatusFailed    UrlMonitorRunEventDataStatus = "failed"
+	UrlMonitorRunEventDataStatusPending   UrlMonitorRunEventDataStatus = "pending"
+	UrlMonitorRunEventDataStatusRunning   UrlMonitorRunEventDataStatus = "running"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitorRunEventDataStatus enum.
+func (e UrlMonitorRunEventDataStatus) Valid() bool {
+	switch e {
+	case UrlMonitorRunEventDataStatusCancelled:
+		return true
+	case UrlMonitorRunEventDataStatusCompleted:
+		return true
+	case UrlMonitorRunEventDataStatusFailed:
+		return true
+	case UrlMonitorRunEventDataStatusPending:
+		return true
+	case UrlMonitorRunEventDataStatusRunning:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UrlMonitorRunEventDataType.
+const (
+	UrlMonitorRunEventDataTypeUrl UrlMonitorRunEventDataType = "url"
+)
+
+// Valid indicates whether the value is a known member of the UrlMonitorRunEventDataType enum.
+func (e UrlMonitorRunEventDataType) Valid() bool {
+	switch e {
+	case UrlMonitorRunEventDataTypeUrl:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for WebhookObject.
 const (
 	WebhookObjectWebhook WebhookObject = "webhook"
@@ -3931,6 +5038,51 @@ func (e CancelBatchParamsExaBeta) Valid() bool {
 	}
 }
 
+// Defines values for ListMonitorsParamsType0.
+const (
+	ListMonitorsParamsType0Search ListMonitorsParamsType0 = "search"
+)
+
+// Valid indicates whether the value is a known member of the ListMonitorsParamsType0 enum.
+func (e ListMonitorsParamsType0) Valid() bool {
+	switch e {
+	case ListMonitorsParamsType0Search:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ListMonitorsParamsType1.
+const (
+	ListMonitorsParamsType1Url ListMonitorsParamsType1 = "url"
+)
+
+// Valid indicates whether the value is a known member of the ListMonitorsParamsType1 enum.
+func (e ListMonitorsParamsType1) Valid() bool {
+	switch e {
+	case ListMonitorsParamsType1Url:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ListMonitorsParamsType2.
+const (
+	ListMonitorsParamsType2All ListMonitorsParamsType2 = "all"
+)
+
+// Valid indicates whether the value is a known member of the ListMonitorsParamsType2 enum.
+func (e ListMonitorsParamsType2) Valid() bool {
+	switch e {
+	case ListMonitorsParamsType2All:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ListMonitorsParamsStatus.
 const (
 	ListMonitorsParamsStatusActive   ListMonitorsParamsStatus = "active"
@@ -4036,18 +5188,102 @@ func (e WebsetsGetParamsExpand) Valid() bool {
 	}
 }
 
-// AgentBudget Optional per-run spending and duration limits for the metered `auto` and `ultra` efforts. Runs that finish early may cost less than the limit.
+// Defines values for MonitorEventWebhookParamsUserAgent.
+const (
+	MonitorEventWebhookParamsUserAgentExaWebhook10 MonitorEventWebhookParamsUserAgent = "Exa-Webhook/1.0"
+)
+
+// Valid indicates whether the value is a known member of the MonitorEventWebhookParamsUserAgent enum.
+func (e MonitorEventWebhookParamsUserAgent) Valid() bool {
+	switch e {
+	case MonitorEventWebhookParamsUserAgentExaWebhook10:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MonitorEventWebhookParamsExaWebhookFormat.
+const (
+	MonitorEventWebhookParamsExaWebhookFormatMonitorEventV1 MonitorEventWebhookParamsExaWebhookFormat = "monitor-event.v1"
+)
+
+// Valid indicates whether the value is a known member of the MonitorEventWebhookParamsExaWebhookFormat enum.
+func (e MonitorEventWebhookParamsExaWebhookFormat) Valid() bool {
+	switch e {
+	case MonitorEventWebhookParamsExaWebhookFormatMonitorEventV1:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for WebhooksEventParamsUserAgent.
+const (
+	WebhooksEventParamsUserAgentExaWebhook10 WebhooksEventParamsUserAgent = "Exa-Webhook/1.0"
+)
+
+// Valid indicates whether the value is a known member of the WebhooksEventParamsUserAgent enum.
+func (e WebhooksEventParamsUserAgent) Valid() bool {
+	switch e {
+	case WebhooksEventParamsUserAgentExaWebhook10:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for WebhooksEventParamsExaWebhookFormat.
+const (
+	WebhooksEventParamsExaWebhookFormatWebsetsEventV1 WebhooksEventParamsExaWebhookFormat = "websets-event.v1"
+)
+
+// Valid indicates whether the value is a known member of the WebhooksEventParamsExaWebhookFormat enum.
+func (e WebhooksEventParamsExaWebhookFormat) Valid() bool {
+	switch e {
+	case WebhooksEventParamsExaWebhookFormatWebsetsEventV1:
+		return true
+	default:
+		return false
+	}
+}
+
+// AgentApiKeyBudgetExceededResponse defines model for AgentApiKeyBudgetExceededResponse.
+type AgentApiKeyBudgetExceededResponse struct {
+	// Error Machine-readable error tag.
+	Error AgentApiKeyBudgetExceededResponseError `json:"error"`
+
+	// Message What went wrong and how to resolve it.
+	Message string `json:"message"`
+
+	// Path Request path that failed.
+	Path string `json:"path"`
+
+	// RequestId ID of the failed request, for support.
+	RequestId string `json:"requestId"`
+
+	// StatusCode HTTP status code of the response.
+	StatusCode int `json:"statusCode"`
+
+	// Timestamp When the error occurred.
+	Timestamp time.Time `json:"timestamp"`
+}
+
+// AgentApiKeyBudgetExceededResponseError Machine-readable error tag.
+type AgentApiKeyBudgetExceededResponseError string
+
+// AgentBudget Per-run cost or contact-enrichment limits, depending on effort, and an `ultra` duration limit.
 type AgentBudget struct {
-	// MaxCostDollars Maximum amount this run can spend in US dollars. Accepts $1–$100 and applies only to `auto` and `ultra`; when omitted, the default cap is $5 for `auto` and $20 for `ultra`.
+	// MaxCostDollars Accepts $1 to $100. For `auto` and `ultra`, caps total run cost with default caps of $5 and $20 respectively. For fixed efforts, caps contact-enrichment calls using the budget remaining after the fixed request price, without limiting research or reasoning steps. Fixed efforts have no default cap, and an explicit cap must cover the fixed request price.
 	MaxCostDollars *float32 `json:"maxCostDollars,omitempty"`
 
 	// MaxDurationSeconds Soft wall-clock ceiling for the run in seconds. Accepts 300–10,800 (5 minutes to 3 hours) and applies only to `ultra`. As the run approaches the limit, the agent stops starting new work and returns what it has found with `stopReason: "time_limit_reached"`.
 	MaxDurationSeconds *int `json:"maxDurationSeconds,omitempty"`
 }
 
-// AgentBudgetOutput Optional per-run spending and duration limits for the metered `auto` and `ultra` efforts. Runs that finish early may cost less than the limit.
+// AgentBudgetOutput Per-run cost or contact-enrichment limits, depending on effort, and an `ultra` duration limit.
 type AgentBudgetOutput struct {
-	// MaxCostDollars Maximum amount this run can spend in US dollars. Accepts $1–$100 and applies only to `auto` and `ultra`; when omitted, the default cap is $5 for `auto` and $20 for `ultra`.
+	// MaxCostDollars Accepts $1 to $100. For `auto` and `ultra`, caps total run cost with default caps of $5 and $20 respectively. For fixed efforts, caps contact-enrichment calls using the budget remaining after the fixed request price, without limiting research or reasoning steps. Fixed efforts have no default cap, and an explicit cap must cover the fixed request price.
 	MaxCostDollars *float32 `json:"maxCostDollars,omitempty"`
 
 	// MaxDurationSeconds Soft wall-clock ceiling for the run in seconds. Accepts 300–10,800 (5 minutes to 3 hours) and applies only to `ultra`. As the run approaches the limit, the agent stops starting new work and returns what it has found with `stopReason: "time_limit_reached"`.
@@ -4066,6 +5302,9 @@ type AgentCitation struct {
 // AgentCostDollars defines model for AgentCostDollars.
 type AgentCostDollars struct {
 	AgentCompute float32 `json:"agentCompute"`
+
+	// Browse USD billed for the Agent's browser use, included in `total`. Present only when the run recorded browser spend, which can include a failed or timed-out browser attempt.
+	Browse *float32 `json:"browse,omitempty"`
 
 	// DataSources Per-provider cost in dollars for Exa Connect data sources used during the run. Keys are provider names (e.g. `fiber`, `similarweb`). Only providers with non-zero usage are included.
 	DataSources  *AgentDataSourceCost `json:"dataSources,omitempty"`
@@ -4137,6 +5376,9 @@ type AgentRun struct {
 
 	// CreatedAt When the run was created
 	CreatedAt time.Time `json:"createdAt"`
+
+	// Error Why the run failed. `null` unless `status` is `failed`.
+	Error *AgentError `json:"error"`
 
 	// Id Agent run ID. New run IDs are returned with the `agent_run_` prefix.
 	Id      AgentRunId       `json:"id"`
@@ -4214,7 +5456,7 @@ type AgentRunOutput struct {
 
 // AgentRunRequest Canonicalized request fields stored with the run.
 type AgentRunRequest struct {
-	// Budget Optional per-run spending and duration limits for the metered `auto` and `ultra` efforts. Runs that finish early may cost less than the limit.
+	// Budget Per-run cost or contact-enrichment limits, depending on effort, and an `ultra` duration limit.
 	Budget *AgentBudgetOutput `json:"budget,omitempty"`
 
 	// DataSources Exa Connect data providers configured for the run.
@@ -4253,7 +5495,7 @@ type AgentStopReason struct {
 	union json.RawMessage
 }
 
-// AgentStopReason0 The agent finished the task.
+// AgentStopReason0 The agent finished the task before reaching any limit.
 type AgentStopReason0 string
 
 // AgentStopReason1 The run reached `budget.maxCostDollars`.
@@ -4380,7 +5622,7 @@ type AnswerResponse struct {
 		// Image The URL of an image associated with the search result, if available.
 		Image *string `json:"image,omitempty"`
 
-		// PublishedDate An estimate of the creation date, from parsing HTML content. Format is YYYY-MM-DD.
+		// PublishedDate An estimate of the creation date, from parsing HTML content, as an ISO 8601 date-time in UTC (`YYYY-MM-DDTHH:mm:ss.sssZ`). A date known only to the day has the time `00:00:00.000Z`.
 		PublishedDate *time.Time `json:"publishedDate,omitempty"`
 
 		// Text The full text content of each source. Only present when text contents are requested.
@@ -4432,7 +5674,7 @@ type AnswerStreamCitationsChunkOutput struct {
 		// Image The URL of an image associated with the search result, if available.
 		Image *string `json:"image,omitempty"`
 
-		// PublishedDate An estimate of the creation date, from parsing HTML content. Format is YYYY-MM-DD.
+		// PublishedDate An estimate of the creation date, from parsing HTML content, as an ISO 8601 date-time in UTC (`YYYY-MM-DDTHH:mm:ss.sssZ`). A date known only to the day has the time `00:00:00.000Z`.
 		PublishedDate *time.Time `json:"publishedDate,omitempty"`
 
 		// Text The full text content of each source. Only present when text contents are requested.
@@ -4578,6 +5820,9 @@ type BatchMonitorsRequest struct {
 
 		// Status Filter by monitor status
 		Status *BatchMonitorsRequestFilterStatus `json:"status,omitempty"`
+
+		// Type Defaults to search monitors. Pass url for URL monitors or all for both.
+		Type *BatchMonitorsRequest_Filter_Type `json:"type,omitempty"`
 	} `json:"filter"`
 
 	// Limit Maximum number of monitors to process in a single request. Defaults to 50, maximum 500.
@@ -4590,6 +5835,20 @@ type BatchMonitorsRequestAction string
 // BatchMonitorsRequestFilterStatus Filter by monitor status
 type BatchMonitorsRequestFilterStatus string
 
+// BatchMonitorsRequestFilterType0 defines model for BatchMonitorsRequest.Filter.Type.0.
+type BatchMonitorsRequestFilterType0 string
+
+// BatchMonitorsRequestFilterType1 defines model for BatchMonitorsRequest.Filter.Type.1.
+type BatchMonitorsRequestFilterType1 string
+
+// BatchMonitorsRequestFilterType2 defines model for BatchMonitorsRequest.Filter.Type.2.
+type BatchMonitorsRequestFilterType2 string
+
+// BatchMonitorsRequest_Filter_Type Defaults to search monitors. Pass url for URL monitors or all for both.
+type BatchMonitorsRequest_Filter_Type struct {
+	union json.RawMessage
+}
+
 // BatchMonitorsResponse defines model for BatchMonitorsResponse.
 type BatchMonitorsResponse struct {
 	// Action The action that was performed
@@ -4601,7 +5860,7 @@ type BatchMonitorsResponse struct {
 	// DryRun Whether this was a dry run
 	DryRun bool `json:"dry_run"`
 
-	// HasMore Whether there are more monitors matching the filter. If `true`, repeat the request to process the next batch.
+	// HasMore Whether there are more monitors matching the filter. If `true`, repeat the request to process the next batch (for `pause` or `unpause`, include `filter.status` so each repeat advances past already-updated monitors).
 	HasMore bool `json:"has_more"`
 
 	// Ids The IDs of the monitors that were affected
@@ -4742,13 +6001,19 @@ type ContentsOptionsSubpageTarget1 = []string
 // ContentsOptionsText0 If true, returns full page text with default settings. If false, disables text return.
 type ContentsOptionsText0 = bool
 
-// ContentsOptionsText1 Advanced options for controlling text extraction. Use this when you need to limit text length or include HTML structure. Set `maxAgeHours: 0` to apply `includeHtmlTags`, `verbosity`, and section filters to freshly fetched content.
+// ContentsOptionsText1 Advanced options for controlling text extraction. Use this when you need to limit text length or include HTML structure. `verbosity` and section filters apply to any page Exa holds with section structure, whether cached or fetched live.
 type ContentsOptionsText1 struct {
 	ExcludeSections *[]ContentsOptionsText1ExcludeSections `json:"excludeSections,omitempty"`
 	IncludeHtmlTags *bool                                  `json:"includeHtmlTags,omitempty"`
 	IncludeSections *[]ContentsOptionsText1IncludeSections `json:"includeSections,omitempty"`
-	MaxCharacters   *int                                   `json:"maxCharacters,omitempty"`
-	Verbosity       *ContentsOptionsText1Verbosity         `json:"verbosity,omitempty"`
+
+	// LinkStyle Keeps the page's links in the returned text, in the chosen format. Links are removed from the text when omitted.
+	//
+	// - `full`: Each link as a markdown link, `[anchor](url)`.
+	// - `citation`: Each link as a numbered reference, `[anchor][n]`, with the URLs listed as `[n]: url` at the end of the text. A `maxCharacters` limit can cut off the list.
+	LinkStyle     *ContentsOptions_Text_1_LinkStyle `json:"linkStyle,omitempty"`
+	MaxCharacters *int                              `json:"maxCharacters,omitempty"`
+	Verbosity     *ContentsOptionsText1Verbosity    `json:"verbosity,omitempty"`
 }
 
 // ContentsOptionsText1ExcludeSections defines model for ContentsOptions.Text.1.ExcludeSections.
@@ -4756,6 +6021,20 @@ type ContentsOptionsText1ExcludeSections string
 
 // ContentsOptionsText1IncludeSections defines model for ContentsOptions.Text.1.IncludeSections.
 type ContentsOptionsText1IncludeSections string
+
+// ContentsOptionsText1LinkStyle0 Each link as a markdown link, `[anchor](url)`.
+type ContentsOptionsText1LinkStyle0 string
+
+// ContentsOptionsText1LinkStyle1 Each link as a numbered reference, `[anchor][n]`, with the URLs listed as `[n]: url` at the end of the text. A `maxCharacters` limit can cut off the list.
+type ContentsOptionsText1LinkStyle1 string
+
+// ContentsOptions_Text_1_LinkStyle Keeps the page's links in the returned text, in the chosen format. Links are removed from the text when omitted.
+//
+// - `full`: Each link as a markdown link, `[anchor](url)`.
+// - `citation`: Each link as a numbered reference, `[anchor][n]`, with the URLs listed as `[n]: url` at the end of the text. A `maxCharacters` limit can cut off the list.
+type ContentsOptions_Text_1_LinkStyle struct {
+	union json.RawMessage
+}
 
 // ContentsOptionsText1Verbosity Controls text rendering verbosity. compact focuses on main content, standard includes more surrounding page context, and full requests the most complete rendered text. Some pages may produce identical standard and full output.
 type ContentsOptionsText1Verbosity string
@@ -4861,13 +6140,19 @@ type ContentsRequestSubpageTarget1 = []string
 // ContentsRequestText0 If true, returns full page text with default settings. If false, disables text return.
 type ContentsRequestText0 = bool
 
-// ContentsRequestText1 Advanced options for controlling text extraction. Use this when you need to limit text length or include HTML structure. Set `maxAgeHours: 0` to apply `includeHtmlTags`, `verbosity`, and section filters to freshly fetched content.
+// ContentsRequestText1 Advanced options for controlling text extraction. Use this when you need to limit text length or include HTML structure. `verbosity` and section filters apply to any page Exa holds with section structure, whether cached or fetched live.
 type ContentsRequestText1 struct {
 	ExcludeSections *[]ContentsRequestText1ExcludeSections `json:"excludeSections,omitempty"`
 	IncludeHtmlTags *bool                                  `json:"includeHtmlTags,omitempty"`
 	IncludeSections *[]ContentsRequestText1IncludeSections `json:"includeSections,omitempty"`
-	MaxCharacters   *int                                   `json:"maxCharacters,omitempty"`
-	Verbosity       *ContentsRequestText1Verbosity         `json:"verbosity,omitempty"`
+
+	// LinkStyle Keeps the page's links in the returned text, in the chosen format. Links are removed from the text when omitted.
+	//
+	// - `full`: Each link as a markdown link, `[anchor](url)`.
+	// - `citation`: Each link as a numbered reference, `[anchor][n]`, with the URLs listed as `[n]: url` at the end of the text. A `maxCharacters` limit can cut off the list.
+	LinkStyle     *ContentsRequest_Text_1_LinkStyle `json:"linkStyle,omitempty"`
+	MaxCharacters *int                              `json:"maxCharacters,omitempty"`
+	Verbosity     *ContentsRequestText1Verbosity    `json:"verbosity,omitempty"`
 }
 
 // ContentsRequestText1ExcludeSections defines model for ContentsRequest.Text.1.ExcludeSections.
@@ -4875,6 +6160,20 @@ type ContentsRequestText1ExcludeSections string
 
 // ContentsRequestText1IncludeSections defines model for ContentsRequest.Text.1.IncludeSections.
 type ContentsRequestText1IncludeSections string
+
+// ContentsRequestText1LinkStyle0 Each link as a markdown link, `[anchor](url)`.
+type ContentsRequestText1LinkStyle0 string
+
+// ContentsRequestText1LinkStyle1 Each link as a numbered reference, `[anchor][n]`, with the URLs listed as `[n]: url` at the end of the text. A `maxCharacters` limit can cut off the list.
+type ContentsRequestText1LinkStyle1 string
+
+// ContentsRequest_Text_1_LinkStyle Keeps the page's links in the returned text, in the chosen format. Links are removed from the text when omitted.
+//
+// - `full`: Each link as a markdown link, `[anchor](url)`.
+// - `citation`: Each link as a numbered reference, `[anchor][n]`, with the URLs listed as `[n]: url` at the end of the text. A `maxCharacters` limit can cut off the list.
+type ContentsRequest_Text_1_LinkStyle struct {
+	union json.RawMessage
+}
 
 // ContentsRequestText1Verbosity Controls text rendering verbosity. compact focuses on main content, standard includes more surrounding page context, and full requests the most complete rendered text. Some pages may produce identical standard and full output.
 type ContentsRequestText1Verbosity string
@@ -4931,7 +6230,7 @@ type ContentsResponseStatusesStatus string
 
 // CostDollarsOutput Estimated dollar cost of the request. Which fields appear depends on the endpoint.
 type CostDollarsOutput struct {
-	// Contents Estimated cost breakdown for standalone content retrieval (text, highlights, and summaries billed outside the bundled search price).
+	// Contents Cost breakdown for `/contents` requests.
 	Contents *struct {
 		// Highlights Cost of highlight extraction.
 		Highlights *float32 `json:"highlights,omitempty"`
@@ -4952,7 +6251,7 @@ type CostDollarsOutput struct {
 		Neural *float32 `json:"neural,omitempty"`
 	} `json:"search,omitempty"`
 
-	// Summary Cost of synthesized summary generation for search requests.
+	// Summary Cost of per-result summaries requested with `contents.summary` on `/search` and `/findSimilar` requests.
 	Summary *float32 `json:"summary,omitempty"`
 
 	// Total Estimated total dollar cost for the completed request. This response value is not an invoice record.
@@ -4961,7 +6260,10 @@ type CostDollarsOutput struct {
 
 // CreateAgentRunRequest defines model for CreateAgentRunRequest.
 type CreateAgentRunRequest struct {
-	// Budget Optional per-run spending and duration limits for the metered `auto` and `ultra` efforts. Runs that finish early may cost less than the limit.
+	// Browse Lets the Agent use a cloud browser during the run when search and page contents can't answer. Only used with `auto` and `ultra` effort. Off by default.
+	Browse *bool `json:"browse,omitempty"`
+
+	// Budget Per-run cost or contact-enrichment limits, depending on effort, and an `ultra` duration limit.
 	Budget *AgentBudget `json:"budget,omitempty"`
 
 	// DataSources Exa Connect data providers to enable for the run. Each entry enables all of that provider's tools.
@@ -5137,11 +6439,16 @@ type CreateSearchMonitorParameters struct {
 	Name *string `json:"name,omitempty"`
 
 	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
-	OutputSchema *SearchMonitorOutputSchema `json:"outputSchema,omitempty"`
-	Search       SearchMonitorSearch        `json:"search"`
-	Trigger      *SearchMonitorTrigger      `json:"trigger,omitempty"`
-	Webhook      SearchMonitorWebhook       `json:"webhook"`
+	OutputSchema *SearchMonitorOutputSchema         `json:"outputSchema,omitempty"`
+	Search       SearchMonitorSearch                `json:"search"`
+	Trigger      *SearchMonitorTrigger              `json:"trigger,omitempty"`
+	Type         *CreateSearchMonitorParametersType `json:"type,omitempty"`
+	Url          interface{}                        `json:"url,omitempty"`
+	Webhook      SearchMonitorWebhook               `json:"webhook"`
 }
+
+// CreateSearchMonitorParametersType defines model for CreateSearchMonitorParameters.Type.
+type CreateSearchMonitorParametersType string
 
 // CreateSearchMonitorResponse defines model for CreateSearchMonitorResponse.
 type CreateSearchMonitorResponse struct {
@@ -5164,11 +6471,14 @@ type CreateSearchMonitorResponse struct {
 	OutputSchema *SearchMonitorOutputSchemaOutput `json:"outputSchema"`
 	Search       SearchMonitorSearchOutput        `json:"search"`
 
-	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors can only be triggered manually. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
 	Status CreateSearchMonitorResponseStatus `json:"status"`
 
 	// Trigger The interval-based schedule for automatic runs. Null if no schedule is set.
 	Trigger *SearchMonitorTriggerOutput `json:"trigger"`
+
+	// Type The type of monitor.
+	Type CreateSearchMonitorResponseType `json:"type"`
 
 	// UpdatedAt When the monitor was last updated
 	UpdatedAt time.Time                  `json:"updatedAt"`
@@ -5178,8 +6488,238 @@ type CreateSearchMonitorResponse struct {
 	WebhookSecret string `json:"webhookSecret"`
 }
 
-// CreateSearchMonitorResponseStatus The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors can only be triggered manually. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+// CreateSearchMonitorResponseStatus The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
 type CreateSearchMonitorResponseStatus string
+
+// CreateSearchMonitorResponseType The type of monitor.
+type CreateSearchMonitorResponseType string
+
+// CreateUrlMonitorParameters Examples: {"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"instructions":"Report price changes.","type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"outputSchema":{"properties":{"price":{"type":"number"}},"required":["price"],"type":"object"},"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"instructions":"Report price changes.","outputSchema":{"properties":{"price":{"type":"number"}},"required":["price"],"type":"object"},"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}
+type CreateUrlMonitorParameters struct {
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata,omitempty"`
+
+	// Name An optional name for the monitor
+	Name *string `json:"name,omitempty"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchema     `json:"outputSchema,omitempty"`
+	Trigger      *SearchMonitorTrigger          `json:"trigger,omitempty"`
+	Type         CreateUrlMonitorParametersType `json:"type"`
+
+	// Url The HTTP or HTTPS URL to check.
+	Url *string `json:"url,omitempty"`
+
+	// Urls Unique pages to check, in response order. Send either url or urls, not both.
+	Urls    *[]string            `json:"urls,omitempty"`
+	Webhook SearchMonitorWebhook `json:"webhook"`
+	union   json.RawMessage
+}
+
+// CreateUrlMonitorParametersType defines model for CreateUrlMonitorParameters.Type.
+type CreateUrlMonitorParametersType string
+
+// CreateUrlMonitorParameters0 Examples: {"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"instructions":"Report price changes.","type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"outputSchema":{"properties":{"price":{"type":"number"}},"required":["price"],"type":"object"},"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"instructions":"Report price changes.","outputSchema":{"properties":{"price":{"type":"number"}},"required":["price"],"type":"object"},"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}
+type CreateUrlMonitorParameters0 struct {
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata,omitempty"`
+
+	// Name An optional name for the monitor
+	Name *string `json:"name,omitempty"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchema      `json:"outputSchema,omitempty"`
+	Trigger      *SearchMonitorTrigger           `json:"trigger,omitempty"`
+	Type         CreateUrlMonitorParameters0Type `json:"type"`
+
+	// Url The HTTP or HTTPS URL to check.
+	Url     string               `json:"url"`
+	Webhook SearchMonitorWebhook `json:"webhook"`
+}
+
+// CreateUrlMonitorParameters0Type defines model for CreateUrlMonitorParameters.0.Type.
+type CreateUrlMonitorParameters0Type string
+
+// CreateUrlMonitorParameters1 Examples: {"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"instructions":"Report price changes.","type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"outputSchema":{"properties":{"price":{"type":"number"}},"required":["price"],"type":"object"},"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}, {"instructions":"Report price changes.","outputSchema":{"properties":{"price":{"type":"number"}},"required":["price"],"type":"object"},"type":"url","urls":["https://shop.example.com/ipad","https://shop.example.com/pencil"],"webhook":{"url":"https://hooks.acme.io/monitors"}}
+type CreateUrlMonitorParameters1 struct {
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata,omitempty"`
+
+	// Name An optional name for the monitor
+	Name *string `json:"name,omitempty"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchema      `json:"outputSchema,omitempty"`
+	Trigger      *SearchMonitorTrigger           `json:"trigger,omitempty"`
+	Type         CreateUrlMonitorParameters1Type `json:"type"`
+
+	// Urls Unique pages to check, in response order. Send either url or urls, not both.
+	Urls    []string             `json:"urls"`
+	Webhook SearchMonitorWebhook `json:"webhook"`
+}
+
+// CreateUrlMonitorParameters1Type defines model for CreateUrlMonitorParameters.1.Type.
+type CreateUrlMonitorParameters1Type string
+
+// CreateUrlMonitorResponse defines model for CreateUrlMonitorResponse.
+type CreateUrlMonitorResponse struct {
+	// CreatedAt When the monitor was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// Id The unique identifier for the monitor
+	Id string `json:"id"`
+
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata for your own tracking. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata"`
+
+	// Name An optional display name
+	Name *string `json:"name"`
+
+	// NextRunAt When the next scheduled run will occur. Null if no trigger is set.
+	NextRunAt *time.Time `json:"nextRunAt"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchemaOutput `json:"outputSchema,omitempty"`
+
+	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+	Status CreateUrlMonitorResponseStatus `json:"status"`
+
+	// Trigger The interval-based schedule for automatic runs. Null if no schedule is set.
+	Trigger *SearchMonitorTriggerOutput `json:"trigger"`
+
+	// Type The type of monitor.
+	Type CreateUrlMonitorResponseType `json:"type"`
+
+	// UpdatedAt When the monitor was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+
+	// Url The HTTP or HTTPS URL to check.
+	Url *string `json:"url,omitempty"`
+
+	// Urls Unique pages to check, in response order. Send either url or urls, not both.
+	Urls    *[]string                  `json:"urls,omitempty"`
+	Webhook SearchMonitorWebhookOutput `json:"webhook"`
+
+	// WebhookSecret The secret used to verify webhook signatures. This is only returned once at creation time. Store it securely.
+	WebhookSecret string `json:"webhookSecret"`
+	union         json.RawMessage
+}
+
+// CreateUrlMonitorResponseStatus The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+type CreateUrlMonitorResponseStatus string
+
+// CreateUrlMonitorResponseType The type of monitor.
+type CreateUrlMonitorResponseType string
+
+// CreateUrlMonitorResponse0 defines model for CreateUrlMonitorResponse.0.
+type CreateUrlMonitorResponse0 struct {
+	// CreatedAt When the monitor was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// Id The unique identifier for the monitor
+	Id string `json:"id"`
+
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata for your own tracking. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata"`
+
+	// Name An optional display name
+	Name *string `json:"name"`
+
+	// NextRunAt When the next scheduled run will occur. Null if no trigger is set.
+	NextRunAt *time.Time `json:"nextRunAt"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchemaOutput `json:"outputSchema,omitempty"`
+
+	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+	Status CreateUrlMonitorResponse0Status `json:"status"`
+
+	// Trigger The interval-based schedule for automatic runs. Null if no schedule is set.
+	Trigger *SearchMonitorTriggerOutput `json:"trigger"`
+
+	// Type The type of monitor.
+	Type CreateUrlMonitorResponse0Type `json:"type"`
+
+	// UpdatedAt When the monitor was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+
+	// Url The HTTP or HTTPS URL to check.
+	Url     string                     `json:"url"`
+	Webhook SearchMonitorWebhookOutput `json:"webhook"`
+
+	// WebhookSecret The secret used to verify webhook signatures. This is only returned once at creation time. Store it securely.
+	WebhookSecret string `json:"webhookSecret"`
+}
+
+// CreateUrlMonitorResponse0Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+type CreateUrlMonitorResponse0Status string
+
+// CreateUrlMonitorResponse0Type The type of monitor.
+type CreateUrlMonitorResponse0Type string
+
+// CreateUrlMonitorResponse1 defines model for CreateUrlMonitorResponse.1.
+type CreateUrlMonitorResponse1 struct {
+	// CreatedAt When the monitor was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// Id The unique identifier for the monitor
+	Id string `json:"id"`
+
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata for your own tracking. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata"`
+
+	// Name An optional display name
+	Name *string `json:"name"`
+
+	// NextRunAt When the next scheduled run will occur. Null if no trigger is set.
+	NextRunAt *time.Time `json:"nextRunAt"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchemaOutput `json:"outputSchema,omitempty"`
+
+	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+	Status CreateUrlMonitorResponse1Status `json:"status"`
+
+	// Trigger The interval-based schedule for automatic runs. Null if no schedule is set.
+	Trigger *SearchMonitorTriggerOutput `json:"trigger"`
+
+	// Type The type of monitor.
+	Type CreateUrlMonitorResponse1Type `json:"type"`
+
+	// UpdatedAt When the monitor was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+
+	// Urls Unique pages to check, in response order. Send either url or urls, not both.
+	Urls    []string                   `json:"urls"`
+	Webhook SearchMonitorWebhookOutput `json:"webhook"`
+
+	// WebhookSecret The secret used to verify webhook signatures. This is only returned once at creation time. Store it securely.
+	WebhookSecret string `json:"webhookSecret"`
+}
+
+// CreateUrlMonitorResponse1Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+type CreateUrlMonitorResponse1Status string
+
+// CreateUrlMonitorResponse1Type The type of monitor.
+type CreateUrlMonitorResponse1Type string
 
 // CreateWebhookParameters defines model for CreateWebhookParameters.
 type CreateWebhookParameters struct {
@@ -5352,6 +6892,123 @@ type CustomEntity struct {
 
 // CustomEntityType defines model for CustomEntity.Type.
 type CustomEntityType string
+
+// DecisionAnswerOutput defines model for DecisionAnswerOutput.
+type DecisionAnswerOutput struct {
+	union json.RawMessage
+}
+
+// DecisionChoiceAnswerOutput defines model for DecisionChoiceAnswerOutput.
+type DecisionChoiceAnswerOutput struct {
+	// Choice The most likely option.
+	Choice string `json:"choice"`
+
+	// Confidence The model's confidence in the answer, from 0 to 1.
+	Confidence float32 `json:"confidence"`
+
+	// Probabilities The probability of each option, keyed by option.
+	Probabilities map[string]float32             `json:"probabilities"`
+	Type          DecisionChoiceAnswerOutputType `json:"type"`
+}
+
+// DecisionChoiceAnswerOutputType defines model for DecisionChoiceAnswerOutput.Type.
+type DecisionChoiceAnswerOutputType string
+
+// DecisionChoiceQuestion A pick among named options. Answered with one option, a probability for each and a confidence.
+type DecisionChoiceQuestion struct {
+	// Criteria 2 to 255 options. Each key is an option the answer can return, and each value describes when it applies.
+	Criteria map[string]string `json:"criteria"`
+
+	// Instructions What to decide, in plain language.
+	Instructions string                     `json:"instructions"`
+	Type         DecisionChoiceQuestionType `json:"type"`
+}
+
+// DecisionChoiceQuestionType defines model for DecisionChoiceQuestion.Type.
+type DecisionChoiceQuestionType string
+
+// DecisionNoulAnswerOutput defines model for DecisionNoulAnswerOutput.
+type DecisionNoulAnswerOutput struct {
+	// Noul Probability from 0 to 1 that the statement is true.
+	Noul float32                      `json:"noul"`
+	Type DecisionNoulAnswerOutputType `json:"type"`
+}
+
+// DecisionNoulAnswerOutputType defines model for DecisionNoulAnswerOutput.Type.
+type DecisionNoulAnswerOutputType string
+
+// DecisionNoulQuestion A yes/no question, written as a statement that is true or false. Answered with the probability that it is true.
+type DecisionNoulQuestion struct {
+	// Criteria What makes the statement true and what makes it false.
+	Criteria *struct {
+		// False When the statement is false.
+		False string `json:"false"`
+
+		// True When the statement is true.
+		True string `json:"true"`
+	} `json:"criteria,omitempty"`
+
+	// Instructions What to decide, in plain language.
+	Instructions string                   `json:"instructions"`
+	Type         DecisionNoulQuestionType `json:"type"`
+}
+
+// DecisionNoulQuestionType defines model for DecisionNoulQuestion.Type.
+type DecisionNoulQuestionType string
+
+// DecisionQuestion defines model for DecisionQuestion.
+type DecisionQuestion struct {
+	union json.RawMessage
+}
+
+// DecisionRefusalOutput No answer for this question. Handle it as its own outcome, not as false, the first option or a zero score.
+type DecisionRefusalOutput struct {
+	Type DecisionRefusalOutputType `json:"type"`
+}
+
+// DecisionRefusalOutputType defines model for DecisionRefusalOutput.Type.
+type DecisionRefusalOutputType string
+
+// DecisionScoreAnswerOutput defines model for DecisionScoreAnswerOutput.
+type DecisionScoreAnswerOutput struct {
+	// Confidence The model's confidence in the answer, from 0 to 1.
+	Confidence float32 `json:"confidence"`
+
+	// Legend Each level's description from the question's `criteria`, keyed by the level's index from 0 as a string.
+	Legend map[string]string `json:"legend"`
+
+	// Probabilities The probability of each level, keyed by the level's index as in `legend`.
+	Probabilities map[string]float32 `json:"probabilities"`
+
+	// Score Probability-weighted mean of the level indices, from 0 to the number of levels minus 1. Can be fractional.
+	Score float32                       `json:"score"`
+	Type  DecisionScoreAnswerOutputType `json:"type"`
+}
+
+// DecisionScoreAnswerOutputType defines model for DecisionScoreAnswerOutput.Type.
+type DecisionScoreAnswerOutputType string
+
+// DecisionScoreQuestion A rating against ordered levels. Answered with the probability-weighted mean of the level indices, a probability for each level and a confidence.
+type DecisionScoreQuestion struct {
+	// Criteria 2 to 10 levels, lowest first. Levels are indexed from 0.
+	Criteria []string `json:"criteria"`
+
+	// Instructions What to decide, in plain language.
+	Instructions string                    `json:"instructions"`
+	Type         DecisionScoreQuestionType `json:"type"`
+}
+
+// DecisionScoreQuestionType defines model for DecisionScoreQuestion.Type.
+type DecisionScoreQuestionType string
+
+// DecisionsInput Typed questions answered from the search results and returned in `decisions`, beside the usual `results`. Works with every search type, including `lite`. Not available under HIPAA, including `compliance: "hipaa"`. Such a request is rejected with a 400. When the query, `decisions.decisionPrompt` and `decisions.questions` together are too long to judge beside the results, the request is rejected with a 400 naming what to shorten.
+type DecisionsInput struct {
+	// DecisionPrompt Guidance applied to every question, such as which company the questions are about or which sources count as evidence. At most 5,000 characters.
+	DecisionPrompt *string `json:"decisionPrompt,omitempty"`
+
+	// Questions 1 to 100 named questions. Each answer is returned under the question's name. Names are 1 to 64 letters, digits, underscores or hyphens. A question's name, instructions and criteria together are at most 5,000 characters, and all questions' together at most 15,000.
+	Questions map[string]DecisionQuestion `json:"questions"`
+}
 
 // DeleteAgentRunResponse defines model for DeleteAgentRunResponse.
 type DeleteAgentRunResponse struct {
@@ -5916,9 +7573,6 @@ type FindSimilarResult struct {
 	// Favicon The URL of the favicon for the search result's domain.
 	Favicon *string `json:"favicon,omitempty"`
 
-	// HighlightScores Array of cosine similarity scores for each highlighted snippet.
-	HighlightScores *[]float32 `json:"highlightScores,omitempty"`
-
 	// Highlights Array of highlights extracted from the search result content.
 	Highlights *[]string `json:"highlights,omitempty"`
 
@@ -5928,7 +7582,7 @@ type FindSimilarResult struct {
 	// Image The URL of an image associated with the search result, if available.
 	Image *string `json:"image,omitempty"`
 
-	// PublishedDate An estimate of the creation date, from parsing HTML content. Format is YYYY-MM-DD.
+	// PublishedDate An estimate of the creation date, from parsing HTML content, as an ISO 8601 date-time in UTC (`YYYY-MM-DDTHH:mm:ss.sssZ`). A date known only to the day has the time `00:00:00.000Z`.
 	PublishedDate *time.Time `json:"publishedDate,omitempty"`
 
 	// Score Similarity score between the source url and the result. Higher values mean more similar; the scale is not normalized, so compare scores only within a single response.
@@ -5948,7 +7602,7 @@ type FindSimilarResult struct {
 		// Image The URL of an image associated with the search result, if available.
 		Image *string `json:"image,omitempty"`
 
-		// PublishedDate An estimate of the creation date, from parsing HTML content. Format is YYYY-MM-DD.
+		// PublishedDate An estimate of the creation date, from parsing HTML content, as an ISO 8601 date-time in UTC (`YYYY-MM-DDTHH:mm:ss.sssZ`). A date known only to the day has the time `00:00:00.000Z`.
 		PublishedDate *time.Time `json:"publishedDate,omitempty"`
 
 		// Title The title of the search result.
@@ -6142,7 +7796,7 @@ type ListMonitorsResponse struct {
 // ListSearchMonitorRunsResponse defines model for ListSearchMonitorRunsResponse.
 type ListSearchMonitorRunsResponse struct {
 	// Data The list of runs
-	Data []SearchMonitorRun `json:"data"`
+	Data []ListSearchMonitorRunsResponse_Data_Item `json:"data"`
 
 	// HasMore Whether there are more results
 	HasMore bool `json:"hasMore"`
@@ -6151,16 +7805,26 @@ type ListSearchMonitorRunsResponse struct {
 	NextCursor *string `json:"nextCursor,omitempty"`
 }
 
+// ListSearchMonitorRunsResponse_Data_Item defines model for ListSearchMonitorRunsResponse.data.Item.
+type ListSearchMonitorRunsResponse_Data_Item struct {
+	union json.RawMessage
+}
+
 // ListSearchMonitorsResponse defines model for ListSearchMonitorsResponse.
 type ListSearchMonitorsResponse struct {
 	// Data The list of monitors
-	Data []SearchMonitor `json:"data"`
+	Data []ListSearchMonitorsResponse_Data_Item `json:"data"`
 
 	// HasMore Whether there are more results
 	HasMore bool `json:"hasMore"`
 
 	// NextCursor Cursor for the next page
 	NextCursor *string `json:"nextCursor,omitempty"`
+}
+
+// ListSearchMonitorsResponse_Data_Item defines model for ListSearchMonitorsResponse.data.Item.
+type ListSearchMonitorsResponse_Data_Item struct {
+	union json.RawMessage
 }
 
 // ListWebhookAttemptsResponse defines model for ListWebhookAttemptsResponse.
@@ -6327,6 +7991,146 @@ type MonitorRunStatus string
 
 // MonitorRunType The type of the Monitor Run
 type MonitorRunType string
+
+// MonitorWebhookEvent defines model for MonitorWebhookEvent.
+type MonitorWebhookEvent struct {
+	union json.RawMessage
+}
+
+// MonitorWebhookEvent0 defines model for MonitorWebhookEvent.0.
+type MonitorWebhookEvent0 struct {
+	// CreatedAt When the event occurred
+	CreatedAt time.Time                  `json:"createdAt"`
+	Data      MonitorWebhookEvent_0_Data `json:"data"`
+
+	// Id The unique identifier for the event. A retried delivery repeats the id, so use it to ignore duplicates.
+	Id string `json:"id"`
+
+	// Object The type of object
+	Object MonitorWebhookEvent0Object `json:"object"`
+
+	// Type The type of event
+	Type MonitorWebhookEvent0Type `json:"type"`
+}
+
+// MonitorWebhookEvent_0_Data defines model for MonitorWebhookEvent.0.Data.
+type MonitorWebhookEvent_0_Data struct {
+	union json.RawMessage
+}
+
+// MonitorWebhookEvent0Object The type of object
+type MonitorWebhookEvent0Object string
+
+// MonitorWebhookEvent0Type The type of event
+type MonitorWebhookEvent0Type string
+
+// MonitorWebhookEvent1 defines model for MonitorWebhookEvent.1.
+type MonitorWebhookEvent1 struct {
+	// CreatedAt When the event occurred
+	CreatedAt time.Time                  `json:"createdAt"`
+	Data      MonitorWebhookEvent_1_Data `json:"data"`
+
+	// Id The unique identifier for the event. A retried delivery repeats the id, so use it to ignore duplicates.
+	Id string `json:"id"`
+
+	// Object The type of object
+	Object MonitorWebhookEvent1Object `json:"object"`
+
+	// Type The type of event
+	Type MonitorWebhookEvent1Type `json:"type"`
+}
+
+// MonitorWebhookEvent_1_Data defines model for MonitorWebhookEvent.1.Data.
+type MonitorWebhookEvent_1_Data struct {
+	union json.RawMessage
+}
+
+// MonitorWebhookEvent1Object The type of object
+type MonitorWebhookEvent1Object string
+
+// MonitorWebhookEvent1Type The type of event
+type MonitorWebhookEvent1Type string
+
+// MonitorWebhookEvent2 defines model for MonitorWebhookEvent.2.
+type MonitorWebhookEvent2 struct {
+	// CreatedAt When the event occurred
+	CreatedAt time.Time                  `json:"createdAt"`
+	Data      MonitorWebhookEvent_2_Data `json:"data"`
+
+	// Id The unique identifier for the event. A retried delivery repeats the id, so use it to ignore duplicates.
+	Id string `json:"id"`
+
+	// Object The type of object
+	Object MonitorWebhookEvent2Object `json:"object"`
+
+	// Type The type of event
+	Type MonitorWebhookEvent2Type `json:"type"`
+}
+
+// MonitorWebhookEvent_2_Data defines model for MonitorWebhookEvent.2.Data.
+type MonitorWebhookEvent_2_Data struct {
+	union json.RawMessage
+}
+
+// MonitorWebhookEvent2Object The type of object
+type MonitorWebhookEvent2Object string
+
+// MonitorWebhookEvent2Type The type of event
+type MonitorWebhookEvent2Type string
+
+// MonitorWebhookEvent3 defines model for MonitorWebhookEvent.3.
+type MonitorWebhookEvent3 struct {
+	// CreatedAt When the event occurred
+	CreatedAt time.Time                  `json:"createdAt"`
+	Data      MonitorWebhookEvent_3_Data `json:"data"`
+
+	// Id The unique identifier for the event. A retried delivery repeats the id, so use it to ignore duplicates.
+	Id string `json:"id"`
+
+	// Object The type of object
+	Object MonitorWebhookEvent3Object `json:"object"`
+
+	// Type The type of event
+	Type MonitorWebhookEvent3Type `json:"type"`
+}
+
+// MonitorWebhookEvent_3_Data defines model for MonitorWebhookEvent.3.Data.
+type MonitorWebhookEvent_3_Data struct {
+	union json.RawMessage
+}
+
+// MonitorWebhookEvent3Object The type of object
+type MonitorWebhookEvent3Object string
+
+// MonitorWebhookEvent3Type The type of event
+type MonitorWebhookEvent3Type string
+
+// MonitorWebhookEvent4 defines model for MonitorWebhookEvent.4.
+type MonitorWebhookEvent4 struct {
+	// CreatedAt When the event occurred
+	CreatedAt time.Time                  `json:"createdAt"`
+	Data      MonitorWebhookEvent_4_Data `json:"data"`
+
+	// Id The unique identifier for the event. A retried delivery repeats the id, so use it to ignore duplicates.
+	Id string `json:"id"`
+
+	// Object The type of object
+	Object MonitorWebhookEvent4Object `json:"object"`
+
+	// Type The type of event
+	Type MonitorWebhookEvent4Type `json:"type"`
+}
+
+// MonitorWebhookEvent_4_Data defines model for MonitorWebhookEvent.4.Data.
+type MonitorWebhookEvent_4_Data struct {
+	union json.RawMessage
+}
+
+// MonitorWebhookEvent4Object The type of object
+type MonitorWebhookEvent4Object string
+
+// MonitorWebhookEvent4Type The type of event
+type MonitorWebhookEvent4Type string
 
 // OutputSchemaObject defines model for OutputSchemaObject.
 type OutputSchemaObject struct {
@@ -6579,6 +8383,12 @@ type SearchCompanyEntityOutputPropertiesResearchNotableWorksType string
 // SearchCompanyEntityOutputType Entity discriminator.
 type SearchCompanyEntityOutputType string
 
+// SearchDecisionsOutput Answers to the request's `decisions`, judged from the highlights of the top results, up to 20 and no more than `numResults`. Probabilities, scores and confidences have at most 4 decimal places. Returned when `decisions` is set.
+type SearchDecisionsOutput struct {
+	// Answers One answer for every question, keyed by the question's name.
+	Answers map[string]DecisionAnswerOutput `json:"answers"`
+}
+
 // SearchMonitor defines model for SearchMonitor.
 type SearchMonitor struct {
 	// CreatedAt When the monitor was created
@@ -6600,19 +8410,25 @@ type SearchMonitor struct {
 	OutputSchema *SearchMonitorOutputSchemaOutput `json:"outputSchema"`
 	Search       SearchMonitorSearchOutput        `json:"search"`
 
-	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors can only be triggered manually. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
 	Status SearchMonitorStatus `json:"status"`
 
 	// Trigger The interval-based schedule for automatic runs. Null if no schedule is set.
 	Trigger *SearchMonitorTriggerOutput `json:"trigger"`
+
+	// Type The type of monitor.
+	Type SearchMonitorType `json:"type"`
 
 	// UpdatedAt When the monitor was last updated
 	UpdatedAt time.Time                  `json:"updatedAt"`
 	Webhook   SearchMonitorWebhookOutput `json:"webhook"`
 }
 
-// SearchMonitorStatus The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors can only be triggered manually. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+// SearchMonitorStatus The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
 type SearchMonitorStatus string
+
+// SearchMonitorType The type of monitor.
+type SearchMonitorType string
 
 // SearchMonitorContents Content extraction options applied to each search result. All fields are optional.
 type SearchMonitorContents struct {
@@ -6635,13 +8451,14 @@ type SearchMonitorContents struct {
 	// Highlights Text snippets the LLM identifies as most relevant from each page.
 	Highlights *SearchMonitorContents_Highlights `json:"highlights,omitempty"`
 
-	// Livecrawl Crawl strategy for fetching page content
+	// Livecrawl Deprecated. Use `maxAgeHours` instead. Does not guarantee freshly fetched content. Cannot be combined with `maxAgeHours`.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	Livecrawl *SearchMonitorContents_Livecrawl `json:"livecrawl,omitempty"`
 
 	// LivecrawlTimeout The timeout for livecrawling in milliseconds.
 	LivecrawlTimeout *int `json:"livecrawlTimeout,omitempty"`
 
-	// MaxAgeHours Maximum age of cached content, in hours, up to 720. Cached content younger than this is used, and older pages are fetched fresh. `0` always fetches fresh content and `-1` always uses the cache. When omitted, cached content is used when available and pages without it are fetched live.
+	// MaxAgeHours Maximum age of cached content, in hours, up to 720. Cached content younger than this is used, and older pages are fetched fresh. If that fetch fails, the latest cached copy, when there is one, is returned instead, whatever its age. `0` returns live content, fetched within the last 60 seconds. `-1` always uses the cache. By default, only cached content of any age is used.
 	MaxAgeHours *int `json:"maxAgeHours,omitempty"`
 
 	// SubpageTarget Term to find specific subpages of search results. Can be a single string or an array of strings.
@@ -6704,7 +8521,9 @@ type SearchMonitorContentsLivecrawl0 string
 // SearchMonitorContentsLivecrawl1 defines model for SearchMonitorContents.Livecrawl.1.
 type SearchMonitorContentsLivecrawl1 string
 
-// SearchMonitorContents_Livecrawl Crawl strategy for fetching page content
+// SearchMonitorContents_Livecrawl Deprecated. Use `maxAgeHours` instead. Does not guarantee freshly fetched content. Cannot be combined with `maxAgeHours`.
+//
+// Deprecated: this type has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 type SearchMonitorContents_Livecrawl struct {
 	union json.RawMessage
 }
@@ -6731,7 +8550,7 @@ type SearchMonitorContents_Summary struct {
 // SearchMonitorContentsText0 If true, returns full page text with default settings. If false, disables text return.
 type SearchMonitorContentsText0 = bool
 
-// SearchMonitorContentsText1 Advanced options for controlling text extraction. Use this when you need to limit text length or include HTML structure. Set `maxAgeHours: 0` to apply `includeHtmlTags`, `verbosity`, and section filters to freshly fetched content.
+// SearchMonitorContentsText1 Advanced options for controlling text extraction. Use this when you need to limit text length or include HTML structure. `verbosity` and section filters apply to any page Exa holds with section structure, whether cached or fetched live.
 type SearchMonitorContentsText1 struct {
 	ExcludeSections *[]SearchMonitorContentsText1ExcludeSections `json:"excludeSections,omitempty"`
 	IncludeHtmlTags *bool                                        `json:"includeHtmlTags,omitempty"`
@@ -6775,13 +8594,14 @@ type SearchMonitorContentsOutput struct {
 	// Highlights Text snippets the LLM identifies as most relevant from each page.
 	Highlights *SearchMonitorContentsOutput_Highlights `json:"highlights,omitempty"`
 
-	// Livecrawl Crawl strategy for fetching page content
+	// Livecrawl Deprecated. Use `maxAgeHours` instead. Does not guarantee freshly fetched content. Cannot be combined with `maxAgeHours`.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	Livecrawl *SearchMonitorContentsOutput_Livecrawl `json:"livecrawl,omitempty"`
 
 	// LivecrawlTimeout The timeout for livecrawling in milliseconds.
 	LivecrawlTimeout *int `json:"livecrawlTimeout,omitempty"`
 
-	// MaxAgeHours Maximum age of cached content, in hours, up to 720. Cached content younger than this is used, and older pages are fetched fresh. `0` always fetches fresh content and `-1` always uses the cache. When omitted, cached content is used when available and pages without it are fetched live.
+	// MaxAgeHours Maximum age of cached content, in hours, up to 720. Cached content younger than this is used, and older pages are fetched fresh. If that fetch fails, the latest cached copy, when there is one, is returned instead, whatever its age. `0` returns live content, fetched within the last 60 seconds. `-1` always uses the cache. By default, only cached content of any age is used.
 	MaxAgeHours *int `json:"maxAgeHours,omitempty"`
 
 	// SubpageTarget Term to find specific subpages of search results. Can be a single string or an array of strings.
@@ -6844,7 +8664,9 @@ type SearchMonitorContentsOutputLivecrawl0 string
 // SearchMonitorContentsOutputLivecrawl1 defines model for SearchMonitorContentsOutput.Livecrawl.1.
 type SearchMonitorContentsOutputLivecrawl1 string
 
-// SearchMonitorContentsOutput_Livecrawl Crawl strategy for fetching page content
+// SearchMonitorContentsOutput_Livecrawl Deprecated. Use `maxAgeHours` instead. Does not guarantee freshly fetched content. Cannot be combined with `maxAgeHours`.
+//
+// Deprecated: this type has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 type SearchMonitorContentsOutput_Livecrawl struct {
 	union json.RawMessage
 }
@@ -6871,7 +8693,7 @@ type SearchMonitorContentsOutput_Summary struct {
 // SearchMonitorContentsOutputText0 If true, returns full page text with default settings. If false, disables text return.
 type SearchMonitorContentsOutputText0 = bool
 
-// SearchMonitorContentsOutputText1 Advanced options for controlling text extraction. Use this when you need to limit text length or include HTML structure. Set `maxAgeHours: 0` to apply `includeHtmlTags`, `verbosity`, and section filters to freshly fetched content.
+// SearchMonitorContentsOutputText1 Advanced options for controlling text extraction. Use this when you need to limit text length or include HTML structure. `verbosity` and section filters apply to any page Exa holds with section structure, whether cached or fetched live.
 type SearchMonitorContentsOutputText1 struct {
 	ExcludeSections *[]SearchMonitorContentsOutputText1ExcludeSections `json:"excludeSections,omitempty"`
 	IncludeHtmlTags *bool                                              `json:"includeHtmlTags,omitempty"`
@@ -6939,6 +8761,9 @@ type SearchMonitorRun struct {
 	// Status The status of the run
 	Status SearchMonitorRunStatus `json:"status"`
 
+	// Type The type of monitor that produced the run.
+	Type SearchMonitorRunType `json:"type"`
+
 	// UpdatedAt When the run was last updated
 	UpdatedAt time.Time `json:"updatedAt"`
 }
@@ -6948,6 +8773,63 @@ type SearchMonitorRunFailReason string
 
 // SearchMonitorRunStatus The status of the run
 type SearchMonitorRunStatus string
+
+// SearchMonitorRunType The type of monitor that produced the run.
+type SearchMonitorRunType string
+
+// SearchMonitorRunEventData defines model for SearchMonitorRunEventData.
+type SearchMonitorRunEventData struct {
+	// CancelledAt When the run was cancelled
+	CancelledAt *time.Time `json:"cancelledAt"`
+
+	// CompletedAt When the run completed successfully
+	CompletedAt *time.Time `json:"completedAt"`
+
+	// CreatedAt When the run was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// DurationMs Total execution time in milliseconds
+	DurationMs *int `json:"durationMs"`
+
+	// FailReason The reason the run failed. Null unless status is `failed`. `source_not_available` means the search requested a domain Exa cannot return (remove it from the search), and `forbidden` means the request was otherwise not permitted.
+	FailReason *SearchMonitorRunEventDataFailReason `json:"failReason"`
+
+	// FailedAt When the run failed
+	FailedAt *time.Time `json:"failedAt"`
+
+	// Id The unique identifier for the run
+	Id string `json:"id"`
+
+	// Metadata The metadata of the monitor that produced the run. Null when the monitor has none.
+	Metadata *map[string]string `json:"metadata"`
+
+	// MonitorId The monitor this run belongs to
+	MonitorId string `json:"monitorId"`
+
+	// Output The output of the run. Null until the run completes.
+	Output *SearchMonitorRunOutput `json:"output"`
+
+	// StartedAt When the run started executing
+	StartedAt *time.Time `json:"startedAt"`
+
+	// Status The status of the run
+	Status SearchMonitorRunEventDataStatus `json:"status"`
+
+	// Type The type of monitor that produced the run.
+	Type SearchMonitorRunEventDataType `json:"type"`
+
+	// UpdatedAt When the run was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+}
+
+// SearchMonitorRunEventDataFailReason defines model for SearchMonitorRunEventData.FailReason.
+type SearchMonitorRunEventDataFailReason string
+
+// SearchMonitorRunEventDataStatus The status of the run
+type SearchMonitorRunEventDataStatus string
+
+// SearchMonitorRunEventDataType The type of monitor that produced the run.
+type SearchMonitorRunEventDataType string
 
 // SearchMonitorRunOutput defines model for SearchMonitorRunOutput.
 type SearchMonitorRunOutput struct {
@@ -6989,7 +8871,7 @@ type SearchMonitorSearch struct {
 	// IncludeDomains Restrict search results to these domains.
 	IncludeDomains *[]string `json:"includeDomains,omitempty"`
 
-	// NumResults Number of results to return. Limits vary by search type. The maximum public limit is 100 results. Contact sales (hello@exa.ai) to discuss higher limits.
+	// NumResults Number of results to return. Limits vary by search type. The maximum public limit is 100 results. Contact support@exa.ai to discuss higher limits.
 	NumResults *int `json:"numResults,omitempty"`
 
 	// Query The query string for the search.
@@ -7007,7 +8889,7 @@ type SearchMonitorSearchOutput struct {
 	// IncludeDomains Restrict search results to these domains.
 	IncludeDomains *[]string `json:"includeDomains,omitempty"`
 
-	// NumResults Number of results to return. Limits vary by search type. The maximum public limit is 100 results. Contact sales (hello@exa.ai) to discuss higher limits.
+	// NumResults Number of results to return. Limits vary by search type. The maximum public limit is 100 results. Contact support@exa.ai to discuss higher limits.
 	NumResults *int `json:"numResults,omitempty"`
 
 	// Query The query string for the search.
@@ -7043,7 +8925,7 @@ type SearchMonitorWebhook struct {
 	// Events Which events to subscribe to. Defaults to all events if not specified.
 	Events *[]SearchMonitorWebhookEvents `json:"events,omitempty"`
 
-	// Url The HTTPS URL to receive webhook events. Must not point to localhost or private IP ranges.
+	// Url The HTTPS URL to receive webhook events. Must be a public host. Localhost, private IP ranges, `.local` domains, `example.com` and its subdomains are rejected.
 	Url string `json:"url"`
 }
 
@@ -7055,7 +8937,7 @@ type SearchMonitorWebhookOutput struct {
 	// Events Which events to subscribe to. Defaults to all events if not specified.
 	Events *[]SearchMonitorWebhookOutputEvents `json:"events,omitempty"`
 
-	// Url The HTTPS URL to receive webhook events. Must not point to localhost or private IP ranges.
+	// Url The HTTPS URL to receive webhook events. Must be a public host. Localhost, private IP ranges, `.local` domains, `example.com` and its subdomains are rejected.
 	Url string `json:"url"`
 }
 
@@ -7064,7 +8946,7 @@ type SearchMonitorWebhookOutputEvents string
 
 // SearchNoticeOutput A note about how the results were produced, written to be passed to a model with the results.
 type SearchNoticeOutput struct {
-	// Code Machine-readable notice code, UPPER_SNAKE. `RESTRICTIONS_RELAXED`: the `site:` or exact-phrase restrictions written in the query matched nothing, so the results come from a search with them removed; filters set in the request body were kept. Codes are an open set: tolerate codes you do not recognize.
+	// Code Machine-readable notice code. Handle codes you do not recognize without failing. See [notice codes](https://exa.ai/docs/search/best-practices#notice-codes) for what each code means.
 	Code string `json:"code"`
 
 	// Details Optional extra context for a harness or model. An open object: no schema is promised for its keys, and it never carries information that `message` lacks.
@@ -7272,9 +9154,12 @@ type SearchRequest struct {
 	Context           *struct {
 		union json.RawMessage
 	} `json:"context,omitempty"`
-	EndCrawlDate     *time.Time `json:"endCrawlDate,omitempty"`
-	EndPublishedDate *time.Time `json:"endPublishedDate,omitempty"`
-	ExcludeDomains   *[]string  `json:"excludeDomains,omitempty"`
+
+	// Decisions Typed questions answered from the search results and returned in `decisions`.
+	Decisions        *DecisionsInput `json:"decisions,omitempty"`
+	EndCrawlDate     *time.Time      `json:"endCrawlDate,omitempty"`
+	EndPublishedDate *time.Time      `json:"endPublishedDate,omitempty"`
+	ExcludeDomains   *[]string       `json:"excludeDomains,omitempty"`
 
 	// ExcludeText Deprecated. List of strings that must not be present in the webpage text of results. Matching is approximate (word-level rather than exact phrase). Up to 50 strings, each up to 4096 characters.
 	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
@@ -7303,7 +9188,7 @@ type SearchRequest struct {
 	// Type The search mode to use. Defaults to `auto`, a balanced mode recommended for most applications.
 	//
 	// - `auto`: The default. A balanced mode that optimizes for both quality and speed and is recommended for most applications.
-	// - `lite`: Low-cost, low-latency search for real-time and interactive experiences such as chat, voice agents, and autocomplete. Accepts only `query` (a single string), `objective`, `userIdentifier`, `metadata`, `category`, `numResults`, `contents.highlights`, `contents.text`, `contents.snapshotAsOf`, `userLocation`, `includeDomains`, `excludeDomains`, `startPublishedDate`, `endPublishedDate`, `moderation`, and `compliance`; a request that sets any other parameter is rejected. Serves cached content only; it never fetches live, so the freshness options are rejected.
+	// - `lite`: Low-cost, low-latency search for real-time and interactive experiences such as chat, voice agents, and autocomplete. Accepts only `query` (a single string), `objective`, `userIdentifier`, `metadata`, `category`, `numResults`, `contents.highlights`, `contents.text`, `contents.snapshotAsOf`, `userLocation`, `includeDomains`, `excludeDomains`, `startPublishedDate`, `endPublishedDate`, `moderation`, `compliance`, and `decisions`. A request that sets any other parameter is rejected. Lite serves content directly from Exa’s regularly refreshed search index, without fetching pages at query time. Freshness options that require live fetching are not supported.
 	// - `deep-lite`: Performs lightweight research with synthesized results and a consistent 4-second latency, lower than full deep search.
 	// - `deep`: Conducts comprehensive multi-step research with synthesis.
 	// - `instant`: Legacy. Use `lite` instead. Runs a minimum-latency search that trades some search depth for speed. Unlike `lite`, it accepts every search parameter.
@@ -7340,7 +9225,7 @@ type SearchRequestContext1 struct {
 // SearchRequestType0 The default. A balanced mode that optimizes for both quality and speed and is recommended for most applications.
 type SearchRequestType0 string
 
-// SearchRequestType1 Low-cost, low-latency search for real-time and interactive experiences such as chat, voice agents, and autocomplete. Accepts only `query` (a single string), `objective`, `userIdentifier`, `metadata`, `category`, `numResults`, `contents.highlights`, `contents.text`, `contents.snapshotAsOf`, `userLocation`, `includeDomains`, `excludeDomains`, `startPublishedDate`, `endPublishedDate`, `moderation`, and `compliance`; a request that sets any other parameter is rejected. Serves cached content only; it never fetches live, so the freshness options are rejected.
+// SearchRequestType1 Low-cost, low-latency search for real-time and interactive experiences such as chat, voice agents, and autocomplete. Accepts only `query` (a single string), `objective`, `userIdentifier`, `metadata`, `category`, `numResults`, `contents.highlights`, `contents.text`, `contents.snapshotAsOf`, `userLocation`, `includeDomains`, `excludeDomains`, `startPublishedDate`, `endPublishedDate`, `moderation`, `compliance`, and `decisions`. A request that sets any other parameter is rejected. Lite serves content directly from Exa’s regularly refreshed search index, without fetching pages at query time. Freshness options that require live fetching are not supported.
 type SearchRequestType1 string
 
 // SearchRequestType2 Performs lightweight research with synthesized results and a consistent 4-second latency, lower than full deep search.
@@ -7364,7 +9249,7 @@ type SearchRequestType7 = string
 // SearchRequest_Type The search mode to use. Defaults to `auto`, a balanced mode recommended for most applications.
 //
 // - `auto`: The default. A balanced mode that optimizes for both quality and speed and is recommended for most applications.
-// - `lite`: Low-cost, low-latency search for real-time and interactive experiences such as chat, voice agents, and autocomplete. Accepts only `query` (a single string), `objective`, `userIdentifier`, `metadata`, `category`, `numResults`, `contents.highlights`, `contents.text`, `contents.snapshotAsOf`, `userLocation`, `includeDomains`, `excludeDomains`, `startPublishedDate`, `endPublishedDate`, `moderation`, and `compliance`; a request that sets any other parameter is rejected. Serves cached content only; it never fetches live, so the freshness options are rejected.
+// - `lite`: Low-cost, low-latency search for real-time and interactive experiences such as chat, voice agents, and autocomplete. Accepts only `query` (a single string), `objective`, `userIdentifier`, `metadata`, `category`, `numResults`, `contents.highlights`, `contents.text`, `contents.snapshotAsOf`, `userLocation`, `includeDomains`, `excludeDomains`, `startPublishedDate`, `endPublishedDate`, `moderation`, `compliance`, and `decisions`. A request that sets any other parameter is rejected. Lite serves content directly from Exa’s regularly refreshed search index, without fetching pages at query time. Freshness options that require live fetching are not supported.
 // - `deep-lite`: Performs lightweight research with synthesized results and a consistent 4-second latency, lower than full deep search.
 // - `deep`: Conducts comprehensive multi-step research with synthesis.
 // - `instant`: Legacy. Use `lite` instead. Runs a minimum-latency search that trades some search depth for speed. Unlike `lite`, it accepts every search parameter.
@@ -7447,9 +9332,6 @@ type SearchResultOutput struct {
 	// Favicon The URL of the favicon for the search result's domain.
 	Favicon *string `json:"favicon,omitempty"`
 
-	// HighlightScores Array of cosine similarity scores for each highlighted snippet.
-	HighlightScores *[]float32 `json:"highlightScores,omitempty"`
-
 	// Highlights Array of highlights extracted from the search result content.
 	Highlights *[]string `json:"highlights,omitempty"`
 
@@ -7459,7 +9341,7 @@ type SearchResultOutput struct {
 	// Image The URL of an image associated with the search result, if available.
 	Image *string `json:"image,omitempty"`
 
-	// PublishedDate An estimate of the creation date, from parsing HTML content. Format is YYYY-MM-DD.
+	// PublishedDate An estimate of the creation date, from parsing HTML content, as an ISO 8601 date-time in UTC (`YYYY-MM-DDTHH:mm:ss.sssZ`). A date known only to the day has the time `00:00:00.000Z`.
 	PublishedDate *time.Time `json:"publishedDate,omitempty"`
 
 	// Subpages Array of subpages for the search result.
@@ -7476,7 +9358,7 @@ type SearchResultOutput struct {
 		// Image The URL of an image associated with the search result, if available.
 		Image *string `json:"image,omitempty"`
 
-		// PublishedDate An estimate of the creation date, from parsing HTML content. Format is YYYY-MM-DD.
+		// PublishedDate An estimate of the creation date, from parsing HTML content, as an ISO 8601 date-time in UTC (`YYYY-MM-DDTHH:mm:ss.sssZ`). A date known only to the day has the time `00:00:00.000Z`.
 		PublishedDate *time.Time `json:"publishedDate,omitempty"`
 
 		// Title The title of the search result.
@@ -7512,6 +9394,9 @@ type SearchResultsResponse struct {
 
 	// CostDollars Estimated dollar cost of the request. Which fields appear depends on the endpoint.
 	CostDollars *CostDollarsOutput `json:"costDollars,omitempty"`
+
+	// Decisions Answers to the request's `decisions`, judged from the highlights of the top results, up to 20 and no more than `numResults`. Probabilities, scores and confidences have at most 4 decimal places. Returned when `decisions` is set.
+	Decisions *SearchDecisionsOutput `json:"decisions,omitempty"`
 
 	// Notices Notices about how the results were produced. Pass them to your model with the results. Omitted when there are none.
 	Notices *[]SearchNoticeOutput `json:"notices,omitempty"`
@@ -7559,8 +9444,11 @@ type SearchStreamDoneChunkOutput struct {
 	} `json:"choices,omitempty"`
 
 	// CostDollars Estimated dollar cost of the request. Which fields appear depends on the endpoint.
-	CostDollars *CostDollarsOutput           `json:"costDollars,omitempty"`
-	Output      *SearchSynthesisOutputOutput `json:"output"`
+	CostDollars *CostDollarsOutput `json:"costDollars,omitempty"`
+
+	// Decisions Answers to the request's `decisions`, judged from the highlights of the top results, up to 20 and no more than `numResults`. Probabilities, scores and confidences have at most 4 decimal places. Returned when `decisions` is set.
+	Decisions *SearchDecisionsOutput       `json:"decisions,omitempty"`
+	Output    *SearchSynthesisOutputOutput `json:"output"`
 
 	// RequestId Unique identifier for the request.
 	RequestId *string `json:"requestId,omitempty"`
@@ -7770,6 +9658,9 @@ type SearchSynthesisResponse struct {
 	// CostDollars Estimated dollar cost of the request. Which fields appear depends on the endpoint.
 	CostDollars *CostDollarsOutput `json:"costDollars,omitempty"`
 
+	// Decisions Answers to the request's `decisions`, judged from the highlights of the top results, up to 20 and no more than `numResults`. Probabilities, scores and confidences have at most 4 decimal places. Returned when `decisions` is set.
+	Decisions *SearchDecisionsOutput `json:"decisions,omitempty"`
+
 	// Notices Notices about how the results were produced. Pass them to your model with the results. Omitted when there are none.
 	Notices *[]SearchNoticeOutput `json:"notices,omitempty"`
 
@@ -7795,7 +9686,7 @@ type SearchSynthesisResponse struct {
 
 // SearchWarningOutput A note about the request itself, for whoever maintains the code that builds it. Log it; do not pass it to a model. A warning never changes the status code or the results.
 type SearchWarningOutput struct {
-	// Code Machine-readable warning code, UPPER_SNAKE. `IGNORED_FIELD`: the field at `path` is accepted and has no effect. Codes are an open set: tolerate codes you do not recognize.
+	// Code Machine-readable warning code, UPPER_SNAKE. `IGNORED_FIELD`: the field at `path` is accepted and has no effect. `DECISIONS_UNAVAILABLE`: the decisions could not be made, every question is answered `refusal`, the results are unaffected, and a retry may answer. Codes are an open set: tolerate codes you do not recognize.
 	Code string `json:"code"`
 
 	// Message Human-readable and complete on its own: what to change in the request.
@@ -7864,6 +9755,8 @@ type UpdateMonitorStatus string
 
 // UpdateSearchMonitorParameters defines model for UpdateSearchMonitorParameters.
 type UpdateSearchMonitorParameters struct {
+	Instructions interface{} `json:"instructions,omitempty"`
+
 	// Metadata Update metadata. Set to null to remove. Echoed back in webhook deliveries so you can route updates to systems like Slack.
 	Metadata *map[string]string `json:"metadata,omitempty"`
 
@@ -7884,7 +9777,7 @@ type UpdateSearchMonitorParameters struct {
 		// IncludeDomains Restrict search results to these domains.
 		IncludeDomains *[]string `json:"includeDomains,omitempty"`
 
-		// NumResults Number of results to return. Limits vary by search type. The maximum public limit is 100 results. Contact sales (hello@exa.ai) to discuss higher limits.
+		// NumResults Number of results to return. Limits vary by search type. The maximum public limit is 100 results. Contact support@exa.ai to discuss higher limits.
 		NumResults *int `json:"numResults,omitempty"`
 
 		// Query The query string for the search.
@@ -7902,13 +9795,16 @@ type UpdateSearchMonitorParameters struct {
 		// Type The type of trigger. Currently only `interval` is supported.
 		Type *UpdateSearchMonitorParametersTriggerType `json:"type,omitempty"`
 	} `json:"trigger,omitempty"`
+	Type interface{} `json:"type,omitempty"`
+	Url  interface{} `json:"url,omitempty"`
+	Urls interface{} `json:"urls,omitempty"`
 
 	// Webhook Partial webhook params to merge. All fields are optional for updates.
 	Webhook *struct {
 		// Events Which events to subscribe to. Defaults to all events if not specified.
 		Events *[]UpdateSearchMonitorParametersWebhookEvents `json:"events,omitempty"`
 
-		// Url The HTTPS URL to receive webhook events. Must not point to localhost or private IP ranges.
+		// Url The HTTPS URL to receive webhook events. Must be a public host. Localhost, private IP ranges, `.local` domains, `example.com` and its subdomains are rejected.
 		Url *string `json:"url,omitempty"`
 	} `json:"webhook,omitempty"`
 }
@@ -7921,6 +9817,120 @@ type UpdateSearchMonitorParametersTriggerType string
 
 // UpdateSearchMonitorParametersWebhookEvents defines model for UpdateSearchMonitorParameters.Webhook.Events.
 type UpdateSearchMonitorParametersWebhookEvents string
+
+// UpdateUrlMonitorInstructionsParameters defines model for UpdateUrlMonitorInstructionsParameters.
+type UpdateUrlMonitorInstructionsParameters struct {
+	// Instructions What changes to report. Set to null to clear the instructions.
+	Instructions *string `json:"instructions"`
+
+	// Metadata Update metadata. Set to null to remove. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata,omitempty"`
+
+	// Name Update the monitor name
+	Name *string `json:"name,omitempty"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchema `json:"outputSchema,omitempty"`
+
+	// Status Update the monitor status (can only set to `active` or `paused`)
+	Status *UpdateUrlMonitorInstructionsParametersStatus `json:"status,omitempty"`
+
+	// Trigger Update the schedule. Set to null to remove the schedule.
+	Trigger *SearchMonitorTrigger `json:"trigger,omitempty"`
+
+	// Webhook Partial webhook params to merge. All fields are optional for updates.
+	Webhook *struct {
+		// Events Which events to subscribe to. Defaults to all events if not specified.
+		Events *[]UpdateUrlMonitorInstructionsParametersWebhookEvents `json:"events,omitempty"`
+
+		// Url The HTTPS URL to receive webhook events. Must be a public host. Localhost, private IP ranges, `.local` domains, `example.com` and its subdomains are rejected.
+		Url *string `json:"url,omitempty"`
+	} `json:"webhook,omitempty"`
+}
+
+// UpdateUrlMonitorInstructionsParametersStatus Update the monitor status (can only set to `active` or `paused`)
+type UpdateUrlMonitorInstructionsParametersStatus string
+
+// UpdateUrlMonitorInstructionsParametersWebhookEvents defines model for UpdateUrlMonitorInstructionsParameters.Webhook.Events.
+type UpdateUrlMonitorInstructionsParametersWebhookEvents string
+
+// UpdateUrlMonitorParameters Updates a URL monitor. The monitor type cannot be changed.
+type UpdateUrlMonitorParameters struct {
+	// Instructions What changes to report. Set to null to clear the instructions.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Update metadata. Set to null to remove. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata,omitempty"`
+
+	// Name Update the monitor name
+	Name *string `json:"name,omitempty"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchema `json:"outputSchema,omitempty"`
+
+	// Status Update the monitor status (can only set to `active` or `paused`)
+	Status *UpdateUrlMonitorParametersStatus `json:"status,omitempty"`
+
+	// Trigger Update the schedule. Set to null to remove the schedule.
+	Trigger *SearchMonitorTrigger `json:"trigger,omitempty"`
+
+	// Url The HTTP or HTTPS URL to check.
+	Url string `json:"url"`
+
+	// Webhook Partial webhook params to merge. All fields are optional for updates.
+	Webhook *struct {
+		// Events Which events to subscribe to. Defaults to all events if not specified.
+		Events *[]UpdateUrlMonitorParametersWebhookEvents `json:"events,omitempty"`
+
+		// Url The HTTPS URL to receive webhook events. Must be a public host. Localhost, private IP ranges, `.local` domains, `example.com` and its subdomains are rejected.
+		Url *string `json:"url,omitempty"`
+	} `json:"webhook,omitempty"`
+}
+
+// UpdateUrlMonitorParametersStatus Update the monitor status (can only set to `active` or `paused`)
+type UpdateUrlMonitorParametersStatus string
+
+// UpdateUrlMonitorParametersWebhookEvents defines model for UpdateUrlMonitorParameters.Webhook.Events.
+type UpdateUrlMonitorParametersWebhookEvents string
+
+// UpdateUrlMonitorTargetsParameters defines model for UpdateUrlMonitorTargetsParameters.
+type UpdateUrlMonitorTargetsParameters struct {
+	// Instructions What changes to report. Set to null to clear the instructions.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Update metadata. Set to null to remove. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata,omitempty"`
+
+	// Name Update the monitor name
+	Name *string `json:"name,omitempty"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchema `json:"outputSchema,omitempty"`
+
+	// Status Update the monitor status (can only set to `active` or `paused`)
+	Status *UpdateUrlMonitorTargetsParametersStatus `json:"status,omitempty"`
+
+	// Trigger Update the schedule. Set to null to remove the schedule.
+	Trigger *SearchMonitorTrigger `json:"trigger,omitempty"`
+
+	// Urls Unique pages to check, in response order. Send either url or urls, not both.
+	Urls []string `json:"urls"`
+
+	// Webhook Partial webhook params to merge. All fields are optional for updates.
+	Webhook *struct {
+		// Events Which events to subscribe to. Defaults to all events if not specified.
+		Events *[]UpdateUrlMonitorTargetsParametersWebhookEvents `json:"events,omitempty"`
+
+		// Url The HTTPS URL to receive webhook events. Must be a public host. Localhost, private IP ranges, `.local` domains, `example.com` and its subdomains are rejected.
+		Url *string `json:"url,omitempty"`
+	} `json:"webhook,omitempty"`
+}
+
+// UpdateUrlMonitorTargetsParametersStatus Update the monitor status (can only set to `active` or `paused`)
+type UpdateUrlMonitorTargetsParametersStatus string
+
+// UpdateUrlMonitorTargetsParametersWebhookEvents defines model for UpdateUrlMonitorTargetsParameters.Webhook.Events.
+type UpdateUrlMonitorTargetsParametersWebhookEvents string
 
 // UpdateWebhookParameters defines model for UpdateWebhookParameters.
 type UpdateWebhookParameters struct {
@@ -7944,6 +9954,319 @@ type UpdateWebsetRequest struct {
 	// Examples: Leading climate tech startups
 	Title *string `json:"title,omitempty"`
 }
+
+// UrlChangeOutput URL check results in target order. Quiet checks and page errors return hasChange: false with no content or diff. Extracted text must be nonblank. Summaries are limited to 4000 characters. Structured content and complete raw diffs are limited to 24 KiB each. Comparisons also fail above 4096 edits or 1 second of computation. These diff limits apply before instruction filtering. Diff-limit errors advance the baseline after reporting the failure. Other fetch or analysis errors preserve the last successful baseline. Runs complete even if every page has an error. Request-level failures fail the run. Follow nextCursor with GET of the same run to read more results.
+//
+// Examples: {"hasMore":false,"nextCursor":null,"results":[{"content":{"price":379},"diff":"@@ -1 +1 @@\n-$399\n+$379\n","fetchedAt":"2026-11-19T16:00:00Z","hasChange":true,"previousFetchedAt":"2026-11-19T10:00:00Z","statusCode":200,"url":"https://shop.example.com/ipad"},{"error":{"tag":"CRAWL_TIMEOUT"},"fetchedAt":null,"hasChange":false,"previousFetchedAt":"2026-11-19T10:00:00Z","statusCode":null,"url":"https://shop.example.com/pencil"}]}
+type UrlChangeOutput struct {
+	HasMore    bool                           `json:"hasMore"`
+	NextCursor *string                        `json:"nextCursor"`
+	Results    []UrlChangeOutput_Results_Item `json:"results"`
+}
+
+// UrlChangeOutputResults0 defines model for UrlChangeOutput.Results.0.
+type UrlChangeOutputResults0 struct {
+	Error *struct {
+		Tag string `json:"tag"`
+	} `json:"error,omitempty"`
+
+	// FetchedAt When this page copy was fetched. Null when the fetch failed without returning a copy.
+	FetchedAt *time.Time                       `json:"fetchedAt"`
+	HasChange UrlChangeOutputResults0HasChange `json:"hasChange"`
+
+	// PreviousFetchedAt When the baseline copy compared against was fetched. Null on the first check.
+	PreviousFetchedAt *time.Time `json:"previousFetchedAt"`
+
+	// StatusCode HTTP response status when known. Null when the fetch does not provide an HTTP status.
+	StatusCode *int   `json:"statusCode"`
+	Url        string `json:"url"`
+}
+
+// UrlChangeOutputResults0HasChange defines model for UrlChangeOutput.Results.0.HasChange.
+type UrlChangeOutputResults0HasChange bool
+
+// UrlChangeOutputResults1 defines model for UrlChangeOutput.Results.1.
+type UrlChangeOutputResults1 struct {
+	Content UrlChangeOutput_Results_1_Content `json:"content"`
+	Diff    string                            `json:"diff"`
+
+	// FetchedAt When this page copy was fetched. Null when the fetch failed without returning a copy.
+	FetchedAt *time.Time                       `json:"fetchedAt"`
+	HasChange UrlChangeOutputResults1HasChange `json:"hasChange"`
+
+	// PreviousFetchedAt When the baseline copy compared against was fetched. Null on the first check.
+	PreviousFetchedAt *time.Time `json:"previousFetchedAt"`
+
+	// StatusCode HTTP response status when known. Null when the fetch does not provide an HTTP status.
+	StatusCode *int   `json:"statusCode"`
+	Url        string `json:"url"`
+}
+
+// UrlChangeOutputResults1Content0 defines model for UrlChangeOutput.Results.1.Content.0.
+type UrlChangeOutputResults1Content0 = string
+
+// UrlChangeOutputResults1Content1 defines model for UrlChangeOutput.Results.1.Content.1.
+type UrlChangeOutputResults1Content1 map[string]JsonValue
+
+// UrlChangeOutput_Results_1_Content defines model for UrlChangeOutput.Results.1.Content.
+type UrlChangeOutput_Results_1_Content struct {
+	union json.RawMessage
+}
+
+// UrlChangeOutputResults1HasChange defines model for UrlChangeOutput.Results.1.HasChange.
+type UrlChangeOutputResults1HasChange bool
+
+// UrlChangeOutput_Results_Item defines model for UrlChangeOutput.results.Item.
+type UrlChangeOutput_Results_Item struct {
+	union json.RawMessage
+}
+
+// UrlMonitor defines model for UrlMonitor.
+type UrlMonitor struct {
+	// CreatedAt When the monitor was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// Id The unique identifier for the monitor
+	Id string `json:"id"`
+
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata for your own tracking. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata"`
+
+	// Name An optional display name
+	Name *string `json:"name"`
+
+	// NextRunAt When the next scheduled run will occur. Null if no trigger is set.
+	NextRunAt *time.Time `json:"nextRunAt"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchemaOutput `json:"outputSchema,omitempty"`
+
+	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+	Status UrlMonitorStatus `json:"status"`
+
+	// Trigger The interval-based schedule for automatic runs. Null if no schedule is set.
+	Trigger *SearchMonitorTriggerOutput `json:"trigger"`
+
+	// Type The type of monitor.
+	Type UrlMonitorType `json:"type"`
+
+	// UpdatedAt When the monitor was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+
+	// Url The HTTP or HTTPS URL to check.
+	Url *string `json:"url,omitempty"`
+
+	// Urls Unique pages to check, in response order. Send either url or urls, not both.
+	Urls    *[]string                  `json:"urls,omitempty"`
+	Webhook SearchMonitorWebhookOutput `json:"webhook"`
+	union   json.RawMessage
+}
+
+// UrlMonitorStatus The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+type UrlMonitorStatus string
+
+// UrlMonitorType The type of monitor.
+type UrlMonitorType string
+
+// UrlMonitor0 defines model for UrlMonitor.0.
+type UrlMonitor0 struct {
+	// CreatedAt When the monitor was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// Id The unique identifier for the monitor
+	Id string `json:"id"`
+
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata for your own tracking. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata"`
+
+	// Name An optional display name
+	Name *string `json:"name"`
+
+	// NextRunAt When the next scheduled run will occur. Null if no trigger is set.
+	NextRunAt *time.Time `json:"nextRunAt"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchemaOutput `json:"outputSchema,omitempty"`
+
+	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+	Status UrlMonitor0Status `json:"status"`
+
+	// Trigger The interval-based schedule for automatic runs. Null if no schedule is set.
+	Trigger *SearchMonitorTriggerOutput `json:"trigger"`
+
+	// Type The type of monitor.
+	Type UrlMonitor0Type `json:"type"`
+
+	// UpdatedAt When the monitor was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+
+	// Url The HTTP or HTTPS URL to check.
+	Url     string                     `json:"url"`
+	Webhook SearchMonitorWebhookOutput `json:"webhook"`
+}
+
+// UrlMonitor0Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+type UrlMonitor0Status string
+
+// UrlMonitor0Type The type of monitor.
+type UrlMonitor0Type string
+
+// UrlMonitor1 defines model for UrlMonitor.1.
+type UrlMonitor1 struct {
+	// CreatedAt When the monitor was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// Id The unique identifier for the monitor
+	Id string `json:"id"`
+
+	// Instructions Only report changes that satisfy these instructions. Omit to report any text change. Up to 4096 characters. Changing instructions starts a new baseline. Changing only outputSchema preserves it.
+	Instructions *string `json:"instructions,omitempty"`
+
+	// Metadata Optional key-value metadata for your own tracking. Echoed back in webhook deliveries so you can route updates to systems like Slack.
+	Metadata *map[string]string `json:"metadata"`
+
+	// Name An optional display name
+	Name *string `json:"name"`
+
+	// NextRunAt When the next scheduled run will occur. Null if no trigger is set.
+	NextRunAt *time.Time `json:"nextRunAt"`
+
+	// OutputSchema Controls the format of the run output. Defaults to `{ "type": "text" }` if not specified. When `type` is `"text"`, the output is a plain text summary. When `type` is `"object"`, the output is structured JSON. If no `properties` are specified with `"object"` type, a schema is inferred automatically; otherwise the output adheres to the provided schema.
+	OutputSchema *SearchMonitorOutputSchemaOutput `json:"outputSchema,omitempty"`
+
+	// Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+	Status UrlMonitor1Status `json:"status"`
+
+	// Trigger The interval-based schedule for automatic runs. Null if no schedule is set.
+	Trigger *SearchMonitorTriggerOutput `json:"trigger"`
+
+	// Type The type of monitor.
+	Type UrlMonitor1Type `json:"type"`
+
+	// UpdatedAt When the monitor was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+
+	// Urls Unique pages to check, in response order. Send either url or urls, not both.
+	Urls    []string                   `json:"urls"`
+	Webhook SearchMonitorWebhookOutput `json:"webhook"`
+}
+
+// UrlMonitor1Status The status of the monitor. `active` monitors run on schedule and can be triggered manually. `paused` monitors do not run and must be set back to `active` before triggering. `disabled` monitors are auto-disabled after 10 consecutive authentication failures.
+type UrlMonitor1Status string
+
+// UrlMonitor1Type The type of monitor.
+type UrlMonitor1Type string
+
+// UrlMonitorRun defines model for UrlMonitorRun.
+type UrlMonitorRun struct {
+	// CancelledAt When the run was cancelled
+	CancelledAt *time.Time `json:"cancelledAt"`
+
+	// CompletedAt When the run completed successfully
+	CompletedAt *time.Time `json:"completedAt"`
+
+	// CreatedAt When the run was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// DurationMs Total execution time in milliseconds
+	DurationMs *int `json:"durationMs"`
+
+	// FailReason The reason the run failed. Null unless status is `failed`. `source_not_available` means the search requested a domain Exa cannot return (remove it from the search), and `forbidden` means the request was otherwise not permitted.
+	FailReason *UrlMonitorRunFailReason `json:"failReason"`
+
+	// FailedAt When the run failed
+	FailedAt *time.Time `json:"failedAt"`
+
+	// Id The unique identifier for the run
+	Id string `json:"id"`
+
+	// MonitorId The monitor this run belongs to
+	MonitorId string `json:"monitorId"`
+
+	// Output The output of the run. Null until the run completes.
+	Output *UrlChangeOutput `json:"output"`
+
+	// StartedAt When the run started executing
+	StartedAt *time.Time `json:"startedAt"`
+
+	// Status The status of the run
+	Status UrlMonitorRunStatus `json:"status"`
+
+	// Type The type of monitor that produced the run.
+	Type UrlMonitorRunType `json:"type"`
+
+	// UpdatedAt When the run was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+}
+
+// UrlMonitorRunFailReason defines model for UrlMonitorRun.FailReason.
+type UrlMonitorRunFailReason string
+
+// UrlMonitorRunStatus The status of the run
+type UrlMonitorRunStatus string
+
+// UrlMonitorRunType The type of monitor that produced the run.
+type UrlMonitorRunType string
+
+// UrlMonitorRunEventData defines model for UrlMonitorRunEventData.
+type UrlMonitorRunEventData struct {
+	// CancelledAt When the run was cancelled
+	CancelledAt *time.Time `json:"cancelledAt"`
+
+	// CompletedAt When the run completed successfully
+	CompletedAt *time.Time `json:"completedAt"`
+
+	// CreatedAt When the run was created
+	CreatedAt time.Time `json:"createdAt"`
+
+	// DurationMs Total execution time in milliseconds
+	DurationMs *int `json:"durationMs"`
+
+	// FailReason The reason the run failed. Null unless status is `failed`. `source_not_available` means the search requested a domain Exa cannot return (remove it from the search), and `forbidden` means the request was otherwise not permitted.
+	FailReason *UrlMonitorRunEventDataFailReason `json:"failReason"`
+
+	// FailedAt When the run failed
+	FailedAt *time.Time `json:"failedAt"`
+
+	// Id The unique identifier for the run
+	Id string `json:"id"`
+
+	// Metadata The metadata of the monitor that produced the run. Null when the monitor has none.
+	Metadata *map[string]string `json:"metadata"`
+
+	// MonitorId The monitor this run belongs to
+	MonitorId string `json:"monitorId"`
+
+	// Output The output of the run. Null until the run completes.
+	Output *UrlChangeOutput `json:"output"`
+
+	// StartedAt When the run started executing
+	StartedAt *time.Time `json:"startedAt"`
+
+	// Status The status of the run
+	Status UrlMonitorRunEventDataStatus `json:"status"`
+
+	// Type The type of monitor that produced the run.
+	Type UrlMonitorRunEventDataType `json:"type"`
+
+	// UpdatedAt When the run was last updated
+	UpdatedAt time.Time `json:"updatedAt"`
+}
+
+// UrlMonitorRunEventDataFailReason defines model for UrlMonitorRunEventData.FailReason.
+type UrlMonitorRunEventDataFailReason string
+
+// UrlMonitorRunEventDataStatus The status of the run
+type UrlMonitorRunEventDataStatus string
+
+// UrlMonitorRunEventDataType The type of monitor that produced the run.
+type UrlMonitorRunEventDataType string
 
 // Webhook defines model for Webhook.
 type Webhook struct {
@@ -8490,6 +10813,24 @@ type WebsetSearch struct {
 	CanceledAt     time.Time                  `json:"canceledAt"`
 	CanceledReason WebsetSearchCanceledReason `json:"canceledReason"`
 
+	// CostDollars What the search cost, in dollars. Returned once the search has finished, for teams on the pay-as-you-go plan, which is charged for what each search uses. Omitted for teams on other plans. `emails`, `phoneNumbers` and `total` keep growing after the search has finished, as enrichments find contact details for its items. They are final once the Webset's status is `idle`, and grow again if an enrichment is added or changed. This response value is not an invoice record.
+	CostDollars *struct {
+		// AgentCompute Cost of the model usage the search needed, in dollars.
+		AgentCompute float32 `json:"agentCompute"`
+
+		// Emails Cost of the emails that enrichments found for the items the search added, in dollars.
+		Emails float32 `json:"emails"`
+
+		// PhoneNumbers Cost of the phone numbers that enrichments found for the items the search added, in dollars.
+		PhoneNumbers float32 `json:"phoneNumbers"`
+
+		// Search Cost of the Exa searches the search ran, in dollars.
+		Search float32 `json:"search"`
+
+		// Total Total cost of the search in dollars, including the emails and phone numbers found for its items.
+		Total float32 `json:"total"`
+	} `json:"costDollars,omitempty"`
+
 	// Count The number of results the search will attempt to find. The actual number of results may be less than this number depending on the search complexity.
 	Count float32 `json:"count"`
 
@@ -8717,6 +11058,11 @@ type ListAgentRunsParams struct {
 	Cursor *AgentRunId `form:"cursor,omitempty" json:"cursor,omitempty"`
 }
 
+// ListAgentRuns402JSONResponseBody defines parameters for ListAgentRuns.
+type ListAgentRuns402JSONResponseBody struct {
+	union json.RawMessage
+}
+
 // CreateAgentRunParams defines parameters for CreateAgentRun.
 type CreateAgentRunParams struct {
 	// Accept Set to `text/event-stream` to receive server-sent events.
@@ -8728,6 +11074,26 @@ type CreateAgentRunParams struct {
 
 // CreateAgentRunParamsAccept defines parameters for CreateAgentRun.
 type CreateAgentRunParamsAccept string
+
+// CreateAgentRun402JSONResponseBody defines parameters for CreateAgentRun.
+type CreateAgentRun402JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// DeleteAgentRun402JSONResponseBody defines parameters for DeleteAgentRun.
+type DeleteAgentRun402JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// GetAgentRun402JSONResponseBody defines parameters for GetAgentRun.
+type GetAgentRun402JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// CancelAgentRun402JSONResponseBody defines parameters for CancelAgentRun.
+type CancelAgentRun402JSONResponseBody struct {
+	union json.RawMessage
+}
 
 // ListAgentRunEventsParams defines parameters for ListAgentRunEvents.
 type ListAgentRunEventsParams struct {
@@ -8743,6 +11109,16 @@ type ListAgentRunEventsParams struct {
 
 // ListAgentRunEventsParamsAccept defines parameters for ListAgentRunEvents.
 type ListAgentRunEventsParamsAccept string
+
+// ListAgentRunEvents402JSONResponseBody defines parameters for ListAgentRunEvents.
+type ListAgentRunEvents402JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// StopAgentRun402JSONResponseBody defines parameters for StopAgentRun.
+type StopAgentRun402JSONResponseBody struct {
+	union json.RawMessage
+}
 
 // ListBatchesParams defines parameters for ListBatches.
 type ListBatchesParams struct {
@@ -8803,6 +11179,10 @@ type GetContents402JSONResponseBody struct {
 
 // ListMonitorsParams defines parameters for ListMonitors.
 type ListMonitorsParams struct {
+	// Type Defaults to search monitors. Pass url for URL monitors or all for both.
+	Type *struct {
+		union json.RawMessage
+	} `form:"type,omitempty" json:"type,omitempty"`
 	Status *ListMonitorsParamsStatus `form:"status,omitempty" json:"status,omitempty"`
 	Cursor *string                   `form:"cursor,omitempty" json:"cursor,omitempty"`
 	Limit  *int                      `form:"limit,omitempty" json:"limit,omitempty"`
@@ -8812,13 +11192,69 @@ type ListMonitorsParams struct {
 	Metadata *map[string]string `json:"metadata,omitempty"`
 }
 
+// ListMonitorsParamsType0 defines parameters for ListMonitors.
+type ListMonitorsParamsType0 string
+
+// ListMonitorsParamsType1 defines parameters for ListMonitors.
+type ListMonitorsParamsType1 string
+
+// ListMonitorsParamsType2 defines parameters for ListMonitors.
+type ListMonitorsParamsType2 string
+
 // ListMonitorsParamsStatus defines parameters for ListMonitors.
 type ListMonitorsParamsStatus string
+
+// CreateMonitorJSONBody defines parameters for CreateMonitor.
+type CreateMonitorJSONBody struct {
+	union json.RawMessage
+}
+
+// CreateMonitor201JSONResponseBody defines parameters for CreateMonitor.
+type CreateMonitor201JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// DeleteMonitor200JSONResponseBody defines parameters for DeleteMonitor.
+type DeleteMonitor200JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// GetMonitor200JSONResponseBody defines parameters for GetMonitor.
+type GetMonitor200JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// UpdateMonitorJSONBody defines parameters for UpdateMonitor.
+type UpdateMonitorJSONBody struct {
+	union json.RawMessage
+}
+
+// UpdateMonitor200JSONResponseBody defines parameters for UpdateMonitor.
+type UpdateMonitor200JSONResponseBody struct {
+	union json.RawMessage
+}
 
 // ListRunsParams defines parameters for ListRuns.
 type ListRunsParams struct {
 	Cursor *string `form:"cursor,omitempty" json:"cursor,omitempty"`
 	Limit  *int    `form:"limit,omitempty" json:"limit,omitempty"`
+}
+
+// GetRunParams defines parameters for GetRun.
+type GetRunParams struct {
+	// Limit Maximum number of URL monitor results to return.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+
+	// Cursor The nextCursor from the same run and hasChange filter.
+	Cursor *string `form:"cursor,omitempty" json:"cursor,omitempty"`
+
+	// HasChange Filter results by change status. Set to true for changed URLs only, or false for unchanged and errored URLs. Omit to return all results.
+	HasChange *bool `form:"hasChange,omitempty" json:"hasChange,omitempty"`
+}
+
+// GetRun200JSONResponseBody defines parameters for GetRun.
+type GetRun200JSONResponseBody struct {
+	union json.RawMessage
 }
 
 // Search402JSONResponseBody defines parameters for Search.
@@ -8931,6 +11367,42 @@ type WebsetsItemsListParams struct {
 	SourceId *string `form:"sourceId,omitempty" json:"sourceId,omitempty"`
 }
 
+// MonitorEventWebhookParams defines parameters for MonitorEventWebhook.
+type MonitorEventWebhookParams struct {
+	// ExaSignature Signature of the delivery. `t` is the Unix time in seconds when Exa signed it. `v1` is the hex-encoded HMAC-SHA256 of `{t}.{raw request body}`, keyed with the webhook secret returned when the webhook was created. Compute the same value over the raw body and compare it before trusting the payload.
+	ExaSignature string `json:"Exa-Signature"`
+
+	// UserAgent Identifies the request as an Exa webhook delivery.
+	UserAgent MonitorEventWebhookParamsUserAgent `json:"User-Agent"`
+
+	// ExaWebhookFormat The format of the delivery. It names the schema of the request body, and its version changes only when the body changes in a way a receiver must handle. Check it when one endpoint receives more than one kind of Exa webhook, and reject a format the endpoint does not handle.
+	ExaWebhookFormat MonitorEventWebhookParamsExaWebhookFormat `json:"Exa-Webhook-Format"`
+}
+
+// MonitorEventWebhookParamsUserAgent defines parameters for MonitorEventWebhook.
+type MonitorEventWebhookParamsUserAgent string
+
+// MonitorEventWebhookParamsExaWebhookFormat defines parameters for MonitorEventWebhook.
+type MonitorEventWebhookParamsExaWebhookFormat string
+
+// WebhooksEventParams defines parameters for WebhooksEvent.
+type WebhooksEventParams struct {
+	// ExaSignature Signature of the delivery. `t` is the Unix time in seconds when Exa signed it. `v1` is the hex-encoded HMAC-SHA256 of `{t}.{raw request body}`, keyed with the webhook secret returned when the webhook was created. Compute the same value over the raw body and compare it before trusting the payload.
+	ExaSignature string `json:"Exa-Signature"`
+
+	// UserAgent Identifies the request as an Exa webhook delivery.
+	UserAgent WebhooksEventParamsUserAgent `json:"User-Agent"`
+
+	// ExaWebhookFormat The format of the delivery. It names the schema of the request body, and its version changes only when the body changes in a way a receiver must handle. Check it when one endpoint receives more than one kind of Exa webhook, and reject a format the endpoint does not handle.
+	ExaWebhookFormat WebhooksEventParamsExaWebhookFormat `json:"Exa-Webhook-Format"`
+}
+
+// WebhooksEventParamsUserAgent defines parameters for WebhooksEvent.
+type WebhooksEventParamsUserAgent string
+
+// WebhooksEventParamsExaWebhookFormat defines parameters for WebhooksEvent.
+type WebhooksEventParamsExaWebhookFormat string
+
 // CreateAgentRunJSONRequestBody defines body for CreateAgentRun for application/json ContentType.
 type CreateAgentRunJSONRequestBody = CreateAgentRunRequest
 
@@ -8949,13 +11421,13 @@ type GetContentsJSONRequestBody = ContentsRequest
 type FindSimilarJSONRequestBody = FindSimilarRequest
 
 // CreateMonitorJSONRequestBody defines body for CreateMonitor for application/json ContentType.
-type CreateMonitorJSONRequestBody = CreateSearchMonitorParameters
+type CreateMonitorJSONRequestBody CreateMonitorJSONBody
 
 // BatchMonitorsJSONRequestBody defines body for BatchMonitors for application/json ContentType.
 type BatchMonitorsJSONRequestBody = BatchMonitorsRequest
 
 // UpdateMonitorJSONRequestBody defines body for UpdateMonitor for application/json ContentType.
-type UpdateMonitorJSONRequestBody = UpdateSearchMonitorParameters
+type UpdateMonitorJSONRequestBody UpdateMonitorJSONBody
 
 // SearchJSONRequestBody defines body for Search for application/json ContentType.
 type SearchJSONRequestBody = SearchRequest
@@ -8995,6 +11467,12 @@ type WebsetsEnrichmentsUpdateJSONRequestBody = UpdateEnrichmentParameters
 
 // WebsetsSearchesCreateJSONRequestBody defines body for WebsetsSearchesCreate for application/json ContentType.
 type WebsetsSearchesCreateJSONRequestBody = CreateWebsetSearchParameters
+
+// MonitorEventWebhookJSONRequestBody defines body for MonitorEventWebhook for application/json ContentType.
+type MonitorEventWebhookJSONRequestBody = MonitorWebhookEvent
+
+// WebhooksEventJSONRequestBody defines body for WebhooksEvent for application/json ContentType.
+type WebhooksEventJSONRequestBody = Event
 
 // Getter for additional properties for AgentError. Returns the specified
 // element and whether it was found
@@ -10210,6 +12688,156 @@ func (t *AnswerStreamChunk) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsBatchMonitorsRequestFilterType0 returns the union data inside the BatchMonitorsRequest_Filter_Type as a BatchMonitorsRequestFilterType0
+func (t BatchMonitorsRequest_Filter_Type) AsBatchMonitorsRequestFilterType0() (BatchMonitorsRequestFilterType0, error) {
+	var body BatchMonitorsRequestFilterType0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBatchMonitorsRequestFilterType0 overwrites any union data inside the BatchMonitorsRequest_Filter_Type as the provided BatchMonitorsRequestFilterType0
+func (t *BatchMonitorsRequest_Filter_Type) FromBatchMonitorsRequestFilterType0(v BatchMonitorsRequestFilterType0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBatchMonitorsRequestFilterType0 performs a merge with any union data inside the BatchMonitorsRequest_Filter_Type, using the provided BatchMonitorsRequestFilterType0
+func (t *BatchMonitorsRequest_Filter_Type) MergeBatchMonitorsRequestFilterType0(v BatchMonitorsRequestFilterType0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBatchMonitorsRequestFilterType1 returns the union data inside the BatchMonitorsRequest_Filter_Type as a BatchMonitorsRequestFilterType1
+func (t BatchMonitorsRequest_Filter_Type) AsBatchMonitorsRequestFilterType1() (BatchMonitorsRequestFilterType1, error) {
+	var body BatchMonitorsRequestFilterType1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBatchMonitorsRequestFilterType1 overwrites any union data inside the BatchMonitorsRequest_Filter_Type as the provided BatchMonitorsRequestFilterType1
+func (t *BatchMonitorsRequest_Filter_Type) FromBatchMonitorsRequestFilterType1(v BatchMonitorsRequestFilterType1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBatchMonitorsRequestFilterType1 performs a merge with any union data inside the BatchMonitorsRequest_Filter_Type, using the provided BatchMonitorsRequestFilterType1
+func (t *BatchMonitorsRequest_Filter_Type) MergeBatchMonitorsRequestFilterType1(v BatchMonitorsRequestFilterType1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBatchMonitorsRequestFilterType2 returns the union data inside the BatchMonitorsRequest_Filter_Type as a BatchMonitorsRequestFilterType2
+func (t BatchMonitorsRequest_Filter_Type) AsBatchMonitorsRequestFilterType2() (BatchMonitorsRequestFilterType2, error) {
+	var body BatchMonitorsRequestFilterType2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBatchMonitorsRequestFilterType2 overwrites any union data inside the BatchMonitorsRequest_Filter_Type as the provided BatchMonitorsRequestFilterType2
+func (t *BatchMonitorsRequest_Filter_Type) FromBatchMonitorsRequestFilterType2(v BatchMonitorsRequestFilterType2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBatchMonitorsRequestFilterType2 performs a merge with any union data inside the BatchMonitorsRequest_Filter_Type, using the provided BatchMonitorsRequestFilterType2
+func (t *BatchMonitorsRequest_Filter_Type) MergeBatchMonitorsRequestFilterType2(v BatchMonitorsRequestFilterType2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t BatchMonitorsRequest_Filter_Type) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *BatchMonitorsRequest_Filter_Type) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsContentsOptionsText1LinkStyle0 returns the union data inside the ContentsOptions_Text_1_LinkStyle as a ContentsOptionsText1LinkStyle0
+func (t ContentsOptions_Text_1_LinkStyle) AsContentsOptionsText1LinkStyle0() (ContentsOptionsText1LinkStyle0, error) {
+	var body ContentsOptionsText1LinkStyle0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromContentsOptionsText1LinkStyle0 overwrites any union data inside the ContentsOptions_Text_1_LinkStyle as the provided ContentsOptionsText1LinkStyle0
+func (t *ContentsOptions_Text_1_LinkStyle) FromContentsOptionsText1LinkStyle0(v ContentsOptionsText1LinkStyle0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeContentsOptionsText1LinkStyle0 performs a merge with any union data inside the ContentsOptions_Text_1_LinkStyle, using the provided ContentsOptionsText1LinkStyle0
+func (t *ContentsOptions_Text_1_LinkStyle) MergeContentsOptionsText1LinkStyle0(v ContentsOptionsText1LinkStyle0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsContentsOptionsText1LinkStyle1 returns the union data inside the ContentsOptions_Text_1_LinkStyle as a ContentsOptionsText1LinkStyle1
+func (t ContentsOptions_Text_1_LinkStyle) AsContentsOptionsText1LinkStyle1() (ContentsOptionsText1LinkStyle1, error) {
+	var body ContentsOptionsText1LinkStyle1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromContentsOptionsText1LinkStyle1 overwrites any union data inside the ContentsOptions_Text_1_LinkStyle as the provided ContentsOptionsText1LinkStyle1
+func (t *ContentsOptions_Text_1_LinkStyle) FromContentsOptionsText1LinkStyle1(v ContentsOptionsText1LinkStyle1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeContentsOptionsText1LinkStyle1 performs a merge with any union data inside the ContentsOptions_Text_1_LinkStyle, using the provided ContentsOptionsText1LinkStyle1
+func (t *ContentsOptions_Text_1_LinkStyle) MergeContentsOptionsText1LinkStyle1(v ContentsOptionsText1LinkStyle1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ContentsOptions_Text_1_LinkStyle) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ContentsOptions_Text_1_LinkStyle) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsContentsRequest0 returns the union data inside the ContentsRequest as a ContentsRequest0
 func (t ContentsRequest) AsContentsRequest0() (ContentsRequest0, error) {
 	var body ContentsRequest0
@@ -10516,6 +13144,68 @@ func (t *ContentsRequest) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsContentsRequestText1LinkStyle0 returns the union data inside the ContentsRequest_Text_1_LinkStyle as a ContentsRequestText1LinkStyle0
+func (t ContentsRequest_Text_1_LinkStyle) AsContentsRequestText1LinkStyle0() (ContentsRequestText1LinkStyle0, error) {
+	var body ContentsRequestText1LinkStyle0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromContentsRequestText1LinkStyle0 overwrites any union data inside the ContentsRequest_Text_1_LinkStyle as the provided ContentsRequestText1LinkStyle0
+func (t *ContentsRequest_Text_1_LinkStyle) FromContentsRequestText1LinkStyle0(v ContentsRequestText1LinkStyle0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeContentsRequestText1LinkStyle0 performs a merge with any union data inside the ContentsRequest_Text_1_LinkStyle, using the provided ContentsRequestText1LinkStyle0
+func (t *ContentsRequest_Text_1_LinkStyle) MergeContentsRequestText1LinkStyle0(v ContentsRequestText1LinkStyle0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsContentsRequestText1LinkStyle1 returns the union data inside the ContentsRequest_Text_1_LinkStyle as a ContentsRequestText1LinkStyle1
+func (t ContentsRequest_Text_1_LinkStyle) AsContentsRequestText1LinkStyle1() (ContentsRequestText1LinkStyle1, error) {
+	var body ContentsRequestText1LinkStyle1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromContentsRequestText1LinkStyle1 overwrites any union data inside the ContentsRequest_Text_1_LinkStyle as the provided ContentsRequestText1LinkStyle1
+func (t *ContentsRequest_Text_1_LinkStyle) FromContentsRequestText1LinkStyle1(v ContentsRequestText1LinkStyle1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeContentsRequestText1LinkStyle1 performs a merge with any union data inside the ContentsRequest_Text_1_LinkStyle, using the provided ContentsRequestText1LinkStyle1
+func (t *ContentsRequest_Text_1_LinkStyle) MergeContentsRequestText1LinkStyle1(v ContentsRequestText1LinkStyle1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ContentsRequest_Text_1_LinkStyle) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ContentsRequest_Text_1_LinkStyle) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsCreateImportParameters0 returns the union data inside the CreateImportParameters as a CreateImportParameters0
 func (t CreateImportParameters) AsCreateImportParameters0() (CreateImportParameters0, error) {
 	var body CreateImportParameters0
@@ -10548,6 +13238,794 @@ func (t CreateImportParameters) MarshalJSON() ([]byte, error) {
 }
 
 func (t *CreateImportParameters) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCreateUrlMonitorParameters0 returns the union data inside the CreateUrlMonitorParameters as a CreateUrlMonitorParameters0
+func (t CreateUrlMonitorParameters) AsCreateUrlMonitorParameters0() (CreateUrlMonitorParameters0, error) {
+	var body CreateUrlMonitorParameters0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateUrlMonitorParameters0 overwrites any union data inside the CreateUrlMonitorParameters as the provided CreateUrlMonitorParameters0
+func (t *CreateUrlMonitorParameters) FromCreateUrlMonitorParameters0(v CreateUrlMonitorParameters0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCreateUrlMonitorParameters0 performs a merge with any union data inside the CreateUrlMonitorParameters, using the provided CreateUrlMonitorParameters0
+func (t *CreateUrlMonitorParameters) MergeCreateUrlMonitorParameters0(v CreateUrlMonitorParameters0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCreateUrlMonitorParameters1 returns the union data inside the CreateUrlMonitorParameters as a CreateUrlMonitorParameters1
+func (t CreateUrlMonitorParameters) AsCreateUrlMonitorParameters1() (CreateUrlMonitorParameters1, error) {
+	var body CreateUrlMonitorParameters1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateUrlMonitorParameters1 overwrites any union data inside the CreateUrlMonitorParameters as the provided CreateUrlMonitorParameters1
+func (t *CreateUrlMonitorParameters) FromCreateUrlMonitorParameters1(v CreateUrlMonitorParameters1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCreateUrlMonitorParameters1 performs a merge with any union data inside the CreateUrlMonitorParameters, using the provided CreateUrlMonitorParameters1
+func (t *CreateUrlMonitorParameters) MergeCreateUrlMonitorParameters1(v CreateUrlMonitorParameters1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CreateUrlMonitorParameters) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	if err != nil {
+		return nil, err
+	}
+	object := make(map[string]json.RawMessage)
+	if t.union != nil {
+		err = json.Unmarshal(b, &object)
+		if err != nil {
+			return nil, err
+		}
+	}
+
+	if t.Instructions != nil {
+		object["instructions"], err = json.Marshal(t.Instructions)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'instructions': %w", err)
+		}
+	}
+
+	if t.Metadata != nil {
+		object["metadata"], err = json.Marshal(t.Metadata)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'metadata': %w", err)
+		}
+	}
+
+	if t.Name != nil {
+		object["name"], err = json.Marshal(t.Name)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'name': %w", err)
+		}
+	}
+
+	if t.OutputSchema != nil {
+		object["outputSchema"], err = json.Marshal(t.OutputSchema)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'outputSchema': %w", err)
+		}
+	}
+
+	if t.Trigger != nil {
+		object["trigger"], err = json.Marshal(t.Trigger)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'trigger': %w", err)
+		}
+	}
+
+	object["type"], err = json.Marshal(t.Type)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'type': %w", err)
+	}
+
+	if t.Url != nil {
+		object["url"], err = json.Marshal(t.Url)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'url': %w", err)
+		}
+	}
+
+	if t.Urls != nil {
+		object["urls"], err = json.Marshal(t.Urls)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'urls': %w", err)
+		}
+	}
+
+	object["webhook"], err = json.Marshal(t.Webhook)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'webhook': %w", err)
+	}
+
+	b, err = json.Marshal(object)
+	return b, err
+}
+
+func (t *CreateUrlMonitorParameters) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	if err != nil {
+		return err
+	}
+	object := make(map[string]json.RawMessage)
+	err = json.Unmarshal(b, &object)
+	if err != nil {
+		return err
+	}
+
+	if raw, found := object["instructions"]; found {
+		err = json.Unmarshal(raw, &t.Instructions)
+		if err != nil {
+			return fmt.Errorf("error reading 'instructions': %w", err)
+		}
+	}
+
+	if raw, found := object["metadata"]; found {
+		err = json.Unmarshal(raw, &t.Metadata)
+		if err != nil {
+			return fmt.Errorf("error reading 'metadata': %w", err)
+		}
+	}
+
+	if raw, found := object["name"]; found {
+		err = json.Unmarshal(raw, &t.Name)
+		if err != nil {
+			return fmt.Errorf("error reading 'name': %w", err)
+		}
+	}
+
+	if raw, found := object["outputSchema"]; found {
+		err = json.Unmarshal(raw, &t.OutputSchema)
+		if err != nil {
+			return fmt.Errorf("error reading 'outputSchema': %w", err)
+		}
+	}
+
+	if raw, found := object["trigger"]; found {
+		err = json.Unmarshal(raw, &t.Trigger)
+		if err != nil {
+			return fmt.Errorf("error reading 'trigger': %w", err)
+		}
+	}
+
+	if raw, found := object["type"]; found {
+		err = json.Unmarshal(raw, &t.Type)
+		if err != nil {
+			return fmt.Errorf("error reading 'type': %w", err)
+		}
+	}
+
+	if raw, found := object["url"]; found {
+		err = json.Unmarshal(raw, &t.Url)
+		if err != nil {
+			return fmt.Errorf("error reading 'url': %w", err)
+		}
+	}
+
+	if raw, found := object["urls"]; found {
+		err = json.Unmarshal(raw, &t.Urls)
+		if err != nil {
+			return fmt.Errorf("error reading 'urls': %w", err)
+		}
+	}
+
+	if raw, found := object["webhook"]; found {
+		err = json.Unmarshal(raw, &t.Webhook)
+		if err != nil {
+			return fmt.Errorf("error reading 'webhook': %w", err)
+		}
+	}
+
+	return err
+}
+
+// AsCreateUrlMonitorResponse0 returns the union data inside the CreateUrlMonitorResponse as a CreateUrlMonitorResponse0
+func (t CreateUrlMonitorResponse) AsCreateUrlMonitorResponse0() (CreateUrlMonitorResponse0, error) {
+	var body CreateUrlMonitorResponse0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateUrlMonitorResponse0 overwrites any union data inside the CreateUrlMonitorResponse as the provided CreateUrlMonitorResponse0
+func (t *CreateUrlMonitorResponse) FromCreateUrlMonitorResponse0(v CreateUrlMonitorResponse0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCreateUrlMonitorResponse0 performs a merge with any union data inside the CreateUrlMonitorResponse, using the provided CreateUrlMonitorResponse0
+func (t *CreateUrlMonitorResponse) MergeCreateUrlMonitorResponse0(v CreateUrlMonitorResponse0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCreateUrlMonitorResponse1 returns the union data inside the CreateUrlMonitorResponse as a CreateUrlMonitorResponse1
+func (t CreateUrlMonitorResponse) AsCreateUrlMonitorResponse1() (CreateUrlMonitorResponse1, error) {
+	var body CreateUrlMonitorResponse1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateUrlMonitorResponse1 overwrites any union data inside the CreateUrlMonitorResponse as the provided CreateUrlMonitorResponse1
+func (t *CreateUrlMonitorResponse) FromCreateUrlMonitorResponse1(v CreateUrlMonitorResponse1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCreateUrlMonitorResponse1 performs a merge with any union data inside the CreateUrlMonitorResponse, using the provided CreateUrlMonitorResponse1
+func (t *CreateUrlMonitorResponse) MergeCreateUrlMonitorResponse1(v CreateUrlMonitorResponse1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CreateUrlMonitorResponse) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	if err != nil {
+		return nil, err
+	}
+	object := make(map[string]json.RawMessage)
+	if t.union != nil {
+		err = json.Unmarshal(b, &object)
+		if err != nil {
+			return nil, err
+		}
+	}
+
+	object["createdAt"], err = json.Marshal(t.CreatedAt)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'createdAt': %w", err)
+	}
+
+	object["id"], err = json.Marshal(t.Id)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'id': %w", err)
+	}
+
+	if t.Instructions != nil {
+		object["instructions"], err = json.Marshal(t.Instructions)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'instructions': %w", err)
+		}
+	}
+
+	if t.Metadata != nil {
+		object["metadata"], err = json.Marshal(t.Metadata)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'metadata': %w", err)
+		}
+	}
+
+	object["name"], err = json.Marshal(t.Name)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'name': %w", err)
+	}
+
+	object["nextRunAt"], err = json.Marshal(t.NextRunAt)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'nextRunAt': %w", err)
+	}
+
+	if t.OutputSchema != nil {
+		object["outputSchema"], err = json.Marshal(t.OutputSchema)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'outputSchema': %w", err)
+		}
+	}
+
+	object["status"], err = json.Marshal(t.Status)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'status': %w", err)
+	}
+
+	object["trigger"], err = json.Marshal(t.Trigger)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'trigger': %w", err)
+	}
+
+	object["type"], err = json.Marshal(t.Type)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'type': %w", err)
+	}
+
+	object["updatedAt"], err = json.Marshal(t.UpdatedAt)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'updatedAt': %w", err)
+	}
+
+	if t.Url != nil {
+		object["url"], err = json.Marshal(t.Url)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'url': %w", err)
+		}
+	}
+
+	if t.Urls != nil {
+		object["urls"], err = json.Marshal(t.Urls)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'urls': %w", err)
+		}
+	}
+
+	object["webhook"], err = json.Marshal(t.Webhook)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'webhook': %w", err)
+	}
+
+	object["webhookSecret"], err = json.Marshal(t.WebhookSecret)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'webhookSecret': %w", err)
+	}
+
+	b, err = json.Marshal(object)
+	return b, err
+}
+
+func (t *CreateUrlMonitorResponse) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	if err != nil {
+		return err
+	}
+	object := make(map[string]json.RawMessage)
+	err = json.Unmarshal(b, &object)
+	if err != nil {
+		return err
+	}
+
+	if raw, found := object["createdAt"]; found {
+		err = json.Unmarshal(raw, &t.CreatedAt)
+		if err != nil {
+			return fmt.Errorf("error reading 'createdAt': %w", err)
+		}
+	}
+
+	if raw, found := object["id"]; found {
+		err = json.Unmarshal(raw, &t.Id)
+		if err != nil {
+			return fmt.Errorf("error reading 'id': %w", err)
+		}
+	}
+
+	if raw, found := object["instructions"]; found {
+		err = json.Unmarshal(raw, &t.Instructions)
+		if err != nil {
+			return fmt.Errorf("error reading 'instructions': %w", err)
+		}
+	}
+
+	if raw, found := object["metadata"]; found {
+		err = json.Unmarshal(raw, &t.Metadata)
+		if err != nil {
+			return fmt.Errorf("error reading 'metadata': %w", err)
+		}
+	}
+
+	if raw, found := object["name"]; found {
+		err = json.Unmarshal(raw, &t.Name)
+		if err != nil {
+			return fmt.Errorf("error reading 'name': %w", err)
+		}
+	}
+
+	if raw, found := object["nextRunAt"]; found {
+		err = json.Unmarshal(raw, &t.NextRunAt)
+		if err != nil {
+			return fmt.Errorf("error reading 'nextRunAt': %w", err)
+		}
+	}
+
+	if raw, found := object["outputSchema"]; found {
+		err = json.Unmarshal(raw, &t.OutputSchema)
+		if err != nil {
+			return fmt.Errorf("error reading 'outputSchema': %w", err)
+		}
+	}
+
+	if raw, found := object["status"]; found {
+		err = json.Unmarshal(raw, &t.Status)
+		if err != nil {
+			return fmt.Errorf("error reading 'status': %w", err)
+		}
+	}
+
+	if raw, found := object["trigger"]; found {
+		err = json.Unmarshal(raw, &t.Trigger)
+		if err != nil {
+			return fmt.Errorf("error reading 'trigger': %w", err)
+		}
+	}
+
+	if raw, found := object["type"]; found {
+		err = json.Unmarshal(raw, &t.Type)
+		if err != nil {
+			return fmt.Errorf("error reading 'type': %w", err)
+		}
+	}
+
+	if raw, found := object["updatedAt"]; found {
+		err = json.Unmarshal(raw, &t.UpdatedAt)
+		if err != nil {
+			return fmt.Errorf("error reading 'updatedAt': %w", err)
+		}
+	}
+
+	if raw, found := object["url"]; found {
+		err = json.Unmarshal(raw, &t.Url)
+		if err != nil {
+			return fmt.Errorf("error reading 'url': %w", err)
+		}
+	}
+
+	if raw, found := object["urls"]; found {
+		err = json.Unmarshal(raw, &t.Urls)
+		if err != nil {
+			return fmt.Errorf("error reading 'urls': %w", err)
+		}
+	}
+
+	if raw, found := object["webhook"]; found {
+		err = json.Unmarshal(raw, &t.Webhook)
+		if err != nil {
+			return fmt.Errorf("error reading 'webhook': %w", err)
+		}
+	}
+
+	if raw, found := object["webhookSecret"]; found {
+		err = json.Unmarshal(raw, &t.WebhookSecret)
+		if err != nil {
+			return fmt.Errorf("error reading 'webhookSecret': %w", err)
+		}
+	}
+
+	return err
+}
+
+// AsDecisionNoulAnswerOutput returns the union data inside the DecisionAnswerOutput as a DecisionNoulAnswerOutput
+func (t DecisionAnswerOutput) AsDecisionNoulAnswerOutput() (DecisionNoulAnswerOutput, error) {
+	var body DecisionNoulAnswerOutput
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDecisionNoulAnswerOutput overwrites any union data inside the DecisionAnswerOutput as the provided DecisionNoulAnswerOutput
+func (t *DecisionAnswerOutput) FromDecisionNoulAnswerOutput(v DecisionNoulAnswerOutput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"noul"}`))
+	t.union = b
+	return err
+}
+
+// MergeDecisionNoulAnswerOutput performs a merge with any union data inside the DecisionAnswerOutput, using the provided DecisionNoulAnswerOutput
+func (t *DecisionAnswerOutput) MergeDecisionNoulAnswerOutput(v DecisionNoulAnswerOutput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"noul"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsDecisionChoiceAnswerOutput returns the union data inside the DecisionAnswerOutput as a DecisionChoiceAnswerOutput
+func (t DecisionAnswerOutput) AsDecisionChoiceAnswerOutput() (DecisionChoiceAnswerOutput, error) {
+	var body DecisionChoiceAnswerOutput
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDecisionChoiceAnswerOutput overwrites any union data inside the DecisionAnswerOutput as the provided DecisionChoiceAnswerOutput
+func (t *DecisionAnswerOutput) FromDecisionChoiceAnswerOutput(v DecisionChoiceAnswerOutput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"choice"}`))
+	t.union = b
+	return err
+}
+
+// MergeDecisionChoiceAnswerOutput performs a merge with any union data inside the DecisionAnswerOutput, using the provided DecisionChoiceAnswerOutput
+func (t *DecisionAnswerOutput) MergeDecisionChoiceAnswerOutput(v DecisionChoiceAnswerOutput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"choice"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsDecisionScoreAnswerOutput returns the union data inside the DecisionAnswerOutput as a DecisionScoreAnswerOutput
+func (t DecisionAnswerOutput) AsDecisionScoreAnswerOutput() (DecisionScoreAnswerOutput, error) {
+	var body DecisionScoreAnswerOutput
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDecisionScoreAnswerOutput overwrites any union data inside the DecisionAnswerOutput as the provided DecisionScoreAnswerOutput
+func (t *DecisionAnswerOutput) FromDecisionScoreAnswerOutput(v DecisionScoreAnswerOutput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"score"}`))
+	t.union = b
+	return err
+}
+
+// MergeDecisionScoreAnswerOutput performs a merge with any union data inside the DecisionAnswerOutput, using the provided DecisionScoreAnswerOutput
+func (t *DecisionAnswerOutput) MergeDecisionScoreAnswerOutput(v DecisionScoreAnswerOutput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"score"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsDecisionRefusalOutput returns the union data inside the DecisionAnswerOutput as a DecisionRefusalOutput
+func (t DecisionAnswerOutput) AsDecisionRefusalOutput() (DecisionRefusalOutput, error) {
+	var body DecisionRefusalOutput
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDecisionRefusalOutput overwrites any union data inside the DecisionAnswerOutput as the provided DecisionRefusalOutput
+func (t *DecisionAnswerOutput) FromDecisionRefusalOutput(v DecisionRefusalOutput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"refusal"}`))
+	t.union = b
+	return err
+}
+
+// MergeDecisionRefusalOutput performs a merge with any union data inside the DecisionAnswerOutput, using the provided DecisionRefusalOutput
+func (t *DecisionAnswerOutput) MergeDecisionRefusalOutput(v DecisionRefusalOutput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"refusal"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t DecisionAnswerOutput) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"type"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t DecisionAnswerOutput) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "choice":
+		return t.AsDecisionChoiceAnswerOutput()
+	case "noul":
+		return t.AsDecisionNoulAnswerOutput()
+	case "refusal":
+		return t.AsDecisionRefusalOutput()
+	case "score":
+		return t.AsDecisionScoreAnswerOutput()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t DecisionAnswerOutput) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *DecisionAnswerOutput) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsDecisionNoulQuestion returns the union data inside the DecisionQuestion as a DecisionNoulQuestion
+func (t DecisionQuestion) AsDecisionNoulQuestion() (DecisionNoulQuestion, error) {
+	var body DecisionNoulQuestion
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDecisionNoulQuestion overwrites any union data inside the DecisionQuestion as the provided DecisionNoulQuestion
+func (t *DecisionQuestion) FromDecisionNoulQuestion(v DecisionNoulQuestion) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"noul"}`))
+	t.union = b
+	return err
+}
+
+// MergeDecisionNoulQuestion performs a merge with any union data inside the DecisionQuestion, using the provided DecisionNoulQuestion
+func (t *DecisionQuestion) MergeDecisionNoulQuestion(v DecisionNoulQuestion) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"noul"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsDecisionChoiceQuestion returns the union data inside the DecisionQuestion as a DecisionChoiceQuestion
+func (t DecisionQuestion) AsDecisionChoiceQuestion() (DecisionChoiceQuestion, error) {
+	var body DecisionChoiceQuestion
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDecisionChoiceQuestion overwrites any union data inside the DecisionQuestion as the provided DecisionChoiceQuestion
+func (t *DecisionQuestion) FromDecisionChoiceQuestion(v DecisionChoiceQuestion) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"choice"}`))
+	t.union = b
+	return err
+}
+
+// MergeDecisionChoiceQuestion performs a merge with any union data inside the DecisionQuestion, using the provided DecisionChoiceQuestion
+func (t *DecisionQuestion) MergeDecisionChoiceQuestion(v DecisionChoiceQuestion) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"choice"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsDecisionScoreQuestion returns the union data inside the DecisionQuestion as a DecisionScoreQuestion
+func (t DecisionQuestion) AsDecisionScoreQuestion() (DecisionScoreQuestion, error) {
+	var body DecisionScoreQuestion
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDecisionScoreQuestion overwrites any union data inside the DecisionQuestion as the provided DecisionScoreQuestion
+func (t *DecisionQuestion) FromDecisionScoreQuestion(v DecisionScoreQuestion) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"score"}`))
+	t.union = b
+	return err
+}
+
+// MergeDecisionScoreQuestion performs a merge with any union data inside the DecisionQuestion, using the provided DecisionScoreQuestion
+func (t *DecisionQuestion) MergeDecisionScoreQuestion(v DecisionScoreQuestion) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"score"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t DecisionQuestion) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"type"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t DecisionQuestion) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "choice":
+		return t.AsDecisionChoiceQuestion()
+	case "noul":
+		return t.AsDecisionNoulQuestion()
+	case "score":
+		return t.AsDecisionScoreQuestion()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t DecisionQuestion) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *DecisionQuestion) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -11277,6 +14755,580 @@ func (t FindSimilarResult_Entities_Item) MarshalJSON() ([]byte, error) {
 }
 
 func (t *FindSimilarResult_Entities_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitorRun returns the union data inside the ListSearchMonitorRunsResponse_Data_Item as a SearchMonitorRun
+func (t ListSearchMonitorRunsResponse_Data_Item) AsSearchMonitorRun() (SearchMonitorRun, error) {
+	var body SearchMonitorRun
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitorRun overwrites any union data inside the ListSearchMonitorRunsResponse_Data_Item as the provided SearchMonitorRun
+func (t *ListSearchMonitorRunsResponse_Data_Item) FromSearchMonitorRun(v SearchMonitorRun) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitorRun performs a merge with any union data inside the ListSearchMonitorRunsResponse_Data_Item, using the provided SearchMonitorRun
+func (t *ListSearchMonitorRunsResponse_Data_Item) MergeSearchMonitorRun(v SearchMonitorRun) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitorRun returns the union data inside the ListSearchMonitorRunsResponse_Data_Item as a UrlMonitorRun
+func (t ListSearchMonitorRunsResponse_Data_Item) AsUrlMonitorRun() (UrlMonitorRun, error) {
+	var body UrlMonitorRun
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitorRun overwrites any union data inside the ListSearchMonitorRunsResponse_Data_Item as the provided UrlMonitorRun
+func (t *ListSearchMonitorRunsResponse_Data_Item) FromUrlMonitorRun(v UrlMonitorRun) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitorRun performs a merge with any union data inside the ListSearchMonitorRunsResponse_Data_Item, using the provided UrlMonitorRun
+func (t *ListSearchMonitorRunsResponse_Data_Item) MergeUrlMonitorRun(v UrlMonitorRun) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ListSearchMonitorRunsResponse_Data_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ListSearchMonitorRunsResponse_Data_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitor returns the union data inside the ListSearchMonitorsResponse_Data_Item as a SearchMonitor
+func (t ListSearchMonitorsResponse_Data_Item) AsSearchMonitor() (SearchMonitor, error) {
+	var body SearchMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitor overwrites any union data inside the ListSearchMonitorsResponse_Data_Item as the provided SearchMonitor
+func (t *ListSearchMonitorsResponse_Data_Item) FromSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitor performs a merge with any union data inside the ListSearchMonitorsResponse_Data_Item, using the provided SearchMonitor
+func (t *ListSearchMonitorsResponse_Data_Item) MergeSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitor returns the union data inside the ListSearchMonitorsResponse_Data_Item as a UrlMonitor
+func (t ListSearchMonitorsResponse_Data_Item) AsUrlMonitor() (UrlMonitor, error) {
+	var body UrlMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor overwrites any union data inside the ListSearchMonitorsResponse_Data_Item as the provided UrlMonitor
+func (t *ListSearchMonitorsResponse_Data_Item) FromUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor performs a merge with any union data inside the ListSearchMonitorsResponse_Data_Item, using the provided UrlMonitor
+func (t *ListSearchMonitorsResponse_Data_Item) MergeUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ListSearchMonitorsResponse_Data_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ListSearchMonitorsResponse_Data_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMonitorWebhookEvent0 returns the union data inside the MonitorWebhookEvent as a MonitorWebhookEvent0
+func (t MonitorWebhookEvent) AsMonitorWebhookEvent0() (MonitorWebhookEvent0, error) {
+	var body MonitorWebhookEvent0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMonitorWebhookEvent0 overwrites any union data inside the MonitorWebhookEvent as the provided MonitorWebhookEvent0
+func (t *MonitorWebhookEvent) FromMonitorWebhookEvent0(v MonitorWebhookEvent0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMonitorWebhookEvent0 performs a merge with any union data inside the MonitorWebhookEvent, using the provided MonitorWebhookEvent0
+func (t *MonitorWebhookEvent) MergeMonitorWebhookEvent0(v MonitorWebhookEvent0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMonitorWebhookEvent1 returns the union data inside the MonitorWebhookEvent as a MonitorWebhookEvent1
+func (t MonitorWebhookEvent) AsMonitorWebhookEvent1() (MonitorWebhookEvent1, error) {
+	var body MonitorWebhookEvent1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMonitorWebhookEvent1 overwrites any union data inside the MonitorWebhookEvent as the provided MonitorWebhookEvent1
+func (t *MonitorWebhookEvent) FromMonitorWebhookEvent1(v MonitorWebhookEvent1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMonitorWebhookEvent1 performs a merge with any union data inside the MonitorWebhookEvent, using the provided MonitorWebhookEvent1
+func (t *MonitorWebhookEvent) MergeMonitorWebhookEvent1(v MonitorWebhookEvent1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMonitorWebhookEvent2 returns the union data inside the MonitorWebhookEvent as a MonitorWebhookEvent2
+func (t MonitorWebhookEvent) AsMonitorWebhookEvent2() (MonitorWebhookEvent2, error) {
+	var body MonitorWebhookEvent2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMonitorWebhookEvent2 overwrites any union data inside the MonitorWebhookEvent as the provided MonitorWebhookEvent2
+func (t *MonitorWebhookEvent) FromMonitorWebhookEvent2(v MonitorWebhookEvent2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMonitorWebhookEvent2 performs a merge with any union data inside the MonitorWebhookEvent, using the provided MonitorWebhookEvent2
+func (t *MonitorWebhookEvent) MergeMonitorWebhookEvent2(v MonitorWebhookEvent2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMonitorWebhookEvent3 returns the union data inside the MonitorWebhookEvent as a MonitorWebhookEvent3
+func (t MonitorWebhookEvent) AsMonitorWebhookEvent3() (MonitorWebhookEvent3, error) {
+	var body MonitorWebhookEvent3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMonitorWebhookEvent3 overwrites any union data inside the MonitorWebhookEvent as the provided MonitorWebhookEvent3
+func (t *MonitorWebhookEvent) FromMonitorWebhookEvent3(v MonitorWebhookEvent3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMonitorWebhookEvent3 performs a merge with any union data inside the MonitorWebhookEvent, using the provided MonitorWebhookEvent3
+func (t *MonitorWebhookEvent) MergeMonitorWebhookEvent3(v MonitorWebhookEvent3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMonitorWebhookEvent4 returns the union data inside the MonitorWebhookEvent as a MonitorWebhookEvent4
+func (t MonitorWebhookEvent) AsMonitorWebhookEvent4() (MonitorWebhookEvent4, error) {
+	var body MonitorWebhookEvent4
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMonitorWebhookEvent4 overwrites any union data inside the MonitorWebhookEvent as the provided MonitorWebhookEvent4
+func (t *MonitorWebhookEvent) FromMonitorWebhookEvent4(v MonitorWebhookEvent4) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMonitorWebhookEvent4 performs a merge with any union data inside the MonitorWebhookEvent, using the provided MonitorWebhookEvent4
+func (t *MonitorWebhookEvent) MergeMonitorWebhookEvent4(v MonitorWebhookEvent4) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MonitorWebhookEvent) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MonitorWebhookEvent) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitor returns the union data inside the MonitorWebhookEvent_0_Data as a SearchMonitor
+func (t MonitorWebhookEvent_0_Data) AsSearchMonitor() (SearchMonitor, error) {
+	var body SearchMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitor overwrites any union data inside the MonitorWebhookEvent_0_Data as the provided SearchMonitor
+func (t *MonitorWebhookEvent_0_Data) FromSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitor performs a merge with any union data inside the MonitorWebhookEvent_0_Data, using the provided SearchMonitor
+func (t *MonitorWebhookEvent_0_Data) MergeSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitor returns the union data inside the MonitorWebhookEvent_0_Data as a UrlMonitor
+func (t MonitorWebhookEvent_0_Data) AsUrlMonitor() (UrlMonitor, error) {
+	var body UrlMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor overwrites any union data inside the MonitorWebhookEvent_0_Data as the provided UrlMonitor
+func (t *MonitorWebhookEvent_0_Data) FromUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor performs a merge with any union data inside the MonitorWebhookEvent_0_Data, using the provided UrlMonitor
+func (t *MonitorWebhookEvent_0_Data) MergeUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MonitorWebhookEvent_0_Data) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MonitorWebhookEvent_0_Data) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitor returns the union data inside the MonitorWebhookEvent_1_Data as a SearchMonitor
+func (t MonitorWebhookEvent_1_Data) AsSearchMonitor() (SearchMonitor, error) {
+	var body SearchMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitor overwrites any union data inside the MonitorWebhookEvent_1_Data as the provided SearchMonitor
+func (t *MonitorWebhookEvent_1_Data) FromSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitor performs a merge with any union data inside the MonitorWebhookEvent_1_Data, using the provided SearchMonitor
+func (t *MonitorWebhookEvent_1_Data) MergeSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitor returns the union data inside the MonitorWebhookEvent_1_Data as a UrlMonitor
+func (t MonitorWebhookEvent_1_Data) AsUrlMonitor() (UrlMonitor, error) {
+	var body UrlMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor overwrites any union data inside the MonitorWebhookEvent_1_Data as the provided UrlMonitor
+func (t *MonitorWebhookEvent_1_Data) FromUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor performs a merge with any union data inside the MonitorWebhookEvent_1_Data, using the provided UrlMonitor
+func (t *MonitorWebhookEvent_1_Data) MergeUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MonitorWebhookEvent_1_Data) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MonitorWebhookEvent_1_Data) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitor returns the union data inside the MonitorWebhookEvent_2_Data as a SearchMonitor
+func (t MonitorWebhookEvent_2_Data) AsSearchMonitor() (SearchMonitor, error) {
+	var body SearchMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitor overwrites any union data inside the MonitorWebhookEvent_2_Data as the provided SearchMonitor
+func (t *MonitorWebhookEvent_2_Data) FromSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitor performs a merge with any union data inside the MonitorWebhookEvent_2_Data, using the provided SearchMonitor
+func (t *MonitorWebhookEvent_2_Data) MergeSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitor returns the union data inside the MonitorWebhookEvent_2_Data as a UrlMonitor
+func (t MonitorWebhookEvent_2_Data) AsUrlMonitor() (UrlMonitor, error) {
+	var body UrlMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor overwrites any union data inside the MonitorWebhookEvent_2_Data as the provided UrlMonitor
+func (t *MonitorWebhookEvent_2_Data) FromUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor performs a merge with any union data inside the MonitorWebhookEvent_2_Data, using the provided UrlMonitor
+func (t *MonitorWebhookEvent_2_Data) MergeUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MonitorWebhookEvent_2_Data) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MonitorWebhookEvent_2_Data) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitorRunEventData returns the union data inside the MonitorWebhookEvent_3_Data as a SearchMonitorRunEventData
+func (t MonitorWebhookEvent_3_Data) AsSearchMonitorRunEventData() (SearchMonitorRunEventData, error) {
+	var body SearchMonitorRunEventData
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitorRunEventData overwrites any union data inside the MonitorWebhookEvent_3_Data as the provided SearchMonitorRunEventData
+func (t *MonitorWebhookEvent_3_Data) FromSearchMonitorRunEventData(v SearchMonitorRunEventData) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitorRunEventData performs a merge with any union data inside the MonitorWebhookEvent_3_Data, using the provided SearchMonitorRunEventData
+func (t *MonitorWebhookEvent_3_Data) MergeSearchMonitorRunEventData(v SearchMonitorRunEventData) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitorRunEventData returns the union data inside the MonitorWebhookEvent_3_Data as a UrlMonitorRunEventData
+func (t MonitorWebhookEvent_3_Data) AsUrlMonitorRunEventData() (UrlMonitorRunEventData, error) {
+	var body UrlMonitorRunEventData
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitorRunEventData overwrites any union data inside the MonitorWebhookEvent_3_Data as the provided UrlMonitorRunEventData
+func (t *MonitorWebhookEvent_3_Data) FromUrlMonitorRunEventData(v UrlMonitorRunEventData) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitorRunEventData performs a merge with any union data inside the MonitorWebhookEvent_3_Data, using the provided UrlMonitorRunEventData
+func (t *MonitorWebhookEvent_3_Data) MergeUrlMonitorRunEventData(v UrlMonitorRunEventData) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MonitorWebhookEvent_3_Data) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MonitorWebhookEvent_3_Data) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitorRunEventData returns the union data inside the MonitorWebhookEvent_4_Data as a SearchMonitorRunEventData
+func (t MonitorWebhookEvent_4_Data) AsSearchMonitorRunEventData() (SearchMonitorRunEventData, error) {
+	var body SearchMonitorRunEventData
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitorRunEventData overwrites any union data inside the MonitorWebhookEvent_4_Data as the provided SearchMonitorRunEventData
+func (t *MonitorWebhookEvent_4_Data) FromSearchMonitorRunEventData(v SearchMonitorRunEventData) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitorRunEventData performs a merge with any union data inside the MonitorWebhookEvent_4_Data, using the provided SearchMonitorRunEventData
+func (t *MonitorWebhookEvent_4_Data) MergeSearchMonitorRunEventData(v SearchMonitorRunEventData) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitorRunEventData returns the union data inside the MonitorWebhookEvent_4_Data as a UrlMonitorRunEventData
+func (t MonitorWebhookEvent_4_Data) AsUrlMonitorRunEventData() (UrlMonitorRunEventData, error) {
+	var body UrlMonitorRunEventData
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitorRunEventData overwrites any union data inside the MonitorWebhookEvent_4_Data as the provided UrlMonitorRunEventData
+func (t *MonitorWebhookEvent_4_Data) FromUrlMonitorRunEventData(v UrlMonitorRunEventData) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitorRunEventData performs a merge with any union data inside the MonitorWebhookEvent_4_Data, using the provided UrlMonitorRunEventData
+func (t *MonitorWebhookEvent_4_Data) MergeUrlMonitorRunEventData(v UrlMonitorRunEventData) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MonitorWebhookEvent_4_Data) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MonitorWebhookEvent_4_Data) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -12889,6 +16941,391 @@ func (t *SearchSynthesisOutputOutput_Content) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsUrlChangeOutputResults1Content0 returns the union data inside the UrlChangeOutput_Results_1_Content as a UrlChangeOutputResults1Content0
+func (t UrlChangeOutput_Results_1_Content) AsUrlChangeOutputResults1Content0() (UrlChangeOutputResults1Content0, error) {
+	var body UrlChangeOutputResults1Content0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlChangeOutputResults1Content0 overwrites any union data inside the UrlChangeOutput_Results_1_Content as the provided UrlChangeOutputResults1Content0
+func (t *UrlChangeOutput_Results_1_Content) FromUrlChangeOutputResults1Content0(v UrlChangeOutputResults1Content0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlChangeOutputResults1Content0 performs a merge with any union data inside the UrlChangeOutput_Results_1_Content, using the provided UrlChangeOutputResults1Content0
+func (t *UrlChangeOutput_Results_1_Content) MergeUrlChangeOutputResults1Content0(v UrlChangeOutputResults1Content0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlChangeOutputResults1Content1 returns the union data inside the UrlChangeOutput_Results_1_Content as a UrlChangeOutputResults1Content1
+func (t UrlChangeOutput_Results_1_Content) AsUrlChangeOutputResults1Content1() (UrlChangeOutputResults1Content1, error) {
+	var body UrlChangeOutputResults1Content1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlChangeOutputResults1Content1 overwrites any union data inside the UrlChangeOutput_Results_1_Content as the provided UrlChangeOutputResults1Content1
+func (t *UrlChangeOutput_Results_1_Content) FromUrlChangeOutputResults1Content1(v UrlChangeOutputResults1Content1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlChangeOutputResults1Content1 performs a merge with any union data inside the UrlChangeOutput_Results_1_Content, using the provided UrlChangeOutputResults1Content1
+func (t *UrlChangeOutput_Results_1_Content) MergeUrlChangeOutputResults1Content1(v UrlChangeOutputResults1Content1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t UrlChangeOutput_Results_1_Content) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *UrlChangeOutput_Results_1_Content) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsUrlChangeOutputResults0 returns the union data inside the UrlChangeOutput_Results_Item as a UrlChangeOutputResults0
+func (t UrlChangeOutput_Results_Item) AsUrlChangeOutputResults0() (UrlChangeOutputResults0, error) {
+	var body UrlChangeOutputResults0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlChangeOutputResults0 overwrites any union data inside the UrlChangeOutput_Results_Item as the provided UrlChangeOutputResults0
+func (t *UrlChangeOutput_Results_Item) FromUrlChangeOutputResults0(v UrlChangeOutputResults0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlChangeOutputResults0 performs a merge with any union data inside the UrlChangeOutput_Results_Item, using the provided UrlChangeOutputResults0
+func (t *UrlChangeOutput_Results_Item) MergeUrlChangeOutputResults0(v UrlChangeOutputResults0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlChangeOutputResults1 returns the union data inside the UrlChangeOutput_Results_Item as a UrlChangeOutputResults1
+func (t UrlChangeOutput_Results_Item) AsUrlChangeOutputResults1() (UrlChangeOutputResults1, error) {
+	var body UrlChangeOutputResults1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlChangeOutputResults1 overwrites any union data inside the UrlChangeOutput_Results_Item as the provided UrlChangeOutputResults1
+func (t *UrlChangeOutput_Results_Item) FromUrlChangeOutputResults1(v UrlChangeOutputResults1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlChangeOutputResults1 performs a merge with any union data inside the UrlChangeOutput_Results_Item, using the provided UrlChangeOutputResults1
+func (t *UrlChangeOutput_Results_Item) MergeUrlChangeOutputResults1(v UrlChangeOutputResults1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t UrlChangeOutput_Results_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *UrlChangeOutput_Results_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsUrlMonitor0 returns the union data inside the UrlMonitor as a UrlMonitor0
+func (t UrlMonitor) AsUrlMonitor0() (UrlMonitor0, error) {
+	var body UrlMonitor0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor0 overwrites any union data inside the UrlMonitor as the provided UrlMonitor0
+func (t *UrlMonitor) FromUrlMonitor0(v UrlMonitor0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor0 performs a merge with any union data inside the UrlMonitor, using the provided UrlMonitor0
+func (t *UrlMonitor) MergeUrlMonitor0(v UrlMonitor0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitor1 returns the union data inside the UrlMonitor as a UrlMonitor1
+func (t UrlMonitor) AsUrlMonitor1() (UrlMonitor1, error) {
+	var body UrlMonitor1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor1 overwrites any union data inside the UrlMonitor as the provided UrlMonitor1
+func (t *UrlMonitor) FromUrlMonitor1(v UrlMonitor1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor1 performs a merge with any union data inside the UrlMonitor, using the provided UrlMonitor1
+func (t *UrlMonitor) MergeUrlMonitor1(v UrlMonitor1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t UrlMonitor) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	if err != nil {
+		return nil, err
+	}
+	object := make(map[string]json.RawMessage)
+	if t.union != nil {
+		err = json.Unmarshal(b, &object)
+		if err != nil {
+			return nil, err
+		}
+	}
+
+	object["createdAt"], err = json.Marshal(t.CreatedAt)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'createdAt': %w", err)
+	}
+
+	object["id"], err = json.Marshal(t.Id)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'id': %w", err)
+	}
+
+	if t.Instructions != nil {
+		object["instructions"], err = json.Marshal(t.Instructions)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'instructions': %w", err)
+		}
+	}
+
+	if t.Metadata != nil {
+		object["metadata"], err = json.Marshal(t.Metadata)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'metadata': %w", err)
+		}
+	}
+
+	object["name"], err = json.Marshal(t.Name)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'name': %w", err)
+	}
+
+	object["nextRunAt"], err = json.Marshal(t.NextRunAt)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'nextRunAt': %w", err)
+	}
+
+	if t.OutputSchema != nil {
+		object["outputSchema"], err = json.Marshal(t.OutputSchema)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'outputSchema': %w", err)
+		}
+	}
+
+	object["status"], err = json.Marshal(t.Status)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'status': %w", err)
+	}
+
+	object["trigger"], err = json.Marshal(t.Trigger)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'trigger': %w", err)
+	}
+
+	object["type"], err = json.Marshal(t.Type)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'type': %w", err)
+	}
+
+	object["updatedAt"], err = json.Marshal(t.UpdatedAt)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'updatedAt': %w", err)
+	}
+
+	if t.Url != nil {
+		object["url"], err = json.Marshal(t.Url)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'url': %w", err)
+		}
+	}
+
+	if t.Urls != nil {
+		object["urls"], err = json.Marshal(t.Urls)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'urls': %w", err)
+		}
+	}
+
+	object["webhook"], err = json.Marshal(t.Webhook)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'webhook': %w", err)
+	}
+
+	b, err = json.Marshal(object)
+	return b, err
+}
+
+func (t *UrlMonitor) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	if err != nil {
+		return err
+	}
+	object := make(map[string]json.RawMessage)
+	err = json.Unmarshal(b, &object)
+	if err != nil {
+		return err
+	}
+
+	if raw, found := object["createdAt"]; found {
+		err = json.Unmarshal(raw, &t.CreatedAt)
+		if err != nil {
+			return fmt.Errorf("error reading 'createdAt': %w", err)
+		}
+	}
+
+	if raw, found := object["id"]; found {
+		err = json.Unmarshal(raw, &t.Id)
+		if err != nil {
+			return fmt.Errorf("error reading 'id': %w", err)
+		}
+	}
+
+	if raw, found := object["instructions"]; found {
+		err = json.Unmarshal(raw, &t.Instructions)
+		if err != nil {
+			return fmt.Errorf("error reading 'instructions': %w", err)
+		}
+	}
+
+	if raw, found := object["metadata"]; found {
+		err = json.Unmarshal(raw, &t.Metadata)
+		if err != nil {
+			return fmt.Errorf("error reading 'metadata': %w", err)
+		}
+	}
+
+	if raw, found := object["name"]; found {
+		err = json.Unmarshal(raw, &t.Name)
+		if err != nil {
+			return fmt.Errorf("error reading 'name': %w", err)
+		}
+	}
+
+	if raw, found := object["nextRunAt"]; found {
+		err = json.Unmarshal(raw, &t.NextRunAt)
+		if err != nil {
+			return fmt.Errorf("error reading 'nextRunAt': %w", err)
+		}
+	}
+
+	if raw, found := object["outputSchema"]; found {
+		err = json.Unmarshal(raw, &t.OutputSchema)
+		if err != nil {
+			return fmt.Errorf("error reading 'outputSchema': %w", err)
+		}
+	}
+
+	if raw, found := object["status"]; found {
+		err = json.Unmarshal(raw, &t.Status)
+		if err != nil {
+			return fmt.Errorf("error reading 'status': %w", err)
+		}
+	}
+
+	if raw, found := object["trigger"]; found {
+		err = json.Unmarshal(raw, &t.Trigger)
+		if err != nil {
+			return fmt.Errorf("error reading 'trigger': %w", err)
+		}
+	}
+
+	if raw, found := object["type"]; found {
+		err = json.Unmarshal(raw, &t.Type)
+		if err != nil {
+			return fmt.Errorf("error reading 'type': %w", err)
+		}
+	}
+
+	if raw, found := object["updatedAt"]; found {
+		err = json.Unmarshal(raw, &t.UpdatedAt)
+		if err != nil {
+			return fmt.Errorf("error reading 'updatedAt': %w", err)
+		}
+	}
+
+	if raw, found := object["url"]; found {
+		err = json.Unmarshal(raw, &t.Url)
+		if err != nil {
+			return fmt.Errorf("error reading 'url': %w", err)
+		}
+	}
+
+	if raw, found := object["urls"]; found {
+		err = json.Unmarshal(raw, &t.Urls)
+		if err != nil {
+			return fmt.Errorf("error reading 'urls': %w", err)
+		}
+	}
+
+	if raw, found := object["webhook"]; found {
+		err = json.Unmarshal(raw, &t.Webhook)
+		if err != nil {
+			return fmt.Errorf("error reading 'webhook': %w", err)
+		}
+	}
+
+	return err
+}
+
 // AsWebsetItemPersonProperties returns the union data inside the WebsetItem_Properties as a WebsetItemPersonProperties
 func (t WebsetItem_Properties) AsWebsetItemPersonProperties() (WebsetItemPersonProperties, error) {
 	var body WebsetItemPersonProperties
@@ -13169,6 +17606,440 @@ func (t *WebsetItemPreview_Properties) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsErrorResponse returns the union data inside the ListAgentRuns402JSONResponseBody as a ErrorResponse
+func (t ListAgentRuns402JSONResponseBody) AsErrorResponse() (ErrorResponse, error) {
+	var body ErrorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromErrorResponse overwrites any union data inside the ListAgentRuns402JSONResponseBody as the provided ErrorResponse
+func (t *ListAgentRuns402JSONResponseBody) FromErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeErrorResponse performs a merge with any union data inside the ListAgentRuns402JSONResponseBody, using the provided ErrorResponse
+func (t *ListAgentRuns402JSONResponseBody) MergeErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentApiKeyBudgetExceededResponse returns the union data inside the ListAgentRuns402JSONResponseBody as a AgentApiKeyBudgetExceededResponse
+func (t ListAgentRuns402JSONResponseBody) AsAgentApiKeyBudgetExceededResponse() (AgentApiKeyBudgetExceededResponse, error) {
+	var body AgentApiKeyBudgetExceededResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentApiKeyBudgetExceededResponse overwrites any union data inside the ListAgentRuns402JSONResponseBody as the provided AgentApiKeyBudgetExceededResponse
+func (t *ListAgentRuns402JSONResponseBody) FromAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentApiKeyBudgetExceededResponse performs a merge with any union data inside the ListAgentRuns402JSONResponseBody, using the provided AgentApiKeyBudgetExceededResponse
+func (t *ListAgentRuns402JSONResponseBody) MergeAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ListAgentRuns402JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ListAgentRuns402JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsErrorResponse returns the union data inside the CreateAgentRun402JSONResponseBody as a ErrorResponse
+func (t CreateAgentRun402JSONResponseBody) AsErrorResponse() (ErrorResponse, error) {
+	var body ErrorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromErrorResponse overwrites any union data inside the CreateAgentRun402JSONResponseBody as the provided ErrorResponse
+func (t *CreateAgentRun402JSONResponseBody) FromErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeErrorResponse performs a merge with any union data inside the CreateAgentRun402JSONResponseBody, using the provided ErrorResponse
+func (t *CreateAgentRun402JSONResponseBody) MergeErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentApiKeyBudgetExceededResponse returns the union data inside the CreateAgentRun402JSONResponseBody as a AgentApiKeyBudgetExceededResponse
+func (t CreateAgentRun402JSONResponseBody) AsAgentApiKeyBudgetExceededResponse() (AgentApiKeyBudgetExceededResponse, error) {
+	var body AgentApiKeyBudgetExceededResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentApiKeyBudgetExceededResponse overwrites any union data inside the CreateAgentRun402JSONResponseBody as the provided AgentApiKeyBudgetExceededResponse
+func (t *CreateAgentRun402JSONResponseBody) FromAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentApiKeyBudgetExceededResponse performs a merge with any union data inside the CreateAgentRun402JSONResponseBody, using the provided AgentApiKeyBudgetExceededResponse
+func (t *CreateAgentRun402JSONResponseBody) MergeAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CreateAgentRun402JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CreateAgentRun402JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsErrorResponse returns the union data inside the DeleteAgentRun402JSONResponseBody as a ErrorResponse
+func (t DeleteAgentRun402JSONResponseBody) AsErrorResponse() (ErrorResponse, error) {
+	var body ErrorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromErrorResponse overwrites any union data inside the DeleteAgentRun402JSONResponseBody as the provided ErrorResponse
+func (t *DeleteAgentRun402JSONResponseBody) FromErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeErrorResponse performs a merge with any union data inside the DeleteAgentRun402JSONResponseBody, using the provided ErrorResponse
+func (t *DeleteAgentRun402JSONResponseBody) MergeErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentApiKeyBudgetExceededResponse returns the union data inside the DeleteAgentRun402JSONResponseBody as a AgentApiKeyBudgetExceededResponse
+func (t DeleteAgentRun402JSONResponseBody) AsAgentApiKeyBudgetExceededResponse() (AgentApiKeyBudgetExceededResponse, error) {
+	var body AgentApiKeyBudgetExceededResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentApiKeyBudgetExceededResponse overwrites any union data inside the DeleteAgentRun402JSONResponseBody as the provided AgentApiKeyBudgetExceededResponse
+func (t *DeleteAgentRun402JSONResponseBody) FromAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentApiKeyBudgetExceededResponse performs a merge with any union data inside the DeleteAgentRun402JSONResponseBody, using the provided AgentApiKeyBudgetExceededResponse
+func (t *DeleteAgentRun402JSONResponseBody) MergeAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t DeleteAgentRun402JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *DeleteAgentRun402JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsErrorResponse returns the union data inside the GetAgentRun402JSONResponseBody as a ErrorResponse
+func (t GetAgentRun402JSONResponseBody) AsErrorResponse() (ErrorResponse, error) {
+	var body ErrorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromErrorResponse overwrites any union data inside the GetAgentRun402JSONResponseBody as the provided ErrorResponse
+func (t *GetAgentRun402JSONResponseBody) FromErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeErrorResponse performs a merge with any union data inside the GetAgentRun402JSONResponseBody, using the provided ErrorResponse
+func (t *GetAgentRun402JSONResponseBody) MergeErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentApiKeyBudgetExceededResponse returns the union data inside the GetAgentRun402JSONResponseBody as a AgentApiKeyBudgetExceededResponse
+func (t GetAgentRun402JSONResponseBody) AsAgentApiKeyBudgetExceededResponse() (AgentApiKeyBudgetExceededResponse, error) {
+	var body AgentApiKeyBudgetExceededResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentApiKeyBudgetExceededResponse overwrites any union data inside the GetAgentRun402JSONResponseBody as the provided AgentApiKeyBudgetExceededResponse
+func (t *GetAgentRun402JSONResponseBody) FromAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentApiKeyBudgetExceededResponse performs a merge with any union data inside the GetAgentRun402JSONResponseBody, using the provided AgentApiKeyBudgetExceededResponse
+func (t *GetAgentRun402JSONResponseBody) MergeAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetAgentRun402JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetAgentRun402JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsErrorResponse returns the union data inside the CancelAgentRun402JSONResponseBody as a ErrorResponse
+func (t CancelAgentRun402JSONResponseBody) AsErrorResponse() (ErrorResponse, error) {
+	var body ErrorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromErrorResponse overwrites any union data inside the CancelAgentRun402JSONResponseBody as the provided ErrorResponse
+func (t *CancelAgentRun402JSONResponseBody) FromErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeErrorResponse performs a merge with any union data inside the CancelAgentRun402JSONResponseBody, using the provided ErrorResponse
+func (t *CancelAgentRun402JSONResponseBody) MergeErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentApiKeyBudgetExceededResponse returns the union data inside the CancelAgentRun402JSONResponseBody as a AgentApiKeyBudgetExceededResponse
+func (t CancelAgentRun402JSONResponseBody) AsAgentApiKeyBudgetExceededResponse() (AgentApiKeyBudgetExceededResponse, error) {
+	var body AgentApiKeyBudgetExceededResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentApiKeyBudgetExceededResponse overwrites any union data inside the CancelAgentRun402JSONResponseBody as the provided AgentApiKeyBudgetExceededResponse
+func (t *CancelAgentRun402JSONResponseBody) FromAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentApiKeyBudgetExceededResponse performs a merge with any union data inside the CancelAgentRun402JSONResponseBody, using the provided AgentApiKeyBudgetExceededResponse
+func (t *CancelAgentRun402JSONResponseBody) MergeAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CancelAgentRun402JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CancelAgentRun402JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsErrorResponse returns the union data inside the ListAgentRunEvents402JSONResponseBody as a ErrorResponse
+func (t ListAgentRunEvents402JSONResponseBody) AsErrorResponse() (ErrorResponse, error) {
+	var body ErrorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromErrorResponse overwrites any union data inside the ListAgentRunEvents402JSONResponseBody as the provided ErrorResponse
+func (t *ListAgentRunEvents402JSONResponseBody) FromErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeErrorResponse performs a merge with any union data inside the ListAgentRunEvents402JSONResponseBody, using the provided ErrorResponse
+func (t *ListAgentRunEvents402JSONResponseBody) MergeErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentApiKeyBudgetExceededResponse returns the union data inside the ListAgentRunEvents402JSONResponseBody as a AgentApiKeyBudgetExceededResponse
+func (t ListAgentRunEvents402JSONResponseBody) AsAgentApiKeyBudgetExceededResponse() (AgentApiKeyBudgetExceededResponse, error) {
+	var body AgentApiKeyBudgetExceededResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentApiKeyBudgetExceededResponse overwrites any union data inside the ListAgentRunEvents402JSONResponseBody as the provided AgentApiKeyBudgetExceededResponse
+func (t *ListAgentRunEvents402JSONResponseBody) FromAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentApiKeyBudgetExceededResponse performs a merge with any union data inside the ListAgentRunEvents402JSONResponseBody, using the provided AgentApiKeyBudgetExceededResponse
+func (t *ListAgentRunEvents402JSONResponseBody) MergeAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ListAgentRunEvents402JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ListAgentRunEvents402JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsErrorResponse returns the union data inside the StopAgentRun402JSONResponseBody as a ErrorResponse
+func (t StopAgentRun402JSONResponseBody) AsErrorResponse() (ErrorResponse, error) {
+	var body ErrorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromErrorResponse overwrites any union data inside the StopAgentRun402JSONResponseBody as the provided ErrorResponse
+func (t *StopAgentRun402JSONResponseBody) FromErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeErrorResponse performs a merge with any union data inside the StopAgentRun402JSONResponseBody, using the provided ErrorResponse
+func (t *StopAgentRun402JSONResponseBody) MergeErrorResponse(v ErrorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentApiKeyBudgetExceededResponse returns the union data inside the StopAgentRun402JSONResponseBody as a AgentApiKeyBudgetExceededResponse
+func (t StopAgentRun402JSONResponseBody) AsAgentApiKeyBudgetExceededResponse() (AgentApiKeyBudgetExceededResponse, error) {
+	var body AgentApiKeyBudgetExceededResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentApiKeyBudgetExceededResponse overwrites any union data inside the StopAgentRun402JSONResponseBody as the provided AgentApiKeyBudgetExceededResponse
+func (t *StopAgentRun402JSONResponseBody) FromAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentApiKeyBudgetExceededResponse performs a merge with any union data inside the StopAgentRun402JSONResponseBody, using the provided AgentApiKeyBudgetExceededResponse
+func (t *StopAgentRun402JSONResponseBody) MergeAgentApiKeyBudgetExceededResponse(v AgentApiKeyBudgetExceededResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t StopAgentRun402JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *StopAgentRun402JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsErrorResponse returns the union data inside the GetContents402JSONResponseBody as a ErrorResponse
 func (t GetContents402JSONResponseBody) AsErrorResponse() (ErrorResponse, error) {
 	var body ErrorResponse
@@ -13227,6 +18098,492 @@ func (t GetContents402JSONResponseBody) MarshalJSON() ([]byte, error) {
 }
 
 func (t *GetContents402JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCreateSearchMonitorParameters returns the union data inside the CreateMonitorJSONBody as a CreateSearchMonitorParameters
+func (t CreateMonitorJSONBody) AsCreateSearchMonitorParameters() (CreateSearchMonitorParameters, error) {
+	var body CreateSearchMonitorParameters
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateSearchMonitorParameters overwrites any union data inside the CreateMonitorJSONBody as the provided CreateSearchMonitorParameters
+func (t *CreateMonitorJSONBody) FromCreateSearchMonitorParameters(v CreateSearchMonitorParameters) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCreateSearchMonitorParameters performs a merge with any union data inside the CreateMonitorJSONBody, using the provided CreateSearchMonitorParameters
+func (t *CreateMonitorJSONBody) MergeCreateSearchMonitorParameters(v CreateSearchMonitorParameters) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCreateUrlMonitorParameters returns the union data inside the CreateMonitorJSONBody as a CreateUrlMonitorParameters
+func (t CreateMonitorJSONBody) AsCreateUrlMonitorParameters() (CreateUrlMonitorParameters, error) {
+	var body CreateUrlMonitorParameters
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateUrlMonitorParameters overwrites any union data inside the CreateMonitorJSONBody as the provided CreateUrlMonitorParameters
+func (t *CreateMonitorJSONBody) FromCreateUrlMonitorParameters(v CreateUrlMonitorParameters) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCreateUrlMonitorParameters performs a merge with any union data inside the CreateMonitorJSONBody, using the provided CreateUrlMonitorParameters
+func (t *CreateMonitorJSONBody) MergeCreateUrlMonitorParameters(v CreateUrlMonitorParameters) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CreateMonitorJSONBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CreateMonitorJSONBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCreateSearchMonitorResponse returns the union data inside the CreateMonitor201JSONResponseBody as a CreateSearchMonitorResponse
+func (t CreateMonitor201JSONResponseBody) AsCreateSearchMonitorResponse() (CreateSearchMonitorResponse, error) {
+	var body CreateSearchMonitorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateSearchMonitorResponse overwrites any union data inside the CreateMonitor201JSONResponseBody as the provided CreateSearchMonitorResponse
+func (t *CreateMonitor201JSONResponseBody) FromCreateSearchMonitorResponse(v CreateSearchMonitorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCreateSearchMonitorResponse performs a merge with any union data inside the CreateMonitor201JSONResponseBody, using the provided CreateSearchMonitorResponse
+func (t *CreateMonitor201JSONResponseBody) MergeCreateSearchMonitorResponse(v CreateSearchMonitorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCreateUrlMonitorResponse returns the union data inside the CreateMonitor201JSONResponseBody as a CreateUrlMonitorResponse
+func (t CreateMonitor201JSONResponseBody) AsCreateUrlMonitorResponse() (CreateUrlMonitorResponse, error) {
+	var body CreateUrlMonitorResponse
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateUrlMonitorResponse overwrites any union data inside the CreateMonitor201JSONResponseBody as the provided CreateUrlMonitorResponse
+func (t *CreateMonitor201JSONResponseBody) FromCreateUrlMonitorResponse(v CreateUrlMonitorResponse) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCreateUrlMonitorResponse performs a merge with any union data inside the CreateMonitor201JSONResponseBody, using the provided CreateUrlMonitorResponse
+func (t *CreateMonitor201JSONResponseBody) MergeCreateUrlMonitorResponse(v CreateUrlMonitorResponse) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CreateMonitor201JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CreateMonitor201JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitor returns the union data inside the DeleteMonitor200JSONResponseBody as a SearchMonitor
+func (t DeleteMonitor200JSONResponseBody) AsSearchMonitor() (SearchMonitor, error) {
+	var body SearchMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitor overwrites any union data inside the DeleteMonitor200JSONResponseBody as the provided SearchMonitor
+func (t *DeleteMonitor200JSONResponseBody) FromSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitor performs a merge with any union data inside the DeleteMonitor200JSONResponseBody, using the provided SearchMonitor
+func (t *DeleteMonitor200JSONResponseBody) MergeSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitor returns the union data inside the DeleteMonitor200JSONResponseBody as a UrlMonitor
+func (t DeleteMonitor200JSONResponseBody) AsUrlMonitor() (UrlMonitor, error) {
+	var body UrlMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor overwrites any union data inside the DeleteMonitor200JSONResponseBody as the provided UrlMonitor
+func (t *DeleteMonitor200JSONResponseBody) FromUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor performs a merge with any union data inside the DeleteMonitor200JSONResponseBody, using the provided UrlMonitor
+func (t *DeleteMonitor200JSONResponseBody) MergeUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t DeleteMonitor200JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *DeleteMonitor200JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitor returns the union data inside the GetMonitor200JSONResponseBody as a SearchMonitor
+func (t GetMonitor200JSONResponseBody) AsSearchMonitor() (SearchMonitor, error) {
+	var body SearchMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitor overwrites any union data inside the GetMonitor200JSONResponseBody as the provided SearchMonitor
+func (t *GetMonitor200JSONResponseBody) FromSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitor performs a merge with any union data inside the GetMonitor200JSONResponseBody, using the provided SearchMonitor
+func (t *GetMonitor200JSONResponseBody) MergeSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitor returns the union data inside the GetMonitor200JSONResponseBody as a UrlMonitor
+func (t GetMonitor200JSONResponseBody) AsUrlMonitor() (UrlMonitor, error) {
+	var body UrlMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor overwrites any union data inside the GetMonitor200JSONResponseBody as the provided UrlMonitor
+func (t *GetMonitor200JSONResponseBody) FromUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor performs a merge with any union data inside the GetMonitor200JSONResponseBody, using the provided UrlMonitor
+func (t *GetMonitor200JSONResponseBody) MergeUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetMonitor200JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetMonitor200JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsUpdateSearchMonitorParameters returns the union data inside the UpdateMonitorJSONBody as a UpdateSearchMonitorParameters
+func (t UpdateMonitorJSONBody) AsUpdateSearchMonitorParameters() (UpdateSearchMonitorParameters, error) {
+	var body UpdateSearchMonitorParameters
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUpdateSearchMonitorParameters overwrites any union data inside the UpdateMonitorJSONBody as the provided UpdateSearchMonitorParameters
+func (t *UpdateMonitorJSONBody) FromUpdateSearchMonitorParameters(v UpdateSearchMonitorParameters) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUpdateSearchMonitorParameters performs a merge with any union data inside the UpdateMonitorJSONBody, using the provided UpdateSearchMonitorParameters
+func (t *UpdateMonitorJSONBody) MergeUpdateSearchMonitorParameters(v UpdateSearchMonitorParameters) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUpdateUrlMonitorParameters returns the union data inside the UpdateMonitorJSONBody as a UpdateUrlMonitorParameters
+func (t UpdateMonitorJSONBody) AsUpdateUrlMonitorParameters() (UpdateUrlMonitorParameters, error) {
+	var body UpdateUrlMonitorParameters
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUpdateUrlMonitorParameters overwrites any union data inside the UpdateMonitorJSONBody as the provided UpdateUrlMonitorParameters
+func (t *UpdateMonitorJSONBody) FromUpdateUrlMonitorParameters(v UpdateUrlMonitorParameters) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUpdateUrlMonitorParameters performs a merge with any union data inside the UpdateMonitorJSONBody, using the provided UpdateUrlMonitorParameters
+func (t *UpdateMonitorJSONBody) MergeUpdateUrlMonitorParameters(v UpdateUrlMonitorParameters) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUpdateUrlMonitorTargetsParameters returns the union data inside the UpdateMonitorJSONBody as a UpdateUrlMonitorTargetsParameters
+func (t UpdateMonitorJSONBody) AsUpdateUrlMonitorTargetsParameters() (UpdateUrlMonitorTargetsParameters, error) {
+	var body UpdateUrlMonitorTargetsParameters
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUpdateUrlMonitorTargetsParameters overwrites any union data inside the UpdateMonitorJSONBody as the provided UpdateUrlMonitorTargetsParameters
+func (t *UpdateMonitorJSONBody) FromUpdateUrlMonitorTargetsParameters(v UpdateUrlMonitorTargetsParameters) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUpdateUrlMonitorTargetsParameters performs a merge with any union data inside the UpdateMonitorJSONBody, using the provided UpdateUrlMonitorTargetsParameters
+func (t *UpdateMonitorJSONBody) MergeUpdateUrlMonitorTargetsParameters(v UpdateUrlMonitorTargetsParameters) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUpdateUrlMonitorInstructionsParameters returns the union data inside the UpdateMonitorJSONBody as a UpdateUrlMonitorInstructionsParameters
+func (t UpdateMonitorJSONBody) AsUpdateUrlMonitorInstructionsParameters() (UpdateUrlMonitorInstructionsParameters, error) {
+	var body UpdateUrlMonitorInstructionsParameters
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUpdateUrlMonitorInstructionsParameters overwrites any union data inside the UpdateMonitorJSONBody as the provided UpdateUrlMonitorInstructionsParameters
+func (t *UpdateMonitorJSONBody) FromUpdateUrlMonitorInstructionsParameters(v UpdateUrlMonitorInstructionsParameters) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUpdateUrlMonitorInstructionsParameters performs a merge with any union data inside the UpdateMonitorJSONBody, using the provided UpdateUrlMonitorInstructionsParameters
+func (t *UpdateMonitorJSONBody) MergeUpdateUrlMonitorInstructionsParameters(v UpdateUrlMonitorInstructionsParameters) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t UpdateMonitorJSONBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *UpdateMonitorJSONBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitor returns the union data inside the UpdateMonitor200JSONResponseBody as a SearchMonitor
+func (t UpdateMonitor200JSONResponseBody) AsSearchMonitor() (SearchMonitor, error) {
+	var body SearchMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitor overwrites any union data inside the UpdateMonitor200JSONResponseBody as the provided SearchMonitor
+func (t *UpdateMonitor200JSONResponseBody) FromSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitor performs a merge with any union data inside the UpdateMonitor200JSONResponseBody, using the provided SearchMonitor
+func (t *UpdateMonitor200JSONResponseBody) MergeSearchMonitor(v SearchMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitor returns the union data inside the UpdateMonitor200JSONResponseBody as a UrlMonitor
+func (t UpdateMonitor200JSONResponseBody) AsUrlMonitor() (UrlMonitor, error) {
+	var body UrlMonitor
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitor overwrites any union data inside the UpdateMonitor200JSONResponseBody as the provided UrlMonitor
+func (t *UpdateMonitor200JSONResponseBody) FromUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitor performs a merge with any union data inside the UpdateMonitor200JSONResponseBody, using the provided UrlMonitor
+func (t *UpdateMonitor200JSONResponseBody) MergeUrlMonitor(v UrlMonitor) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t UpdateMonitor200JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *UpdateMonitor200JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSearchMonitorRun returns the union data inside the GetRun200JSONResponseBody as a SearchMonitorRun
+func (t GetRun200JSONResponseBody) AsSearchMonitorRun() (SearchMonitorRun, error) {
+	var body SearchMonitorRun
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSearchMonitorRun overwrites any union data inside the GetRun200JSONResponseBody as the provided SearchMonitorRun
+func (t *GetRun200JSONResponseBody) FromSearchMonitorRun(v SearchMonitorRun) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSearchMonitorRun performs a merge with any union data inside the GetRun200JSONResponseBody, using the provided SearchMonitorRun
+func (t *GetRun200JSONResponseBody) MergeSearchMonitorRun(v SearchMonitorRun) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUrlMonitorRun returns the union data inside the GetRun200JSONResponseBody as a UrlMonitorRun
+func (t GetRun200JSONResponseBody) AsUrlMonitorRun() (UrlMonitorRun, error) {
+	var body UrlMonitorRun
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUrlMonitorRun overwrites any union data inside the GetRun200JSONResponseBody as the provided UrlMonitorRun
+func (t *GetRun200JSONResponseBody) FromUrlMonitorRun(v UrlMonitorRun) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUrlMonitorRun performs a merge with any union data inside the GetRun200JSONResponseBody, using the provided UrlMonitorRun
+func (t *GetRun200JSONResponseBody) MergeUrlMonitorRun(v UrlMonitorRun) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetRun200JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetRun200JSONResponseBody) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -13422,7 +18779,7 @@ type ClientInterface interface {
 
 	// StopAgentRun Stop a run
 	//
-	// Complete a running Agent run early, returning the results gathered so far. You are billed for usage accrued before the stop. Currently supported only for `ultra` effort runs. If the run has already reached a terminal status, the API returns the existing run.
+	// Complete a running Agent run early, returning the results gathered so far. You are billed for usage accrued before the stop. Supported for `high`, `xhigh`, and `ultra` effort runs. If the run has already reached a terminal status, the API returns the existing run.
 	//
 	// Corresponds with POST /agent/runs/{id}/stop (the `StopAgentRun` operationId).
 	StopAgentRun(ctx context.Context, id AgentRunId, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -13558,7 +18915,7 @@ type ClientInterface interface {
 
 	// BatchMonitorsWithBody Batch action on monitors
 	//
-	// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the affected monitors unless you set it to `false`. Repeat the request until `has_more` is `false` to process all matches.
+	// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the first matching batch without modifying monitors. With `dry_run` set to `false`, repeat the request until `has_more` is `false` to process all matches (for `pause` or `unpause`, include `filter.status` such as `active` or `paused` so each repeat advances past already-updated monitors).
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -13567,7 +18924,7 @@ type ClientInterface interface {
 
 	// BatchMonitors Batch action on monitors
 	//
-	// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the affected monitors unless you set it to `false`. Repeat the request until `has_more` is `false` to process all matches.
+	// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the first matching batch without modifying monitors. With `dry_run` set to `false`, repeat the request until `has_more` is `false` to process all matches (for `pause` or `unpause`, include `filter.status` such as `active` or `paused` so each repeat advances past already-updated monitors).
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -13615,14 +18972,14 @@ type ClientInterface interface {
 
 	// GetRun Get a run
 	//
-	// Retrieves a single run by its ID, including the full output if the run is completed.
+	// Retrieves a single run by its ID, including its output if the run is completed. For URL monitors, results are paginated (up to `limit`, default 25) with `hasMore` and `nextCursor`.
 	//
 	// Corresponds with GET /monitors/{id}/runs/{runId} (the `GetRun` operationId).
-	GetRun(ctx context.Context, id string, runId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	GetRun(ctx context.Context, id string, runId string, params *GetRunParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// TriggerMonitor Trigger a monitor
 	//
-	// Triggers a run immediately, regardless of the schedule. Works for monitors with status `active` or `paused`.
+	// Triggers a run immediately, regardless of the schedule. Requires monitor status `active`.
 	//
 	// Corresponds with POST /monitors/{id}/trigger (the `TriggerMonitor` operationId).
 	TriggerMonitor(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -13729,7 +19086,7 @@ type ClientInterface interface {
 
 	// MonitorsCreateWithBody Create a Monitor
 	//
-	// Creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
+	// To run a recurring Exa search and send new results to your webhook, use the [Monitors API](https://exa.ai/docs/reference/monitors/create-a-monitor). This endpoint creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -13738,7 +19095,7 @@ type ClientInterface interface {
 
 	// MonitorsCreate Create a Monitor
 	//
-	// Creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
+	// To run a recurring Exa search and send new results to your webhook, use the [Monitors API](https://exa.ai/docs/reference/monitors/create-a-monitor). This endpoint creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -13903,7 +19260,7 @@ type ClientInterface interface {
 
 	// WebsetsPreviewWithBody Preview a webset
 	//
-	// Returns how a search query will be interpreted before you create a Webset, including the detected entity, generated criteria, and suggested enrichments.
+	// Returns how a search query will be interpreted before you create a Webset, including the detected entity and generated criteria.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -13912,7 +19269,7 @@ type ClientInterface interface {
 
 	// WebsetsPreview Preview a webset
 	//
-	// Returns how a search query will be interpreted before you create a Webset, including the detected entity, generated criteria, and suggested enrichments.
+	// Returns how a search query will be interpreted before you create a Webset, including the detected entity and generated criteria.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -14210,7 +19567,7 @@ func (c *Client) ListAgentRunEvents(ctx context.Context, id AgentRunId, params *
 
 // StopAgentRun Stop a run
 //
-// Complete a running Agent run early, returning the results gathered so far. You are billed for usage accrued before the stop. Currently supported only for `ultra` effort runs. If the run has already reached a terminal status, the API returns the existing run.
+// Complete a running Agent run early, returning the results gathered so far. You are billed for usage accrued before the stop. Supported for `high`, `xhigh`, and `ultra` effort runs. If the run has already reached a terminal status, the API returns the existing run.
 //
 // Corresponds with POST /agent/runs/{id}/stop (the `StopAgentRun` operationId).
 func (c *Client) StopAgentRun(ctx context.Context, id AgentRunId, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -14504,7 +19861,7 @@ func (c *Client) CreateMonitor(ctx context.Context, body CreateMonitorJSONReques
 
 // BatchMonitorsWithBody Batch action on monitors
 //
-// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the affected monitors unless you set it to `false`. Repeat the request until `has_more` is `false` to process all matches.
+// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the first matching batch without modifying monitors. With `dry_run` set to `false`, repeat the request until `has_more` is `false` to process all matches (for `pause` or `unpause`, include `filter.status` such as `active` or `paused` so each repeat advances past already-updated monitors).
 //
 // Takes any type of body and a specified content type.
 //
@@ -14523,7 +19880,7 @@ func (c *Client) BatchMonitorsWithBody(ctx context.Context, contentType string, 
 
 // BatchMonitors Batch action on monitors
 //
-// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the affected monitors unless you set it to `false`. Repeat the request until `has_more` is `false` to process all matches.
+// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the first matching batch without modifying monitors. With `dry_run` set to `false`, repeat the request until `has_more` is `false` to process all matches (for `pause` or `unpause`, include `filter.status` such as `active` or `paused` so each repeat advances past already-updated monitors).
 //
 // Takes a body of the `application/json` content type.
 //
@@ -14631,11 +19988,11 @@ func (c *Client) ListRuns(ctx context.Context, id string, params *ListRunsParams
 
 // GetRun Get a run
 //
-// Retrieves a single run by its ID, including the full output if the run is completed.
+// Retrieves a single run by its ID, including its output if the run is completed. For URL monitors, results are paginated (up to `limit`, default 25) with `hasMore` and `nextCursor`.
 //
 // Corresponds with GET /monitors/{id}/runs/{runId} (the `GetRun` operationId).
-func (c *Client) GetRun(ctx context.Context, id string, runId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetRunRequest(c.Server, id, runId)
+func (c *Client) GetRun(ctx context.Context, id string, runId string, params *GetRunParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetRunRequest(c.Server, id, runId, params)
 	if err != nil {
 		return nil, err
 	}
@@ -14648,7 +20005,7 @@ func (c *Client) GetRun(ctx context.Context, id string, runId string, reqEditors
 
 // TriggerMonitor Trigger a monitor
 //
-// Triggers a run immediately, regardless of the schedule. Works for monitors with status `active` or `paused`.
+// Triggers a run immediately, regardless of the schedule. Requires monitor status `active`.
 //
 // Corresponds with POST /monitors/{id}/trigger (the `TriggerMonitor` operationId).
 func (c *Client) TriggerMonitor(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -14885,7 +20242,7 @@ func (c *Client) MonitorsList(ctx context.Context, params *MonitorsListParams, r
 
 // MonitorsCreateWithBody Create a Monitor
 //
-// Creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
+// To run a recurring Exa search and send new results to your webhook, use the [Monitors API](https://exa.ai/docs/reference/monitors/create-a-monitor). This endpoint creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
 //
 // Takes any type of body and a specified content type.
 //
@@ -14904,7 +20261,7 @@ func (c *Client) MonitorsCreateWithBody(ctx context.Context, contentType string,
 
 // MonitorsCreate Create a Monitor
 //
-// Creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
+// To run a recurring Exa search and send new results to your webhook, use the [Monitors API](https://exa.ai/docs/reference/monitors/create-a-monitor). This endpoint creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -15259,7 +20616,7 @@ func (c *Client) WebsetsCreate(ctx context.Context, body WebsetsCreateJSONReques
 
 // WebsetsPreviewWithBody Preview a webset
 //
-// Returns how a search query will be interpreted before you create a Webset, including the detected entity, generated criteria, and suggested enrichments.
+// Returns how a search query will be interpreted before you create a Webset, including the detected entity and generated criteria.
 //
 // Takes any type of body and a specified content type.
 //
@@ -15278,7 +20635,7 @@ func (c *Client) WebsetsPreviewWithBody(ctx context.Context, params *WebsetsPrev
 
 // WebsetsPreview Preview a webset
 //
-// Returns how a search query will be interpreted before you create a Webset, including the detected entity, generated criteria, and suggested enrichments.
+// Returns how a search query will be interpreted before you create a Webset, including the detected entity and generated criteria.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -16450,6 +21807,18 @@ func NewListMonitorsRequest(server string, params *ListMonitorsParams) (*http.Re
 		// per the OpenAPI spec (e.g. "color=blue,black,brown").
 		var rawQueryFragments []string
 
+		if params.Type != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "type", *params.Type, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.Status != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "status", *params.Status, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
@@ -16793,7 +22162,7 @@ func NewListRunsRequest(server string, id string, params *ListRunsParams) (*http
 }
 
 // NewGetRunRequest constructs an http.Request for the GetRun method
-func NewGetRunRequest(server string, id string, runId string) (*http.Request, error) {
+func NewGetRunRequest(server string, id string, runId string, params *GetRunParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -16823,6 +22192,57 @@ func NewGetRunRequest(server string, id string, runId string) (*http.Request, er
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Cursor != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "cursor", *params.Cursor, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.HasChange != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "hasChange", *params.HasChange, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
 	}
 
 	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
@@ -18907,7 +24327,7 @@ type ClientWithResponsesInterface interface {
 
 	// StopAgentRunWithResponse Stop a run
 	//
-	// Complete a running Agent run early, returning the results gathered so far. You are billed for usage accrued before the stop. Currently supported only for `ultra` effort runs. If the run has already reached a terminal status, the API returns the existing run.
+	// Complete a running Agent run early, returning the results gathered so far. You are billed for usage accrued before the stop. Supported for `high`, `xhigh`, and `ultra` effort runs. If the run has already reached a terminal status, the API returns the existing run.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -19055,7 +24475,7 @@ type ClientWithResponsesInterface interface {
 
 	// BatchMonitorsWithBodyWithResponse Batch action on monitors
 	//
-	// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the affected monitors unless you set it to `false`. Repeat the request until `has_more` is `false` to process all matches.
+	// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the first matching batch without modifying monitors. With `dry_run` set to `false`, repeat the request until `has_more` is `false` to process all matches (for `pause` or `unpause`, include `filter.status` such as `active` or `paused` so each repeat advances past already-updated monitors).
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -19064,7 +24484,7 @@ type ClientWithResponsesInterface interface {
 
 	// BatchMonitorsWithResponse Batch action on monitors
 	//
-	// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the affected monitors unless you set it to `false`. Repeat the request until `has_more` is `false` to process all matches.
+	// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the first matching batch without modifying monitors. With `dry_run` set to `false`, repeat the request until `has_more` is `false` to process all matches (for `pause` or `unpause`, include `filter.status` such as `active` or `paused` so each repeat advances past already-updated monitors).
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -19118,16 +24538,16 @@ type ClientWithResponsesInterface interface {
 
 	// GetRunWithResponse Get a run
 	//
-	// Retrieves a single run by its ID, including the full output if the run is completed.
+	// Retrieves a single run by its ID, including its output if the run is completed. For URL monitors, results are paginated (up to `limit`, default 25) with `hasMore` and `nextCursor`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /monitors/{id}/runs/{runId} (the `GetRun` operationId).
-	GetRunWithResponse(ctx context.Context, id string, runId string, reqEditors ...RequestEditorFn) (*GetRunResponse, error)
+	GetRunWithResponse(ctx context.Context, id string, runId string, params *GetRunParams, reqEditors ...RequestEditorFn) (*GetRunResponse, error)
 
 	// TriggerMonitorWithResponse Trigger a monitor
 	//
-	// Triggers a run immediately, regardless of the schedule. Works for monitors with status `active` or `paused`.
+	// Triggers a run immediately, regardless of the schedule. Requires monitor status `active`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -19248,7 +24668,7 @@ type ClientWithResponsesInterface interface {
 
 	// MonitorsCreateWithBodyWithResponse Create a Monitor
 	//
-	// Creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
+	// To run a recurring Exa search and send new results to your webhook, use the [Monitors API](https://exa.ai/docs/reference/monitors/create-a-monitor). This endpoint creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -19257,7 +24677,7 @@ type ClientWithResponsesInterface interface {
 
 	// MonitorsCreateWithResponse Create a Monitor
 	//
-	// Creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
+	// To run a recurring Exa search and send new results to your webhook, use the [Monitors API](https://exa.ai/docs/reference/monitors/create-a-monitor). This endpoint creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -19442,7 +24862,7 @@ type ClientWithResponsesInterface interface {
 
 	// WebsetsPreviewWithBodyWithResponse Preview a webset
 	//
-	// Returns how a search query will be interpreted before you create a Webset, including the detected entity, generated criteria, and suggested enrichments.
+	// Returns how a search query will be interpreted before you create a Webset, including the detected entity and generated criteria.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -19451,7 +24871,7 @@ type ClientWithResponsesInterface interface {
 
 	// WebsetsPreviewWithResponse Preview a webset
 	//
-	// Returns how a search query will be interpreted before you create a Webset, including the detected entity, generated criteria, and suggested enrichments.
+	// Returns how a search query will be interpreted before you create a Webset, including the detected entity and generated criteria.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -19661,6 +25081,11 @@ type ListAgentRunsResponse401Headers struct {
 	XRequestId *string
 }
 
+// ListAgentRunsResponse402Headers the declared response headers of an HTTP 402 response for ListAgentRuns
+type ListAgentRunsResponse402Headers struct {
+	XRequestId *string
+}
+
 // ListAgentRunsResponse403Headers the declared response headers of an HTTP 403 response for ListAgentRuns
 type ListAgentRunsResponse403Headers struct {
 	XRequestId *string
@@ -19680,6 +25105,8 @@ type ListAgentRunsResponse struct {
 	JSON400 *AgentErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *AgentErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *ListAgentRuns402JSONResponseBody
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ForbiddenResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -19690,6 +25117,8 @@ type ListAgentRunsResponse struct {
 	Headers400 *ListAgentRunsResponse400Headers
 	// Headers401 the parsed response headers for an HTTP 401 response
 	Headers401 *ListAgentRunsResponse401Headers
+	// Headers402 the parsed response headers for an HTTP 402 response
+	Headers402 *ListAgentRunsResponse402Headers
 	// Headers403 the parsed response headers for an HTTP 403 response
 	Headers403 *ListAgentRunsResponse403Headers
 	// Headers500 the parsed response headers for an HTTP 500 response
@@ -19709,6 +25138,11 @@ func (r ListAgentRunsResponse) GetJSON400() *AgentErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r ListAgentRunsResponse) GetJSON401() *AgentErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r ListAgentRunsResponse) GetJSON402() *ListAgentRuns402JSONResponseBody {
+	return r.JSON402
 }
 
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
@@ -19765,6 +25199,11 @@ type CreateAgentRunResponse401Headers struct {
 	XRequestId *string
 }
 
+// CreateAgentRunResponse402Headers the declared response headers of an HTTP 402 response for CreateAgentRun
+type CreateAgentRunResponse402Headers struct {
+	XRequestId *string
+}
+
 // CreateAgentRunResponse403Headers the declared response headers of an HTTP 403 response for CreateAgentRun
 type CreateAgentRunResponse403Headers struct {
 	XRequestId *string
@@ -19789,6 +25228,8 @@ type CreateAgentRunResponse struct {
 	JSON400 *AgentErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *AgentErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *CreateAgentRun402JSONResponseBody
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ForbiddenResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
@@ -19801,6 +25242,8 @@ type CreateAgentRunResponse struct {
 	Headers400 *CreateAgentRunResponse400Headers
 	// Headers401 the parsed response headers for an HTTP 401 response
 	Headers401 *CreateAgentRunResponse401Headers
+	// Headers402 the parsed response headers for an HTTP 402 response
+	Headers402 *CreateAgentRunResponse402Headers
 	// Headers403 the parsed response headers for an HTTP 403 response
 	Headers403 *CreateAgentRunResponse403Headers
 	// Headers429 the parsed response headers for an HTTP 429 response
@@ -19822,6 +25265,11 @@ func (r CreateAgentRunResponse) GetJSON400() *AgentErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r CreateAgentRunResponse) GetJSON401() *AgentErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r CreateAgentRunResponse) GetJSON402() *CreateAgentRun402JSONResponseBody {
+	return r.JSON402
 }
 
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
@@ -19883,6 +25331,11 @@ type DeleteAgentRunResponse2401Headers struct {
 	XRequestId *string
 }
 
+// DeleteAgentRunResponse2402Headers the declared response headers of an HTTP 402 response for DeleteAgentRun
+type DeleteAgentRunResponse2402Headers struct {
+	XRequestId *string
+}
+
 // DeleteAgentRunResponse2403Headers the declared response headers of an HTTP 403 response for DeleteAgentRun
 type DeleteAgentRunResponse2403Headers struct {
 	XRequestId *string
@@ -19912,6 +25365,8 @@ type DeleteAgentRunResponse2 struct {
 	JSON400 *AgentErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *AgentErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *DeleteAgentRun402JSONResponseBody
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ForbiddenResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -19926,6 +25381,8 @@ type DeleteAgentRunResponse2 struct {
 	Headers400 *DeleteAgentRunResponse2400Headers
 	// Headers401 the parsed response headers for an HTTP 401 response
 	Headers401 *DeleteAgentRunResponse2401Headers
+	// Headers402 the parsed response headers for an HTTP 402 response
+	Headers402 *DeleteAgentRunResponse2402Headers
 	// Headers403 the parsed response headers for an HTTP 403 response
 	Headers403 *DeleteAgentRunResponse2403Headers
 	// Headers404 the parsed response headers for an HTTP 404 response
@@ -19949,6 +25406,11 @@ func (r DeleteAgentRunResponse2) GetJSON400() *AgentErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r DeleteAgentRunResponse2) GetJSON401() *AgentErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r DeleteAgentRunResponse2) GetJSON402() *DeleteAgentRun402JSONResponseBody {
+	return r.JSON402
 }
 
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
@@ -20015,6 +25477,11 @@ type GetAgentRunResponse401Headers struct {
 	XRequestId *string
 }
 
+// GetAgentRunResponse402Headers the declared response headers of an HTTP 402 response for GetAgentRun
+type GetAgentRunResponse402Headers struct {
+	XRequestId *string
+}
+
 // GetAgentRunResponse403Headers the declared response headers of an HTTP 403 response for GetAgentRun
 type GetAgentRunResponse403Headers struct {
 	XRequestId *string
@@ -20044,6 +25511,8 @@ type GetAgentRunResponse struct {
 	JSON400 *AgentErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *AgentErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *GetAgentRun402JSONResponseBody
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ForbiddenResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -20058,6 +25527,8 @@ type GetAgentRunResponse struct {
 	Headers400 *GetAgentRunResponse400Headers
 	// Headers401 the parsed response headers for an HTTP 401 response
 	Headers401 *GetAgentRunResponse401Headers
+	// Headers402 the parsed response headers for an HTTP 402 response
+	Headers402 *GetAgentRunResponse402Headers
 	// Headers403 the parsed response headers for an HTTP 403 response
 	Headers403 *GetAgentRunResponse403Headers
 	// Headers404 the parsed response headers for an HTTP 404 response
@@ -20081,6 +25552,11 @@ func (r GetAgentRunResponse) GetJSON400() *AgentErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r GetAgentRunResponse) GetJSON401() *AgentErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r GetAgentRunResponse) GetJSON402() *GetAgentRun402JSONResponseBody {
+	return r.JSON402
 }
 
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
@@ -20147,6 +25623,11 @@ type CancelAgentRunResponse401Headers struct {
 	XRequestId *string
 }
 
+// CancelAgentRunResponse402Headers the declared response headers of an HTTP 402 response for CancelAgentRun
+type CancelAgentRunResponse402Headers struct {
+	XRequestId *string
+}
+
 // CancelAgentRunResponse403Headers the declared response headers of an HTTP 403 response for CancelAgentRun
 type CancelAgentRunResponse403Headers struct {
 	XRequestId *string
@@ -20176,6 +25657,8 @@ type CancelAgentRunResponse struct {
 	JSON400 *AgentErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *AgentErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *CancelAgentRun402JSONResponseBody
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ForbiddenResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -20190,6 +25673,8 @@ type CancelAgentRunResponse struct {
 	Headers400 *CancelAgentRunResponse400Headers
 	// Headers401 the parsed response headers for an HTTP 401 response
 	Headers401 *CancelAgentRunResponse401Headers
+	// Headers402 the parsed response headers for an HTTP 402 response
+	Headers402 *CancelAgentRunResponse402Headers
 	// Headers403 the parsed response headers for an HTTP 403 response
 	Headers403 *CancelAgentRunResponse403Headers
 	// Headers404 the parsed response headers for an HTTP 404 response
@@ -20213,6 +25698,11 @@ func (r CancelAgentRunResponse) GetJSON400() *AgentErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r CancelAgentRunResponse) GetJSON401() *AgentErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r CancelAgentRunResponse) GetJSON402() *CancelAgentRun402JSONResponseBody {
+	return r.JSON402
 }
 
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
@@ -20279,6 +25769,11 @@ type ListAgentRunEventsResponse401Headers struct {
 	XRequestId *string
 }
 
+// ListAgentRunEventsResponse402Headers the declared response headers of an HTTP 402 response for ListAgentRunEvents
+type ListAgentRunEventsResponse402Headers struct {
+	XRequestId *string
+}
+
 // ListAgentRunEventsResponse403Headers the declared response headers of an HTTP 403 response for ListAgentRunEvents
 type ListAgentRunEventsResponse403Headers struct {
 	XRequestId *string
@@ -20308,6 +25803,8 @@ type ListAgentRunEventsResponse struct {
 	JSON400 *AgentErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *AgentErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *ListAgentRunEvents402JSONResponseBody
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ForbiddenResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -20322,6 +25819,8 @@ type ListAgentRunEventsResponse struct {
 	Headers400 *ListAgentRunEventsResponse400Headers
 	// Headers401 the parsed response headers for an HTTP 401 response
 	Headers401 *ListAgentRunEventsResponse401Headers
+	// Headers402 the parsed response headers for an HTTP 402 response
+	Headers402 *ListAgentRunEventsResponse402Headers
 	// Headers403 the parsed response headers for an HTTP 403 response
 	Headers403 *ListAgentRunEventsResponse403Headers
 	// Headers404 the parsed response headers for an HTTP 404 response
@@ -20345,6 +25844,11 @@ func (r ListAgentRunEventsResponse) GetJSON400() *AgentErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r ListAgentRunEventsResponse) GetJSON401() *AgentErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r ListAgentRunEventsResponse) GetJSON402() *ListAgentRunEvents402JSONResponseBody {
+	return r.JSON402
 }
 
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
@@ -20411,6 +25915,11 @@ type StopAgentRunResponse401Headers struct {
 	XRequestId *string
 }
 
+// StopAgentRunResponse402Headers the declared response headers of an HTTP 402 response for StopAgentRun
+type StopAgentRunResponse402Headers struct {
+	XRequestId *string
+}
+
 // StopAgentRunResponse403Headers the declared response headers of an HTTP 403 response for StopAgentRun
 type StopAgentRunResponse403Headers struct {
 	XRequestId *string
@@ -20440,6 +25949,8 @@ type StopAgentRunResponse struct {
 	JSON400 *AgentErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *AgentErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *StopAgentRun402JSONResponseBody
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ForbiddenResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -20454,6 +25965,8 @@ type StopAgentRunResponse struct {
 	Headers400 *StopAgentRunResponse400Headers
 	// Headers401 the parsed response headers for an HTTP 401 response
 	Headers401 *StopAgentRunResponse401Headers
+	// Headers402 the parsed response headers for an HTTP 402 response
+	Headers402 *StopAgentRunResponse402Headers
 	// Headers403 the parsed response headers for an HTTP 403 response
 	Headers403 *StopAgentRunResponse403Headers
 	// Headers404 the parsed response headers for an HTTP 404 response
@@ -20477,6 +25990,11 @@ func (r StopAgentRunResponse) GetJSON400() *AgentErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r StopAgentRunResponse) GetJSON401() *AgentErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r StopAgentRunResponse) GetJSON402() *StopAgentRun402JSONResponseBody {
+	return r.JSON402
 }
 
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
@@ -21696,7 +27214,7 @@ type CreateMonitorResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	// JSON201 the response for an HTTP 201 `application/json` response
-	JSON201 *CreateSearchMonitorResponse
+	JSON201 *CreateMonitor201JSONResponseBody
 	// JSON400 the response for an HTTP 400 `application/json` response
 	JSON400 *BadRequestResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -21718,7 +27236,7 @@ type CreateMonitorResponse struct {
 }
 
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
-func (r CreateMonitorResponse) GetJSON201() *CreateSearchMonitorResponse {
+func (r CreateMonitorResponse) GetJSON201() *CreateMonitor201JSONResponseBody {
 	return r.JSON201
 }
 
@@ -21909,7 +27427,7 @@ type DeleteMonitorResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *SearchMonitor
+	JSON200 *DeleteMonitor200JSONResponseBody
 	// JSON400 the response for an HTTP 400 `application/json` response
 	JSON400 *BadRequestResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -21935,7 +27453,7 @@ type DeleteMonitorResponse struct {
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r DeleteMonitorResponse) GetJSON200() *SearchMonitor {
+func (r DeleteMonitorResponse) GetJSON200() *DeleteMonitor200JSONResponseBody {
 	return r.JSON200
 }
 
@@ -22027,7 +27545,7 @@ type GetMonitorResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *SearchMonitor
+	JSON200 *GetMonitor200JSONResponseBody
 	// JSON400 the response for an HTTP 400 `application/json` response
 	JSON400 *BadRequestResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -22053,7 +27571,7 @@ type GetMonitorResponse struct {
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetMonitorResponse) GetJSON200() *SearchMonitor {
+func (r GetMonitorResponse) GetJSON200() *GetMonitor200JSONResponseBody {
 	return r.JSON200
 }
 
@@ -22145,7 +27663,7 @@ type UpdateMonitorResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *SearchMonitor
+	JSON200 *UpdateMonitor200JSONResponseBody
 	// JSON400 the response for an HTTP 400 `application/json` response
 	JSON400 *BadRequestResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -22171,7 +27689,7 @@ type UpdateMonitorResponse struct {
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r UpdateMonitorResponse) GetJSON200() *SearchMonitor {
+func (r UpdateMonitorResponse) GetJSON200() *UpdateMonitor200JSONResponseBody {
 	return r.JSON200
 }
 
@@ -22381,7 +27899,7 @@ type GetRunResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *SearchMonitorRun
+	JSON200 *GetRun200JSONResponseBody
 	// JSON400 the response for an HTTP 400 `application/json` response
 	JSON400 *BadRequestResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -22407,7 +27925,7 @@ type GetRunResponse struct {
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetRunResponse) GetJSON200() *SearchMonitorRun {
+func (r GetRunResponse) GetJSON200() *GetRun200JSONResponseBody {
 	return r.JSON200
 }
 
@@ -24766,7 +30284,7 @@ func (c *ClientWithResponses) ListAgentRunEventsWithResponse(ctx context.Context
 
 // StopAgentRunWithResponse Stop a run
 //
-// Complete a running Agent run early, returning the results gathered so far. You are billed for usage accrued before the stop. Currently supported only for `ultra` effort runs. If the run has already reached a terminal status, the API returns the existing run.
+// Complete a running Agent run early, returning the results gathered so far. You are billed for usage accrued before the stop. Supported for `high`, `xhigh`, and `ultra` effort runs. If the run has already reached a terminal status, the API returns the existing run.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -25009,7 +30527,7 @@ func (c *ClientWithResponses) CreateMonitorWithResponse(ctx context.Context, bod
 
 // BatchMonitorsWithBodyWithResponse Batch action on monitors
 //
-// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the affected monitors unless you set it to `false`. Repeat the request until `has_more` is `false` to process all matches.
+// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the first matching batch without modifying monitors. With `dry_run` set to `false`, repeat the request until `has_more` is `false` to process all matches (for `pause` or `unpause`, include `filter.status` such as `active` or `paused` so each repeat advances past already-updated monitors).
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -25024,7 +30542,7 @@ func (c *ClientWithResponses) BatchMonitorsWithBodyWithResponse(ctx context.Cont
 
 // BatchMonitorsWithResponse Batch action on monitors
 //
-// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the affected monitors unless you set it to `false`. Repeat the request until `has_more` is `false` to process all matches.
+// Deletes, pauses, or unpauses the monitors that match the filter. Deletion is permanent. `dry_run` defaults to `true`, so a request only previews the first matching batch without modifying monitors. With `dry_run` set to `false`, repeat the request until `has_more` is `false` to process all matches (for `pause` or `unpause`, include `filter.status` such as `active` or `paused` so each repeat advances past already-updated monitors).
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -25114,13 +30632,13 @@ func (c *ClientWithResponses) ListRunsWithResponse(ctx context.Context, id strin
 
 // GetRunWithResponse Get a run
 //
-// Retrieves a single run by its ID, including the full output if the run is completed.
+// Retrieves a single run by its ID, including its output if the run is completed. For URL monitors, results are paginated (up to `limit`, default 25) with `hasMore` and `nextCursor`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /monitors/{id}/runs/{runId} (the `GetRun` operationId).
-func (c *ClientWithResponses) GetRunWithResponse(ctx context.Context, id string, runId string, reqEditors ...RequestEditorFn) (*GetRunResponse, error) {
-	rsp, err := c.GetRun(ctx, id, runId, reqEditors...)
+func (c *ClientWithResponses) GetRunWithResponse(ctx context.Context, id string, runId string, params *GetRunParams, reqEditors ...RequestEditorFn) (*GetRunResponse, error) {
+	rsp, err := c.GetRun(ctx, id, runId, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -25129,7 +30647,7 @@ func (c *ClientWithResponses) GetRunWithResponse(ctx context.Context, id string,
 
 // TriggerMonitorWithResponse Trigger a monitor
 //
-// Triggers a run immediately, regardless of the schedule. Works for monitors with status `active` or `paused`.
+// Triggers a run immediately, regardless of the schedule. Requires monitor status `active`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -25328,7 +30846,7 @@ func (c *ClientWithResponses) MonitorsListWithResponse(ctx context.Context, para
 
 // MonitorsCreateWithBodyWithResponse Create a Monitor
 //
-// Creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
+// To run a recurring Exa search and send new results to your webhook, use the [Monitors API](https://exa.ai/docs/reference/monitors/create-a-monitor). This endpoint creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -25343,7 +30861,7 @@ func (c *ClientWithResponses) MonitorsCreateWithBodyWithResponse(ctx context.Con
 
 // MonitorsCreateWithResponse Create a Monitor
 //
-// Creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
+// To run a recurring Exa search and send new results to your webhook, use the [Monitors API](https://exa.ai/docs/reference/monitors/create-a-monitor). This endpoint creates a Monitor that searches for new Items for a Webset on a `cron` schedule in the given `timezone`.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -25642,7 +31160,7 @@ func (c *ClientWithResponses) WebsetsCreateWithResponse(ctx context.Context, bod
 
 // WebsetsPreviewWithBodyWithResponse Preview a webset
 //
-// Returns how a search query will be interpreted before you create a Webset, including the detected entity, generated criteria, and suggested enrichments.
+// Returns how a search query will be interpreted before you create a Webset, including the detected entity and generated criteria.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -25657,7 +31175,7 @@ func (c *ClientWithResponses) WebsetsPreviewWithBodyWithResponse(ctx context.Con
 
 // WebsetsPreviewWithResponse Preview a webset
 //
-// Returns how a search query will be interpreted before you create a Webset, including the detected entity, generated criteria, and suggested enrichments.
+// Returns how a search query will be interpreted before you create a Webset, including the detected entity and generated criteria.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -26006,6 +31524,13 @@ func ParseListAgentRunsResponse(rsp *http.Response) (*ListAgentRunsResponse, err
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest ListAgentRuns402JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ForbiddenResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -26053,6 +31578,16 @@ func ParseListAgentRunsResponse(rsp *http.Response) (*ListAgentRunsResponse, err
 			headers.XRequestId = &value
 		}
 		response.Headers401 = &headers
+	case rsp.StatusCode == 402:
+		var headers ListAgentRunsResponse402Headers
+		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
+			var value string
+			if err := runtime.BindStyledParameterWithOptions("simple", "x-request-id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			}
+			headers.XRequestId = &value
+		}
+		response.Headers402 = &headers
 	case rsp.StatusCode == 403:
 		var headers ListAgentRunsResponse403Headers
 		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
@@ -26113,6 +31648,13 @@ func ParseCreateAgentRunResponse(rsp *http.Response) (*CreateAgentRunResponse, e
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest CreateAgentRun402JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ForbiddenResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -26170,6 +31712,16 @@ func ParseCreateAgentRunResponse(rsp *http.Response) (*CreateAgentRunResponse, e
 			headers.XRequestId = &value
 		}
 		response.Headers401 = &headers
+	case rsp.StatusCode == 402:
+		var headers CreateAgentRunResponse402Headers
+		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
+			var value string
+			if err := runtime.BindStyledParameterWithOptions("simple", "x-request-id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			}
+			headers.XRequestId = &value
+		}
+		response.Headers402 = &headers
 	case rsp.StatusCode == 403:
 		var headers CreateAgentRunResponse403Headers
 		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
@@ -26240,6 +31792,13 @@ func ParseDeleteAgentRunResponse2(rsp *http.Response) (*DeleteAgentRunResponse2,
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest DeleteAgentRun402JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ForbiddenResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -26301,6 +31860,16 @@ func ParseDeleteAgentRunResponse2(rsp *http.Response) (*DeleteAgentRunResponse2,
 			headers.XRequestId = &value
 		}
 		response.Headers401 = &headers
+	case rsp.StatusCode == 402:
+		var headers DeleteAgentRunResponse2402Headers
+		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
+			var value string
+			if err := runtime.BindStyledParameterWithOptions("simple", "x-request-id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			}
+			headers.XRequestId = &value
+		}
+		response.Headers402 = &headers
 	case rsp.StatusCode == 403:
 		var headers DeleteAgentRunResponse2403Headers
 		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
@@ -26381,6 +31950,13 @@ func ParseGetAgentRunResponse(rsp *http.Response) (*GetAgentRunResponse, error) 
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest GetAgentRun402JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ForbiddenResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -26442,6 +32018,16 @@ func ParseGetAgentRunResponse(rsp *http.Response) (*GetAgentRunResponse, error) 
 			headers.XRequestId = &value
 		}
 		response.Headers401 = &headers
+	case rsp.StatusCode == 402:
+		var headers GetAgentRunResponse402Headers
+		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
+			var value string
+			if err := runtime.BindStyledParameterWithOptions("simple", "x-request-id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			}
+			headers.XRequestId = &value
+		}
+		response.Headers402 = &headers
 	case rsp.StatusCode == 403:
 		var headers GetAgentRunResponse403Headers
 		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
@@ -26522,6 +32108,13 @@ func ParseCancelAgentRunResponse(rsp *http.Response) (*CancelAgentRunResponse, e
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest CancelAgentRun402JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ForbiddenResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -26583,6 +32176,16 @@ func ParseCancelAgentRunResponse(rsp *http.Response) (*CancelAgentRunResponse, e
 			headers.XRequestId = &value
 		}
 		response.Headers401 = &headers
+	case rsp.StatusCode == 402:
+		var headers CancelAgentRunResponse402Headers
+		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
+			var value string
+			if err := runtime.BindStyledParameterWithOptions("simple", "x-request-id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			}
+			headers.XRequestId = &value
+		}
+		response.Headers402 = &headers
 	case rsp.StatusCode == 403:
 		var headers CancelAgentRunResponse403Headers
 		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
@@ -26663,6 +32266,13 @@ func ParseListAgentRunEventsResponse(rsp *http.Response) (*ListAgentRunEventsRes
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest ListAgentRunEvents402JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ForbiddenResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -26727,6 +32337,16 @@ func ParseListAgentRunEventsResponse(rsp *http.Response) (*ListAgentRunEventsRes
 			headers.XRequestId = &value
 		}
 		response.Headers401 = &headers
+	case rsp.StatusCode == 402:
+		var headers ListAgentRunEventsResponse402Headers
+		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
+			var value string
+			if err := runtime.BindStyledParameterWithOptions("simple", "x-request-id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			}
+			headers.XRequestId = &value
+		}
+		response.Headers402 = &headers
 	case rsp.StatusCode == 403:
 		var headers ListAgentRunEventsResponse403Headers
 		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
@@ -26807,6 +32427,13 @@ func ParseStopAgentRunResponse(rsp *http.Response) (*StopAgentRunResponse, error
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest StopAgentRun402JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ForbiddenResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -26868,6 +32495,16 @@ func ParseStopAgentRunResponse(rsp *http.Response) (*StopAgentRunResponse, error
 			headers.XRequestId = &value
 		}
 		response.Headers401 = &headers
+	case rsp.StatusCode == 402:
+		var headers StopAgentRunResponse402Headers
+		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
+			var value string
+			if err := runtime.BindStyledParameterWithOptions("simple", "x-request-id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			}
+			headers.XRequestId = &value
+		}
+		response.Headers402 = &headers
 	case rsp.StatusCode == 403:
 		var headers StopAgentRunResponse403Headers
 		if values := rsp.Header.Values("x-request-id"); len(values) > 0 {
@@ -28181,7 +33818,7 @@ func ParseCreateMonitorResponse(rsp *http.Response) (*CreateMonitorResponse, err
 
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
-		var dest CreateSearchMonitorResponse
+		var dest CreateMonitor201JSONResponseBody
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -28395,7 +34032,7 @@ func ParseDeleteMonitorResponse(rsp *http.Response) (*DeleteMonitorResponse, err
 
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest SearchMonitor
+		var dest DeleteMonitor200JSONResponseBody
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -28519,7 +34156,7 @@ func ParseGetMonitorResponse(rsp *http.Response) (*GetMonitorResponse, error) {
 
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest SearchMonitor
+		var dest GetMonitor200JSONResponseBody
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -28643,7 +34280,7 @@ func ParseUpdateMonitorResponse(rsp *http.Response) (*UpdateMonitorResponse, err
 
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest SearchMonitor
+		var dest UpdateMonitor200JSONResponseBody
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -28891,7 +34528,7 @@ func ParseGetRunResponse(rsp *http.Response) (*GetRunResponse, error) {
 
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest SearchMonitorRun
+		var dest GetRun200JSONResponseBody
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -30925,4 +36562,251 @@ func ParseWebsetsSearchesCancelResponse(rsp *http.Response) (*WebsetsSearchesCan
 	}
 
 	return response, nil
+}
+
+// WebhookInitiator sends OpenAPI 3.1 webhook requests to target URLs.
+// Modeled on the generated Client, but with no stored Server -- the full
+// target URL is provided per-call by the caller (typically discovered
+// from a subscription registration).
+type WebhookInitiator struct {
+	// Doer for performing requests, typically a *http.Client with any
+	// customized settings, such as certificate chains.
+	Client HttpRequestDoer
+
+	// A list of callbacks for modifying requests which are generated before sending over
+	// the network.
+	RequestEditors []RequestEditorFn
+}
+
+// WebhookInitiatorOption allows setting custom parameters during construction.
+type WebhookInitiatorOption func(*WebhookInitiator) error
+
+// NewWebhookInitiator creates a new WebhookInitiator with reasonable defaults.
+func NewWebhookInitiator(opts ...WebhookInitiatorOption) (*WebhookInitiator, error) {
+	initiator := WebhookInitiator{}
+	for _, o := range opts {
+		if err := o(&initiator); err != nil {
+			return nil, err
+		}
+	}
+	if initiator.Client == nil {
+		initiator.Client = &http.Client{}
+	}
+	return &initiator, nil
+}
+
+// WithWebhookHTTPClient allows overriding the default Doer, which is
+// automatically created using http.Client. This is useful for tests.
+func WithWebhookHTTPClient(doer HttpRequestDoer) WebhookInitiatorOption {
+	return func(p *WebhookInitiator) error {
+		p.Client = doer
+		return nil
+	}
+}
+
+// WithWebhookRequestEditorFn allows setting up a callback function, which
+// will be called right before sending the webhook request. This can be
+// used to mutate the request, e.g. to add signature headers.
+func WithWebhookRequestEditorFn(fn RequestEditorFn) WebhookInitiatorOption {
+	return func(p *WebhookInitiator) error {
+		p.RequestEditors = append(p.RequestEditors, fn)
+		return nil
+	}
+}
+
+func (p *WebhookInitiator) applyWebhookEditors(ctx context.Context, req *http.Request, additionalEditors []RequestEditorFn) error {
+	for _, r := range p.RequestEditors {
+		if err := r(ctx, req); err != nil {
+			return err
+		}
+	}
+	for _, r := range additionalEditors {
+		if err := r(ctx, req); err != nil {
+			return err
+		}
+	}
+	return nil
+}
+
+// WebhookInitiatorInterface is the interface specification for the webhook initiator.
+type WebhookInitiatorInterface interface {
+	// MonitorEventWebhookWithBody fires the monitorEvent webhook with any body
+	MonitorEventWebhookWithBody(ctx context.Context, targetURL string, params *MonitorEventWebhookParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	MonitorEventWebhook(ctx context.Context, targetURL string, params *MonitorEventWebhookParams, body MonitorEventWebhookJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// WebhooksEventWithBody fires the websetsEvent webhook with any body
+	WebhooksEventWithBody(ctx context.Context, targetURL string, params *WebhooksEventParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	WebhooksEvent(ctx context.Context, targetURL string, params *WebhooksEventParams, body WebhooksEventJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+}
+
+func (p *WebhookInitiator) MonitorEventWebhookWithBody(ctx context.Context, targetURL string, params *MonitorEventWebhookParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMonitorEventWebhookWebhookRequestWithBody(targetURL, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := p.applyWebhookEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return p.Client.Do(req)
+}
+
+func (p *WebhookInitiator) MonitorEventWebhook(ctx context.Context, targetURL string, params *MonitorEventWebhookParams, body MonitorEventWebhookJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMonitorEventWebhookWebhookRequest(targetURL, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := p.applyWebhookEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return p.Client.Do(req)
+}
+
+func (p *WebhookInitiator) WebhooksEventWithBody(ctx context.Context, targetURL string, params *WebhooksEventParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewWebhooksEventWebhookRequestWithBody(targetURL, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := p.applyWebhookEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return p.Client.Do(req)
+}
+
+func (p *WebhookInitiator) WebhooksEvent(ctx context.Context, targetURL string, params *WebhooksEventParams, body WebhooksEventJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewWebhooksEventWebhookRequest(targetURL, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := p.applyWebhookEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return p.Client.Do(req)
+}
+
+// NewMonitorEventWebhookWebhookRequest builds a application/json POST request for the monitorEvent webhook
+func NewMonitorEventWebhookWebhookRequest(targetURL string, params *MonitorEventWebhookParams, body MonitorEventWebhookJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewMonitorEventWebhookWebhookRequestWithBody(targetURL, params, "application/json", bodyReader)
+}
+
+// NewMonitorEventWebhookWebhookRequestWithBody builds a POST request for the monitorEvent webhook with any body
+func NewMonitorEventWebhookWebhookRequestWithBody(targetURL string, params *MonitorEventWebhookParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+	_ = err
+
+	reqURL, err := url.Parse(targetURL)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, reqURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		var headerParam0 string
+
+		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "Exa-Signature", params.ExaSignature, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("Exa-Signature", headerParam0)
+
+		var headerParam1 string
+
+		headerParam1, err = runtime.StyleParamWithOptions("simple", false, "User-Agent", params.UserAgent, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("User-Agent", headerParam1)
+
+		var headerParam2 string
+
+		headerParam2, err = runtime.StyleParamWithOptions("simple", false, "Exa-Webhook-Format", params.ExaWebhookFormat, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("Exa-Webhook-Format", headerParam2)
+
+	}
+	return req, nil
+}
+
+// NewWebhooksEventWebhookRequest builds a application/json POST request for the websetsEvent webhook
+func NewWebhooksEventWebhookRequest(targetURL string, params *WebhooksEventParams, body WebhooksEventJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewWebhooksEventWebhookRequestWithBody(targetURL, params, "application/json", bodyReader)
+}
+
+// NewWebhooksEventWebhookRequestWithBody builds a POST request for the websetsEvent webhook with any body
+func NewWebhooksEventWebhookRequestWithBody(targetURL string, params *WebhooksEventParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+	_ = err
+
+	reqURL, err := url.Parse(targetURL)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, reqURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		var headerParam0 string
+
+		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "Exa-Signature", params.ExaSignature, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("Exa-Signature", headerParam0)
+
+		var headerParam1 string
+
+		headerParam1, err = runtime.StyleParamWithOptions("simple", false, "User-Agent", params.UserAgent, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("User-Agent", headerParam1)
+
+		var headerParam2 string
+
+		headerParam2, err = runtime.StyleParamWithOptions("simple", false, "Exa-Webhook-Format", params.ExaWebhookFormat, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("Exa-Webhook-Format", headerParam2)
+
+	}
+	return req, nil
 }

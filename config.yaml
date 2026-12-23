@@ -5,6 +5,7 @@ generate:
 output: client.gen.go
 output-options:
   resolve-type-name-collisions: true
+  skip-prune: true
   overlay:
     path: spec-overlay.yml
     strict: false

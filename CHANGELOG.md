@@ -2,6 +2,20 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.3.0, 2026-12-23
+
+- Regenerated from Exa OpenAPI spec 2.0.0. This release has breaking changes for existing callers.
+- Monitors now support two kinds, search and url. `CreateSearchMonitorParameters`, `CreateSearchMonitorResponse`, `SearchMonitor`, `SearchMonitorRun` and `UpdateSearchMonitorParameters` lose their direct fields (`Name`, `Search`, `Webhook`, `Status` and others) and are now union types. New types include `CreateUrlMonitorParameters`, `CreateUrlMonitorResponse`, `CreateMonitorJSONBody` and `CreateMonitor201JSONResponseBody`, with `From*`, `Merge*` and `As*` helpers.
+- `GetRun` and `GetRunWithResponse` (on `Client`, `ClientWithResponses` and both interfaces) now take a `*GetRunParams` argument. `NewGetRunRequest` takes it too.
+- `GetMonitorResponse.JSON200`, `UpdateMonitorResponse.JSON200` and `DeleteMonitorResponse.JSON200` use new `GetMonitor200JSONResponseBody`, `UpdateMonitor200JSONResponseBody` and `DeleteMonitor200JSONResponseBody` types instead of `*SearchMonitor`. `ListSearchMonitorRunsResponse.Data` is now `[]ListSearchMonitorRunsResponse_Data_Item`.
+- `BatchMonitorsRequest.Filter` changed type, with new filter variants `BatchMonitorsRequestFilterType0`, `BatchMonitorsRequestFilterType1` and `BatchMonitorsRequestFilterType2`.
+- Removed `FindSimilarResult.HighlightScores` and `SearchResultOutput.HighlightScores`.
+- Added `LinkStyle` to `ContentsOptionsText1` and `ContentsRequestText1`, `Browse` to `CreateAgentRunRequest` and `AgentCostDollars`, and `Error` to `AgentRun`.
+- Added 402 responses (`JSON402`, `GetJSON402`, `Headers402`) for the create, get, cancel and delete agent run calls, plus `AgentApiKeyBudgetExceededResponse` and `AgentErrorCodeFEATUREUNAVAILABLEINREGION`.
+- Added decision question and answer types such as `DecisionQuestion`, `DecisionsInput` and `DecisionAnswerOutput`.
+- Webhook URL docs now say the host must be public and that `.local` domains and `example.com` are rejected.
+- Added `skip-prune: true` to `config.yaml` so the generator keeps schemas only referenced by webhooks, such as `MonitorWebhookEvent`, which the build needs.
+
 ## v0.2.2, 2026-12-11
 
 - Raised the minimum Go version in `go.mod` from 1.26.11 to 1.26.12, which fixes the `net/http` standard library vulnerabilities GO-2026-7052, GO-2026-7051 and GO-2026-7049 found by govulncheck.
